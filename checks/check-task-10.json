@@ -2,7 +2,7 @@
   "task": 10,
   "items": {
     "2022G-a": {
-      "blind_answer": "Screen only: 'Zu Gleis 4' unlikely for a bus, so b/c 50:50; cannot answer. With audio: c",
+      "blind_answer": "c (no-audio majority guess b, a distractor)",
       "q": {
         "self_explanatory": true,
         "fair_load": true,
@@ -17,7 +17,7 @@
       },
       "fixes": [],
       "send_back": "",
-      "note": "Distractor a is the weakest (a platform as the way to a bus), but it is spoken in the audio."
+      "recheck": true
     },
     "2023X-a": {
       "blind_answer": "Screen only: cannot answer. With audio: b (10:20)",
@@ -37,7 +37,7 @@
       "send_back": ""
     },
     "2061V-b": {
-      "blind_answer": "Screen only: cannot answer. With audio: a",
+      "blind_answer": "a",
       "q": {
         "self_explanatory": true,
         "fair_load": true,
@@ -51,27 +51,31 @@
         "accepted_complete": true
       },
       "fixes": [],
-      "send_back": ""
+      "send_back": "",
+      "recheck": true
     },
     "2072G-b": {
-      "blind_answer": "Screen only: c, from world knowledge (a doctor tells a sick patient to drink tea, not to do sport or go to work). With audio: c",
+      "blind_answer": "c",
       "q": {
         "self_explanatory": true,
         "fair_load": true,
         "level": true,
         "one_answer": true,
         "tests_lesson": true,
-        "needs_material": false,
-        "distractors_plausible": false,
+        "needs_material": true,
+        "distractors_plausible": true,
         "benchmark_difficulty": true,
-        "cheat_ok": false,
+        "cheat_ok": true,
         "accepted_complete": true
       },
-      "fixes": [],
-      "send_back": "Answerable without audio: 'Sport machen' and 'Zur Arbeit gehen' are implausible doctor's advice; make all three options plausible advice (e.g. viel schlafen / spazieren gehen / viel Tee trinken) and negate two in the audio."
+      "fixes": [
+        "options b/c lowercased to complete 'Kemal soll …': 'spazieren gehen', 'viel Tee trinken'"
+      ],
+      "send_back": "",
+      "recheck": true
     },
     "2111V-b": {
-      "blind_answer": "Screen only: cannot answer. With audio: b (Hochzeit)",
+      "blind_answer": "b",
       "q": {
         "self_explanatory": true,
         "fair_load": true,
@@ -85,16 +89,17 @@
         "accepted_complete": true
       },
       "fixes": [],
-      "send_back": ""
+      "send_back": "",
+      "recheck": true
     },
     "2112G-a": {
-      "blind_answer": "Screen only: cannot answer. With audio: a",
+      "blind_answer": "a",
       "q": {
         "self_explanatory": true,
         "fair_load": true,
         "level": true,
         "one_answer": true,
-        "tests_lesson": false,
+        "tests_lesson": true,
         "needs_material": true,
         "distractors_plausible": true,
         "benchmark_difficulty": true,
@@ -102,7 +107,8 @@
         "accepted_complete": true
       },
       "fixes": [],
-      "send_back": "Key found by matching 'am Sonntag' plus identical words ('lange geschlafen'), no Perfekt recognition needed; drop the day from the question (e.g. 'Was hat Daniel am Wochenende gemacht?') so only the tense separates the options."
+      "send_back": "",
+      "recheck": true
     }
   },
   "general": "Wrong options spoken; recording order kept; one-play announcement repeats both facts. M3 (54 words, dialogue, 2 plays) at 60 s is tight; about 65 s is more realistic, still inside the 300 s budget."

@@ -2,7 +2,7 @@
   "task": 2,
   "items": {
     "1011V-a": {
-      "blind_answer": "c Guten Abend!",
+      "blind_answer": "c",
       "q": {
         "self_explanatory": true,
         "fair_load": true,
@@ -16,7 +16,8 @@
         "accepted_complete": true
       },
       "fixes": [],
-      "send_back": ""
+      "send_back": "",
+      "recheck": true
     },
     "1021V-a": {
       "blind_answer": "a spreche",
@@ -36,21 +37,22 @@
       "send_back": ""
     },
     "1031V-a": {
-      "blind_answer": "b tina.rossi@mail.de (with audio). Without audio I also pick b: it is the convergence option (dot like a, .de like c).",
+      "blind_answer": "b (no-audio: not answerable; majority-feature guess gives c, a distractor)",
       "q": {
         "self_explanatory": true,
         "fair_load": true,
         "level": true,
         "one_answer": true,
         "tests_lesson": true,
-        "needs_material": false,
+        "needs_material": true,
         "distractors_plausible": true,
         "benchmark_difficulty": true,
         "cheat_ok": true,
         "accepted_complete": true
       },
       "fixes": [],
-      "send_back": "Answerable without audio: the key is the option that combines the features of both distractors; make one distractor share both features of the man's wrong repeat (e.g. tinarossi@mail.com) and another the middle (tina.rossi@mail.com), so convergence points to a wrong option."
+      "send_back": "",
+      "recheck": true
     },
     "2011V-a": {
       "blind_answer": "a Bett",
@@ -155,7 +157,7 @@
       "send_back": ""
     },
     "2051V-a": {
-      "blind_answer": "Original: a Nachspeisen. Rewritten version: a Getränke",
+      "blind_answer": "a",
       "q": {
         "self_explanatory": true,
         "fair_load": true,
@@ -169,9 +171,10 @@
         "accepted_complete": true
       },
       "fixes": [
-        "Lead-flagged leak resolved: original Nachspeisen/Vorspeisen hinged on the same Vor-/Nachspeise contrast as task 4's 2051V-b (key Vorspeise price, distractor the Nachspeise price), so the items were not independent. Rewritten to 'Bier, Wein und Wasser sind ___' a) Getränke b) Speisen c) Suppen; key stays a. Avoids every task-4 key word and the task-12 checkpoints Salat/Apfelsaft/Kuchen. Rewritten by the checker, so it needs one more blind check."
+        "(stage 3) Lead-flagged leak resolved: original Nachspeisen/Vorspeisen hinged on the same Vor-/Nachspeise contrast as task 4's 2051V-b (key Vorspeise price, distractor the Nachspeise price), so the items were not independent. Rewritten to 'Bier, Wein und Wasser sind ___' a) Getränke b) Speisen c) Suppen; key stays a. Avoids every task-4 key word and the task-12 checkpoints Salat/Apfelsaft/Kuchen. Rewritten by the checker, so it needs one more blind check."
       ],
-      "send_back": ""
+      "send_back": "",
+      "recheck": true
     }
   }
 }

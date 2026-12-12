@@ -70,7 +70,7 @@
       "send_back": ""
     },
     "2061V-a": {
-      "blind_answer": "Original: b telefoniere. Rewritten version: b arbeite",
+      "blind_answer": "b beantworte",
       "q": {
         "self_explanatory": true,
         "fair_load": true,
@@ -84,9 +84,11 @@
         "accepted_complete": true
       },
       "fixes": [
-        "Lead-flagged overlap resolved: 'telefoniere ... mit Kunden' was the key activity of task 10's 2061V-b ('Mit Kunden telefonieren'). Rewritten to '„Ich ___ jeden Tag am Computer.“' a) kopiere b) arbeite c) organisiere; key stays b; no telefonieren, Kunden, E-Mails or besuchen. Wrong-option reasons updated. Rewritten by the checker, so it needs one more blind check."
+        "(stage 3) Lead-flagged overlap resolved: 'telefoniere ... mit Kunden' was the key activity of task 10's 2061V-b ('Mit Kunden telefonieren'). Rewritten to '„Ich ___ jeden Tag am Computer.“' a) kopiere b) arbeite c) organisiere; key stays b; no telefonieren, Kunden, E-Mails or besuchen. Wrong-option reasons updated. Rewritten by the checker, so it needs one more blind check."
       ],
-      "send_back": ""
+      "send_back": "",
+      "recheck": true,
+      "recheck_round": 2
     },
     "1091V-a": {
       "blind_answer": "c mache",

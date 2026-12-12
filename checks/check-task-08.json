@@ -87,7 +87,7 @@
       "send_back": ""
     },
     "2072G-a": {
-      "blind_answer": "a bleiben Sie",
+      "blind_answer": "a",
       "q": {
         "self_explanatory": true,
         "fair_load": true,
@@ -95,13 +95,14 @@
         "one_answer": true,
         "tests_lesson": true,
         "needs_material": true,
-        "distractors_plausible": false,
+        "distractors_plausible": true,
         "benchmark_difficulty": true,
         "cheat_ok": true,
         "accepted_complete": true
       },
       "fixes": [],
-      "send_back": "Distractor b 'bleibt Sie' is not a form A1 learners typically produce in an imperative; swap for a real confusion (e.g. du-imperative 'bleib' to a patient addressed as Frau Ito, or 'bleibst'). Key and one-answer are fine; no leak with task 10 (2072G-b tests 'viel Tee trinken', no bed)."
+      "send_back": "",
+      "recheck": true
     },
     "1093G-a": {
       "blind_answer": "c keine",

@@ -42,7 +42,7 @@
         "fair_load": true,
         "level": true,
         "one_answer": true,
-        "tests_lesson": false,
+        "tests_lesson": true,
         "needs_material": true,
         "distractors_plausible": true,
         "benchmark_difficulty": true,
@@ -50,9 +50,11 @@
         "accepted_complete": true
       },
       "fixes": [
-        "counts_if 'hin und zurück': added 'Hin- und Rückfahrt', 'Rückfahrt' as accepted forms."
+        "(stage 3) counts_if 'hin und zurück': added 'Hin- und Rückfahrt', 'Rückfahrt' as accepted forms.",
+        "checkpoint 1 counts_if: also accepts the city name as shown in the translated instruction (Múnich, Monaco …), consistent with accepting 'Munich'"
       ],
-      "send_back": "Checkpoint 'München' scores knowledge of the German exonym (English 'Munich' = 0), which is world knowledge, not ticket buying; a learner who buys the ticket correctly loses ½. Use a destination with the same name in both languages and make the first checkpoint the ticket request (Fahrkarte / Ticket / einmal), or accept 'Munich'."
+      "send_back": "",
+      "recheck": true
     },
     "2033X-a": {
       "blind_answer": "Ich möchte ein Paket abholen.",

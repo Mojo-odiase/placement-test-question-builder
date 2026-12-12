@@ -147,8 +147,8 @@
    "question": "Was sagt die Ärztin? Kemal soll …",
    "options": {
     "a": "Tabletten nehmen",
-    "b": "Spazieren gehen",
-    "c": "Viel Tee trinken"
+    "b": "spazieren gehen",
+    "c": "viel Tee trinken"
    },
    "tokens": null,
    "instruction": "Read the question. Then listen. Choose a, b or c.",

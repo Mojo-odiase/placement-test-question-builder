@@ -2,21 +2,24 @@
   "task": 4,
   "items": {
     "2011V-b": {
-      "blind_answer": "b",
+      "blind_answer": "c",
       "q": {
         "self_explanatory": true,
         "fair_load": true,
         "level": true,
         "one_answer": true,
         "tests_lesson": true,
-        "needs_material": false,
+        "needs_material": true,
         "distractors_plausible": true,
         "benchmark_difficulty": true,
         "cheat_ok": true,
         "accepted_complete": true
       },
-      "fixes": [],
-      "send_back": "Answerable from world knowledge: of Sofa/Tisch/Bett only a table goes in a kitchen. Use options that could all stand in a kitchen (or a piece the text places in an unexpected room)."
+      "fixes": [
+        "clarity_check updated: options are now rooms, not furniture"
+      ],
+      "send_back": "",
+      "recheck": true
     },
     "2013X-a": {
       "blind_answer": "c",
@@ -32,8 +35,11 @@
         "cheat_ok": true,
         "accepted_complete": true
       },
-      "fixes": [],
-      "send_back": ""
+      "fixes": [
+        "wrong-option reason b corrected: 'klein' is not the nearest adjective (that is 'neu')"
+      ],
+      "send_back": "",
+      "recheck": true
     },
     "1082X-a": {
       "blind_answer": "a",

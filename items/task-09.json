@@ -16,7 +16,7 @@
    "id": "T09-M2",
    "kind": "text",
    "situation": "Sie suchen ein Zimmer für den Urlaub. Sie lesen eine Anzeige.",
-   "content": "Pension Seeblick\nEinzelzimmer: 45 € pro Nacht\nDoppelzimmer: 68 € pro Nacht\nFrühstück: 9 € pro Person\nAlle Zimmer haben ein Bad und WLAN. Nur die Doppelzimmer haben einen Balkon. Eine Küche gibt es leider nicht. Hunde sind leider nicht erlaubt. Zum Bahnhof sind es nur 5 Minuten zu Fuß.",
+   "content": "Pension Seeblick\nEinzelzimmer: 45 € pro Nacht\nDoppelzimmer: 68 € pro Nacht\nFrühstück: 9 € pro Person\nAlle Zimmer haben ein Bad und WLAN. Nur die Doppelzimmer haben einen Balkon. Hunde sind leider nicht erlaubt. Zum Bahnhof sind es nur 5 Minuten zu Fuß.",
    "time": 30
   },
   {
@@ -158,25 +158,25 @@
    "lesson": "2083X",
    "response": "mc",
    "material": "T09-M2",
-   "situation": "Sie suchen ein Zimmer für eine Nacht.",
-   "question": "Was haben alle Zimmer?",
+   "situation": null,
+   "question": "Welche Zimmer haben einen Balkon?",
    "options": {
-    "a": "einen Balkon",
-    "b": "eine Küche",
-    "c": "WLAN"
+    "a": "alle Zimmer",
+    "b": "die Einzelzimmer",
+    "c": "die Doppelzimmer"
    },
    "tokens": null,
    "instruction": "Read. Choose a, b or c.",
    "time": 20,
    "answer": "c",
    "wrong_options": {
-    "a": "Balkon is in the text, but only for 'die Doppelzimmer': the learner misses 'nur'.",
-    "b": "Küche is in the text, but 'gibt es leider nicht': the learner misses the negation."
+    "a": "'Alle Zimmer haben ein Bad und WLAN' is the sentence before: the learner misses 'Nur die Doppelzimmer'.",
+    "b": "Einzelzimmer and Doppelzimmer confused: the learner reads the room type without telling them apart."
    },
    "checkpoints": null,
-   "clarity_check": "Situation line gives the one fact needed (two people); options are three prices from the ad.",
-   "cheat_check": "All options are in the ad; the key needs 'zwei Personen' → Doppelzimmer, a detail only the German shows.",
-   "notes": "Einzelzimmer, Doppelzimmer, Frühstück, Person, Nacht are in the Goethe list. | REWRITE (lead, stage 5): rewritten: a price question was guessable from 'zwei Personen' (9 € too cheap, pick the higher price). Now all three options are room features named in the text."
+   "clarity_check": "Situation line plus the ad on screen; one question about one line of the ad, same choose-a-b-c format as every Lesen item.",
+   "cheat_check": "A translator gives the line in seconds, but the item is one of 8 in a tight 5 minutes; the detail ('nur') exists only in the German ad.",
+   "notes": "Einzelzimmer, Doppelzimmer, Frühstück, Person, Nacht are in the Goethe list. | REWRITE (lead, stage 5): rewritten: a price question was guessable from 'zwei Personen' (9 € too cheap, pick the higher price). Now all three options are room features named in the text. | REWRITE 2 (lead): second rewrite after re-check: 'Was haben alle Zimmer?' was answerable from world knowledge (WLAN). Now tests 'nur die Doppelzimmer' against 'alle Zimmer'; no common-sense answer."
   },
   {
    "id": "2063X-a",
@@ -225,7 +225,7 @@
    },
    "checkpoints": null,
    "clarity_check": "Short question with a day as the answer; three day options.",
-   "cheat_check": "The key is a paraphrase ('Ich habe am Montag frei' → 'nicht im Büro'), and the word 'Büro' points to the wrong day.",
+   "cheat_check": "The key is a paraphrase ('Ich habe am Montag frei' → 'arbeitet nicht'), and the word 'Büro' points to the wrong day.",
    "notes": "Tests understanding 'frei haben' through a paraphrase. No holiday names (2111V is in tasks 7 and 10). | REWRITE (lead, stage 5): Mittwoch now appears in the text (was guessable by elimination); question no longer repeats 'nicht im Büro'."
   },
   {

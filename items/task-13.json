@@ -132,7 +132,7 @@
    "checkpoints": [
     {
      "name": "Fahrkarte nach München",
-     "counts_if": "asks for a ticket (Fahrkarte, Ticket, Karte or 'einmal') to Munich; the city may be said as München or Munich. A ticket without a city, or another city, does not count.",
+     "counts_if": "asks for a ticket (Fahrkarte, Ticket, Karte or 'einmal') to Munich; the city may be said as München, as Munich, or as the name shown in the translated instruction (e.g. Múnich, Monaco). A ticket without a city, or another city, does not count.",
      "examples": [
       "eine Fahrkarte nach München",
       "einmal nach München"

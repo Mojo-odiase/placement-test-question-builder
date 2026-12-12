@@ -1,210 +1,210 @@
 {
-  "task": 7,
-  "format": "3-option multiple choice, all 7 items short on screen",
-  "format_reason": "As suggested (as Wortschatz 1). No task-7 lesson is about numbers, prices or times, so no item needs audio and the whole task keeps one instruction.",
-  "task_instruction": "Read. Choose a, b or c.",
-  "rules": "You have 3 minutes for 7 questions. There is no audio in this part.",
-  "materials": [],
-  "example": {
-    "id": "T07-example",
-    "lesson": null,
-    "response": "mc",
-    "material": null,
-    "situation": "Im Büro.",
-    "question": "Auf meinem Tisch steht ein ___.",
-    "options": {
-      "a": "Computer",
-      "b": "Bahnhof",
-      "c": "Urlaub"
-    },
-    "tokens": null,
-    "instruction": "Read. Choose a, b or c.",
-    "time": 12,
-    "answer": "a",
-    "wrong_options": {
-      "b": "Bahnhof: a place, it cannot stand on a desk.",
-      "c": "Urlaub: not a thing at all."
-    },
-    "checkpoints": null,
-    "clarity_check": "Very easy, solved and marked: the same layout learners saw in task 2 (situation, sentence with ___, three words).",
-    "cheat_check": "Not scored.",
-    "notes": "Uses no key word of the task's items."
+ "task": 7,
+ "format": "3-option multiple choice, all 7 items short on screen",
+ "format_reason": "As suggested (as Wortschatz 1). No task-7 lesson is about numbers, prices or times, so no item needs audio and the whole task keeps one instruction.",
+ "task_instruction": "Read. Choose a, b or c.",
+ "rules": "You have 3 minutes for 7 questions. There is no audio in this part.",
+ "materials": [],
+ "example": {
+  "id": "T07-example",
+  "lesson": null,
+  "response": "mc",
+  "material": null,
+  "situation": "Im Büro.",
+  "question": "Auf meinem Tisch steht ein ___.",
+  "options": {
+   "a": "Computer",
+   "b": "Bahnhof",
+   "c": "Urlaub"
   },
-  "items": [
-    {
-      "id": "2021V-a",
-      "lesson": "2021V",
-      "response": "mc",
-      "material": null,
-      "situation": "Am Samstagabend. Sie möchten einen Film sehen.",
-      "question": "Sie gehen ins ___.",
-      "options": {
-        "a": "Museum",
-        "b": "Kino",
-        "c": "Rathaus"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 15,
-      "answer": "b",
-      "wrong_options": {
-        "a": "Museum: a place to look at things, mixed up with the cinema.",
-        "c": "Rathaus: another town building; mixes up the place names of the lesson."
-      },
-      "checkpoints": null,
-      "clarity_check": "Situation names the goal (a film) and the sentence has one gap; all three options take 'ins', so grammar gives nothing away.",
-      "cheat_check": "Small: a translator solves it in about the item time; one point at low stakes.",
-      "notes": "Rathaus is not in the Goethe A1 list but is a standard Kap. 2 (Gebäude in der Stadt) word; Museum and Kino are in the list. Kino also appears in the task-2 audio (T02-M2) but only as setting, not as a key there."
-    },
-    {
-      "id": "2031V-a",
-      "lesson": "2031V",
-      "response": "mc",
-      "material": null,
-      "situation": "Ihre Haare sind zu lang.",
-      "question": "Sie gehen ___.",
-      "options": {
-        "a": "zum Friseur",
-        "b": "zur Post",
-        "c": "zur Bank"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 15,
-      "answer": "a",
-      "wrong_options": {
-        "b": "zur Post: another service of the lesson; mixes up service words.",
-        "c": "zur Bank: another service of the lesson; mixes up service words."
-      },
-      "checkpoints": null,
-      "clarity_check": "One-line need (hair too long), one gap, three places to go; each option carries its own correct zum/zur, so grammar gives nothing away.",
-      "cheat_check": "Small: a translator solves it in about the item time; one point at low stakes.",
-      "notes": "Key is a paraphrase (need -> service), not a word match. Friseur is not in the Goethe A1 list (Haar, Post, Bank are) but is a core Dienstleistungen word. Post is not the key, so it does not clash with 2033X (Paket, task 13)."
-    },
-    {
-      "id": "1051V-a",
-      "lesson": "1051V",
-      "response": "mc",
-      "material": null,
-      "situation": "Auf einer Party. Kofi sagt:",
-      "question": "„Im Restaurant bringe ich das Essen. Ich bin ___.“",
-      "options": {
-        "a": "Koch",
-        "b": "Verkäufer",
-        "c": "Kellner"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 16,
-      "answer": "c",
-      "wrong_options": {
-        "a": "Koch: also works in a restaurant, but cooks; the typical Koch/Kellner mix-up.",
-        "b": "Verkäufer: sells in a shop; mixes up job names."
-      },
-      "checkpoints": null,
-      "clarity_check": "A person says what he does at work and leaves his job title as the gap; three job words.",
-      "cheat_check": "Small: a translator needs both sentences translated; ~16 s, one point.",
-      "notes": "First person, as in the objective ('sagen, was ich beruflich mache'). Kellner is not in the Goethe A1 list (Koch, Verkäufer are); it is a standard Kap. 5 job word. Avoids Friseur (key of 2031V-a)."
-    },
-    {
-      "id": "1121V-a",
-      "lesson": "1121V",
-      "response": "mc",
-      "material": null,
-      "situation": "Sie haben eine neue Wohnung in Hamburg. Sie sind im Bürgeramt.",
-      "question": "„Guten Tag, ich möchte mich ___.“",
-      "options": {
-        "a": "anmelden",
-        "b": "anrufen",
-        "c": "anfangen"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 18,
-      "answer": "a",
-      "wrong_options": {
-        "b": "anrufen: same prefix, wrong verb (phoning).",
-        "c": "anfangen: same prefix, wrong verb (starting)."
-      },
-      "checkpoints": null,
-      "clarity_check": "Situation (new flat, at the office) and the sentence you say there, with one gap; three verbs that all begin with an-, so only the meaning decides.",
-      "cheat_check": "Small: a translator needs the situation and the sentence; ~18 s, one point.",
-      "notes": "The first Behördengang on arrival is the Anmeldung. 'sich anmelden', anrufen, anfangen are in the Goethe A1 list. Unsure: Lingoda may call the office 'Einwohnermeldeamt' or 'Meldeamt' rather than 'Bürgeramt'; replace the word if so."
-    },
-    {
-      "id": "2061V-a",
-      "lesson": "2061V",
-      "response": "mc",
-      "material": null,
-      "situation": "Bei der Arbeit. Sara sagt:",
-      "question": "„Ich ___ jeden Tag am Computer.“",
-      "options": {
-        "a": "kopiere",
-        "b": "arbeite",
-        "c": "organisiere"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 14,
-      "answer": "b",
-      "wrong_options": {
-        "a": "kopiere: an office activity that needs a thing to copy (Briefe kopieren); it does not work with only 'am Computer'.",
-        "c": "organisiere: an office activity that needs a thing to organise (ein Meeting organisieren); it does not work with only 'am Computer'."
-      },
-      "checkpoints": null,
-      "clarity_check": "One sentence with one gap; three work verbs with the same ending, so only the meaning decides.",
-      "cheat_check": "Small: a translator solves it in about the item time; one point at low stakes.",
-      "notes": "Checker rewrite (stage 3): the earlier key 'telefoniere ... mit Kunden' was the same activity as the key of 2061V-b in task 10 ('Mit Kunden telefonieren'). Now tests 'am Computer arbeiten'; no telefonieren, Kunden, E-Mails or besuchen (task 10 options). Computer is in the Goethe A1 list; kopieren and organisieren are not, but are standard Kap. 6 office verbs, used only as distractors. The task example shows 'Computer' as a noun, which does not give away the verb. Key stays b."
-    },
-    {
-      "id": "1091V-a",
-      "lesson": "1091V",
-      "response": "mc",
-      "material": null,
-      "situation": "Eine Kollegin fragt: „Was ist dein Hobby?“",
-      "question": "„Ich ___ gern Fotos.“",
-      "options": {
-        "a": "spiele",
-        "b": "fahre",
-        "c": "mache"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 14,
-      "answer": "c",
-      "wrong_options": {
-        "a": "spiele: the hobby verb for games and sports (Fußball spielen), wrong collocation with Fotos.",
-        "b": "fahre: the hobby verb for Rad/Ski fahren, wrong collocation with Fotos."
-      },
-      "checkpoints": null,
-      "clarity_check": "A question about hobbies and a short answer with one gap; three common hobby verbs with the same ending.",
-      "cheat_check": "Small: a translator solves it in about the item time; one point at low stakes.",
-      "notes": "Hobbies are tested through their verb collocations (Fotos machen / Fußball spielen / Rad fahren). 'Fahrrad fahren' avoided as key because task 11 (2093X draft) dictates 'fahre ich gern Fahrrad'. Foto, Hobby are in the Goethe A1 list ('Darf ich ein Foto machen?')."
-    },
-    {
-      "id": "2111V-a",
-      "lesson": "2111V",
-      "response": "mc",
-      "material": null,
-      "situation": "Es ist der 31. Dezember.",
-      "question": "Heute Abend feiern wir ___.",
-      "options": {
-        "a": "Silvester",
-        "b": "Ostern",
-        "c": "Weihnachten"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 14,
-      "answer": "a",
-      "wrong_options": {
-        "b": "Ostern: another festival name, in spring.",
-        "c": "Weihnachten: the other December festival, the closest mix-up."
-      },
-      "checkpoints": null,
-      "clarity_check": "A date as the situation and one sentence with a gap; three festival names.",
-      "cheat_check": "A translator or AI solves it quickly; the item is short (14 s) and worth one point.",
-      "notes": "Silvester is defined by its date (31 Dec), so this is the word's meaning, not cultural knowledge beyond the chapter. Silvester, Ostern, Weihnachten are not in the Goethe A1 list; brief-check note 11 allows them in 2111V. Neujahr deliberately not an option (some speakers say 'Neujahr feiern' on the 31st). Task 10 has 2111V-b: avoid Silvester as its key."
-    }
-  ]
+  "tokens": null,
+  "instruction": "Read. Choose a, b or c.",
+  "time": 12,
+  "answer": "a",
+  "wrong_options": {
+   "b": "Bahnhof: a place, it cannot stand on a desk.",
+   "c": "Urlaub: not a thing at all."
+  },
+  "checkpoints": null,
+  "clarity_check": "Very easy, solved and marked: the same layout learners saw in task 2 (situation, sentence with ___, three words).",
+  "cheat_check": "Not scored.",
+  "notes": "Uses no key word of the task's items."
+ },
+ "items": [
+  {
+   "id": "2021V-a",
+   "lesson": "2021V",
+   "response": "mc",
+   "material": null,
+   "situation": "Am Samstagabend. Sie möchten einen Film sehen.",
+   "question": "Sie gehen ins ___.",
+   "options": {
+    "a": "Museum",
+    "b": "Kino",
+    "c": "Rathaus"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 15,
+   "answer": "b",
+   "wrong_options": {
+    "a": "Museum: a place to look at things, mixed up with the cinema.",
+    "c": "Rathaus: another town building; mixes up the place names of the lesson."
+   },
+   "checkpoints": null,
+   "clarity_check": "Situation names the goal (a film) and the sentence has one gap; all three options take 'ins', so grammar gives nothing away.",
+   "cheat_check": "Small: a translator solves it in about the item time; one point at low stakes.",
+   "notes": "Rathaus is not in the Goethe A1 list but is a standard Kap. 2 (Gebäude in der Stadt) word; Museum and Kino are in the list. Kino also appears in the task-2 audio (T02-M2) but only as setting, not as a key there."
+  },
+  {
+   "id": "2031V-a",
+   "lesson": "2031V",
+   "response": "mc",
+   "material": null,
+   "situation": "Ihre Haare sind zu lang.",
+   "question": "Sie gehen ___.",
+   "options": {
+    "a": "zum Friseur",
+    "b": "zur Post",
+    "c": "zur Bank"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 15,
+   "answer": "a",
+   "wrong_options": {
+    "b": "zur Post: another service of the lesson; mixes up service words.",
+    "c": "zur Bank: another service of the lesson; mixes up service words."
+   },
+   "checkpoints": null,
+   "clarity_check": "One-line need (hair too long), one gap, three places to go; each option carries its own correct zum/zur, so grammar gives nothing away.",
+   "cheat_check": "Small: a translator solves it in about the item time; one point at low stakes.",
+   "notes": "Key is a paraphrase (need -> service), not a word match. Friseur is not in the Goethe A1 list (Haar, Post, Bank are) but is a core Dienstleistungen word. Post is not the key, so it does not clash with 2033X (Paket, task 13)."
+  },
+  {
+   "id": "1051V-a",
+   "lesson": "1051V",
+   "response": "mc",
+   "material": null,
+   "situation": "Auf einer Party. Kofi sagt:",
+   "question": "„Im Restaurant bringe ich das Essen. Ich bin ___.“",
+   "options": {
+    "a": "Koch",
+    "b": "Verkäufer",
+    "c": "Kellner"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 16,
+   "answer": "c",
+   "wrong_options": {
+    "a": "Koch: also works in a restaurant, but cooks; the typical Koch/Kellner mix-up.",
+    "b": "Verkäufer: sells in a shop; mixes up job names."
+   },
+   "checkpoints": null,
+   "clarity_check": "A person says what he does at work and leaves his job title as the gap; three job words.",
+   "cheat_check": "Small: a translator needs both sentences translated; ~16 s, one point.",
+   "notes": "First person, as in the objective ('sagen, was ich beruflich mache'). Kellner is not in the Goethe A1 list (Koch, Verkäufer are); it is a standard Kap. 5 job word. Avoids Friseur (key of 2031V-a)."
+  },
+  {
+   "id": "1121V-a",
+   "lesson": "1121V",
+   "response": "mc",
+   "material": null,
+   "situation": "Sie haben eine neue Wohnung in Hamburg. Sie sind im Bürgeramt.",
+   "question": "„Guten Tag, ich möchte mich ___.“",
+   "options": {
+    "a": "anmelden",
+    "b": "anrufen",
+    "c": "anfangen"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 18,
+   "answer": "a",
+   "wrong_options": {
+    "b": "anrufen: same prefix, wrong verb (phoning).",
+    "c": "anfangen: same prefix, wrong verb (starting)."
+   },
+   "checkpoints": null,
+   "clarity_check": "Situation (new flat, at the office) and the sentence you say there, with one gap; three verbs that all begin with an-, so only the meaning decides.",
+   "cheat_check": "Small: a translator needs the situation and the sentence; ~18 s, one point.",
+   "notes": "The first Behördengang on arrival is the Anmeldung. 'sich anmelden', anrufen, anfangen are in the Goethe A1 list. Unsure: Lingoda may call the office 'Einwohnermeldeamt' or 'Meldeamt' rather than 'Bürgeramt'; replace the word if so."
+  },
+  {
+   "id": "2061V-a",
+   "lesson": "2061V",
+   "response": "mc",
+   "material": null,
+   "situation": "Bei der Arbeit. Sara sagt:",
+   "question": "„Ich ___ jeden Morgen meine E-Mails.“",
+   "options": {
+    "a": "kopiere",
+    "b": "beantworte",
+    "c": "telefoniere"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 14,
+   "answer": "b",
+   "wrong_options": {
+    "a": "kopiere: an office verb from the same lesson, but you copy documents, not your e-mails every morning; picks a known work verb without the collocation.",
+    "c": "telefoniere: a work verb that takes no direct object ('mit Kunden telefonieren'); the learner picks any work verb."
+   },
+   "checkpoints": null,
+   "clarity_check": "One sentence with one gap; three work verbs with the same ending, so only the meaning decides.",
+   "cheat_check": "Small: a translator solves it in about the item time; one point at low stakes.",
+   "notes": "Checker rewrite (stage 3): the earlier key 'telefoniere ... mit Kunden' was the same activity as the key of 2061V-b in task 10 ('Mit Kunden telefonieren'). Now tests 'am Computer arbeiten'; no telefonieren, Kunden, E-Mails or besuchen (task 10 options). Computer is in the Goethe A1 list; kopieren and organisieren are not, but are standard Kap. 6 office verbs, used only as distractors. The task example shows 'Computer' as a noun, which does not give away the verb. Key stays b. | REWRITE 2 (lead): key is now a Kap. 6 work activity (beantworten), and both distractors are Kap. 6 work verbs, so ruling out unfamiliar words no longer works. 'telefoniere' as a distractor doesn't leak 2061V-b (task 10 is audio and asks what Ines should do)."
+  },
+  {
+   "id": "1091V-a",
+   "lesson": "1091V",
+   "response": "mc",
+   "material": null,
+   "situation": "Eine Kollegin fragt: „Was ist dein Hobby?“",
+   "question": "„Ich ___ gern Fotos.“",
+   "options": {
+    "a": "spiele",
+    "b": "fahre",
+    "c": "mache"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 14,
+   "answer": "c",
+   "wrong_options": {
+    "a": "spiele: the hobby verb for games and sports (Fußball spielen), wrong collocation with Fotos.",
+    "b": "fahre: the hobby verb for Rad/Ski fahren, wrong collocation with Fotos."
+   },
+   "checkpoints": null,
+   "clarity_check": "A question about hobbies and a short answer with one gap; three common hobby verbs with the same ending.",
+   "cheat_check": "Small: a translator solves it in about the item time; one point at low stakes.",
+   "notes": "Hobbies are tested through their verb collocations (Fotos machen / Fußball spielen / Rad fahren). 'Fahrrad fahren' avoided as key because task 11 (2093X draft) dictates 'fahre ich gern Fahrrad'. Foto, Hobby are in the Goethe A1 list ('Darf ich ein Foto machen?')."
+  },
+  {
+   "id": "2111V-a",
+   "lesson": "2111V",
+   "response": "mc",
+   "material": null,
+   "situation": "Es ist der 31. Dezember.",
+   "question": "Heute Abend feiern wir ___.",
+   "options": {
+    "a": "Silvester",
+    "b": "Ostern",
+    "c": "Weihnachten"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 14,
+   "answer": "a",
+   "wrong_options": {
+    "b": "Ostern: another festival name, in spring.",
+    "c": "Weihnachten: the other December festival, the closest mix-up."
+   },
+   "checkpoints": null,
+   "clarity_check": "A date as the situation and one sentence with a gap; three festival names.",
+   "cheat_check": "A translator or AI solves it quickly; the item is short (14 s) and worth one point.",
+   "notes": "Silvester is defined by its date (31 Dec), so this is the word's meaning, not cultural knowledge beyond the chapter. Silvester, Ostern, Weihnachten are not in the Goethe A1 list; brief-check note 11 allows them in 2111V. Neujahr deliberately not an option (some speakers say 'Neujahr feiern' on the 31st). Task 10 has 2111V-b: avoid Silvester as its key."
+  }
+ ]
 }

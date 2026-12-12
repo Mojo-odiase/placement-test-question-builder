@@ -74,7 +74,7 @@
     "b": "Wohnzimmer is where a TV often is: the learner guesses from habit instead of reading the room word."
    },
    "checkpoints": null,
-   "clarity_check": "Same layout as the example; the question names the room and the options are three pieces of furniture from the text.",
+   "clarity_check": "Same layout as the example; the question names one piece of furniture and the options are three rooms from the text.",
    "cheat_check": "All three options are in the text; only knowing which room word goes with which furniture word gives the key. A photo translation still takes longer than reading 6 short sentences.",
    "notes": "Hinges on room words (Küche, Wohnzimmer, Schlafzimmer) and furniture (Tisch, Sofa, Bett). Task 2 also tests 2011V: please check that its key word is not Küche/Tisch. 'Stuhl' and 'Wohnzimmer' are not in the Goethe list but are core words of this lesson (Wohnzimmer = Wohnen + Zimmer). | REWRITE (lead, stage 5): rewritten: the old options were answerable from world knowledge (only a table fits a kitchen). A TV can stand in any of the three rooms; the key is the less typical room, so guessing from habit fails."
   },
@@ -96,7 +96,7 @@
    "answer": "c",
    "wrong_options": {
     "a": "'alt' belongs to the sofa: the learner takes the adjective from the wrong piece of furniture.",
-    "b": "'klein' belongs to the kitchen: the learner takes the nearest adjective, not the one for Bett."
+    "b": "'klein' belongs to the kitchen: the learner takes an adjective from another room, not the one for Bett."
    },
    "checkpoints": null,
    "clarity_check": "One-word question about one piece of furniture; three one-word adjectives that all appear in the text.",

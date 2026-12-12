@@ -73,7 +73,7 @@ def main():
                           '\n'.join(f'{k}) {v}' for k, v in sorted(wo.items())),
                           '\n'.join(f"{c['name']}: {c['counts_if']}" for c in cp), it.get('clarity_check', ''),
                           it.get('cheat_check', ''), it.get('notes', ''), ck_txt,
-                          (f"{rt.get('verdict')}: {rt.get('why','')}" if rt else '')])
+                          (f"{rt.get('verdict')}: {rt.get('why','')}" + (f" Fix: {rt['fix']}" if rt.get('fix') else '') + (' [verdict is from before the stage-5 rewrite]' if 'REWRITE' in (it.get('notes') or '') else '') if rt else '')])
             if ck or rt:
                 crows.append([it['id'], n] + [{True: 'yes', False: 'no'}.get(ck.get('q', {}).get(q), '') for q in Q] +
                              [ck.get('blind_answer', ''), '\n'.join(ck.get('fixes', [])), ck.get('send_back', ''),

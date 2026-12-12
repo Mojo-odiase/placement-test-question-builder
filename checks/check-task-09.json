@@ -53,7 +53,7 @@
       },
       "fixes": [],
       "send_back": "",
-      "note": "Key is verbatim in the text (word-spotting), easy but fair."
+      "recheck": true
     },
     "2091V-a": {
       "blind_answer": "b",
@@ -73,21 +73,26 @@
       "send_back": ""
     },
     "2083X-a": {
-      "blind_answer": "c",
+      "blind_answer": "c die Doppelzimmer (no text: no common-sense answer)",
       "q": {
         "self_explanatory": true,
         "fair_load": true,
         "level": true,
         "one_answer": true,
         "tests_lesson": true,
-        "needs_material": false,
+        "needs_material": true,
         "distractors_plausible": true,
         "benchmark_difficulty": true,
         "cheat_ok": true,
         "accepted_complete": true
       },
-      "fixes": [],
-      "send_back": "Guessable without the text: 9 € is too cheap for a room and 'zwei Personen' points to the higher of 45/68. Make all three options room prices, with the key not the highest."
+      "fixes": [
+        "item situation 'für eine Nacht' removed (contradicted the material line 'für den Urlaub', irrelevant to the question)",
+        "stale clarity_check and cheat_check (prices, zwei Personen) updated"
+      ],
+      "send_back": "",
+      "recheck": true,
+      "recheck_round": 2
     },
     "2063X-a": {
       "blind_answer": "a",
@@ -104,9 +109,10 @@
         "accepted_complete": true
       },
       "fixes": [
-        "wrong_options.c: replaced 'a guess…' with the A1 mistake it represents (Raum 21 → 12, digit order)."
+        "(stage 3) wrong_options.c: replaced 'a guess…' with the A1 mistake it represents (Raum 21 → 12, digit order)."
       ],
-      "send_back": ""
+      "send_back": "",
+      "recheck": true
     },
     "2113X-a": {
       "blind_answer": "b",
@@ -115,15 +121,18 @@
         "fair_load": true,
         "level": true,
         "one_answer": true,
-        "tests_lesson": false,
+        "tests_lesson": true,
         "needs_material": true,
-        "distractors_plausible": false,
+        "distractors_plausible": true,
         "benchmark_difficulty": true,
         "cheat_ok": true,
         "accepted_complete": true
       },
-      "fixes": [],
-      "send_back": "Mittwoch isn't in the text, so 'Dienstag … wieder im Büro' plus elimination gives Montag without understanding 'frei haben'; put the third day in the text with a plausible trap."
+      "fixes": [
+        "stale cheat_check updated ('nicht im Büro' → 'arbeitet nicht')"
+      ],
+      "send_back": "",
+      "recheck": true
     },
     "1122X-a": {
       "blind_answer": "c",
@@ -140,7 +149,8 @@
         "accepted_complete": true
       },
       "fixes": [],
-      "send_back": ""
+      "send_back": "",
+      "recheck": true
     }
   }
 }

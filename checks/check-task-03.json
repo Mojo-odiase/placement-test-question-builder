@@ -70,12 +70,12 @@
       "send_back": ""
     },
     "1043G-a": {
-      "blind_answer": "b trinken Sie (but c 'Was trinken?' also seemed acceptable)",
+      "blind_answer": "b",
       "q": {
         "self_explanatory": true,
         "fair_load": true,
         "level": true,
-        "one_answer": false,
+        "one_answer": true,
         "tests_lesson": true,
         "needs_material": true,
         "distractors_plausible": true,
@@ -84,7 +84,8 @@
         "accepted_complete": true
       },
       "fixes": [],
-      "send_back": "Option c 'trinken' gives 'Guten Tag! Was trinken?', a colloquial elliptical waiter question (cf. 'Noch was trinken?'), so a second answer is defensible; replace c with a form that is clearly wrong (e.g. 'trinkst Sie')."
+      "send_back": "",
+      "recheck": true
     },
     "1103G-a": {
       "blind_answer": "a einen",
