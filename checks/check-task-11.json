@@ -1,0 +1,77 @@
+{
+  "task": 11,
+  "items": {
+    "1012X-b": {
+      "blind_answer": "Screen only: cannot answer. With audio: Wie heißen Sie und wie schreibt man das?",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": "",
+      "note": "Tests the spelling request receptively, not spelling itself; acceptable since 1012X-a in task 5 tests spelled letters."
+    },
+    "1032X-a": {
+      "blind_answer": "Screen only: cannot answer. With audio: Ich bin dreißig Jahre alt und verheiratet.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2082G-b": {
+      "blind_answer": "Screen only: cannot answer (situation 'Im Hotel' gives the topic, not the sentence). With audio: Ich möchte ein Zimmer für zwei Nächte.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [
+        "Accepted list had 4 of the 16 umlaut/ae-oe-ue and zwei/2 combinations; added the 12 mixed ones (the notes already said mixed spellings count)."
+      ],
+      "send_back": ""
+    },
+    "2093X-a": {
+      "blind_answer": "Screen only: cannot answer. With audio: Am Wochenende fahre ich gern Fahrrad.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    }
+  },
+  "general": "Sentences natural, 6-8 words, everyday words; material and typing times realistic."
+}

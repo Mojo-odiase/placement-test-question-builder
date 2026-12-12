@@ -1,0 +1,126 @@
+{
+  "task": 12,
+  "items": {
+    "1072X-a": {
+      "blind_answer": "Ja, gern, am Donnerstag um 15 Uhr.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "1082X-b": {
+      "blind_answer": "Meine Arbeit beginnt um 8 Uhr und ist um 17 Uhr zu Ende. (Task 4's 1082X-a asks the lunch break time; no leak.)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2123X-b": {
+      "blind_answer": "Ja, ich komme gern und bringe einen Kuchen mit. (Task 4's 2123X-a asks the reply deadline; no leak.)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2053X-a": {
+      "blind_answer": "Einen Salat und einen Apfelsaft, bitte.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "1052X-a": {
+      "blind_answer": "Meine Kollegen sind lustig und mein Chef ist jung.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "1092X-a": {
+      "blind_answer": "Ich koche gern, aber ich sehe nicht gern fern.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2103X-a": {
+      "blind_answer": "Ich war in Spanien und es war schön. (now: Frankreich)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [
+        "Place checkpoint Spain -> France (instruction, model answers, checkpoint, cheat_check, notes): task 6's email shows 'Im Urlaub in Spanien ... Es war sehr schön' and task 4 shows 'Spanien' on screen before this item, which hands over the German word the checkpoint requires. Frankreich appears in no other task and is in the Goethe A1 list."
+      ],
+      "send_back": ""
+    }
+  }
+}

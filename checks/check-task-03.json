@@ -1,0 +1,141 @@
+{
+  "task": 3,
+  "items": {
+    "1013G-a": {
+      "blind_answer": "b Die",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "1023G-a": {
+      "blind_answer": "c wohnt",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "1033G-a": {
+      "blind_answer": "a ist",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "1083G-a": {
+      "blind_answer": "c trinke ich Kaffee",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "1043G-a": {
+      "blind_answer": "b trinken Sie (but c 'Was trinken?' also seemed acceptable)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": false,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": "Option c 'trinken' gives 'Guten Tag! Was trinken?', a colloquial elliptical waiter question (cf. 'Noch was trinken?'), so a second answer is defensible; replace c with a form that is clearly wrong (e.g. 'trinkst Sie')."
+    },
+    "1103G-a": {
+      "blind_answer": "a einen",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2042G-a": {
+      "blind_answer": "c Dieser",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2052G-a": {
+      "blind_answer": "b war",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    }
+  }
+}

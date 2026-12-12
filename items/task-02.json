@@ -236,20 +236,20 @@
       "response": "mc",
       "material": null,
       "situation": "Im Restaurant. Sie lesen die Speisekarte.",
-      "question": "Kuchen und Eis sind ___.",
-      "options": {"a": "Nachspeisen", "b": "Vorspeisen", "c": "Getränke"},
+      "question": "Bier, Wein und Wasser sind ___.",
+      "options": {"a": "Getränke", "b": "Speisen", "c": "Suppen"},
       "tokens": null,
       "instruction": "Read. Choose a, b or c.",
       "time": 13,
       "answer": "a",
       "wrong_options": {
-        "b": "Vorspeisen: the Vor-/Nach- mix-up, the typical menu-word error.",
-        "c": "Getränke: wrong menu section (drinks)."
+        "b": "Speisen: the other main menu heading (food); mixes up the two parts of the Speisekarte, Speisen und Getränke.",
+        "c": "Suppen: a menu section for something you also drink from a bowl; picked by learners who only think 'liquid'."
       },
       "checkpoints": null,
-      "clarity_check": "Situation (reading the menu) and one short sentence with a gap; three menu-section words.",
+      "clarity_check": "Situation (reading the menu) and one short sentence with a gap; three menu-heading words.",
       "cheat_check": "Small: a translator solves it in about the item time; one point at low stakes.",
-      "notes": "Unsure whether Lingoda uses 'Nachspeise', 'Nachtisch' or 'Dessert' (none is in the Goethe A1 list). If the chapter uses 'Dessert(s)', change the key word, keep the Vor-/Nach- logic only if 'Vorspeise' is taught. Task 4 has 2051V-b (menu text): avoid this sentence there."
+      "notes": "Checker rewrite (stage 3): the earlier key Nachspeisen vs Vorspeisen hinged on the same Vor-/Nachspeise contrast as 2051V-b in task 4 (key: Vorspeise price, distractor: the Nachspeise price), so the two items were not independent. Now tests the menu headings Speisen / Getränke (Getränk, Speise(karte) are in the Goethe A1 list). Avoids Vorspeise, Hauptgericht, Nachspeise, Kuchen, Salat and Apfelsaft (keys or checkpoints in tasks 4, 5 and 12). Key stays a."
     }
   ]
 }

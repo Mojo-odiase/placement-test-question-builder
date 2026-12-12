@@ -1,0 +1,126 @@
+{
+  "task": 7,
+  "items": {
+    "2021V-a": {
+      "blind_answer": "b Kino",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2031V-a": {
+      "blind_answer": "a zum Friseur",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "1051V-a": {
+      "blind_answer": "c Kellner",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "1121V-a": {
+      "blind_answer": "a anmelden ('Bürgeramt' may not be Lingoda's word, writer flagged it; meaning is clear from the situation)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2061V-a": {
+      "blind_answer": "Original: b telefoniere. Rewritten version: b arbeite",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [
+        "Lead-flagged overlap resolved: 'telefoniere ... mit Kunden' was the key activity of task 10's 2061V-b ('Mit Kunden telefonieren'). Rewritten to '„Ich ___ jeden Tag am Computer.“' a) kopiere b) arbeite c) organisiere; key stays b; no telefonieren, Kunden, E-Mails or besuchen. Wrong-option reasons updated. Rewritten by the checker, so it needs one more blind check."
+      ],
+      "send_back": ""
+    },
+    "1091V-a": {
+      "blind_answer": "c mache",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2111V-a": {
+      "blind_answer": "a Silvester (task 10's 2111V-b key is Hochzeit; Silvester is only a spoken distractor there, so no leak)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    }
+  }
+}

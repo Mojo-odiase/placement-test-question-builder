@@ -1,0 +1,417 @@
+{
+  "1011V-a": {
+    "verdict": "falls",
+    "why": "'Abend' in the situation line matches 'Guten Abend': a test-wise learner picks it without knowing greetings; translator also trivial.",
+    "fix": "Change the situation to 'Es ist 20 Uhr. Sie kommen zu Frau Nowak.' so no option repeats a situation word."
+  },
+  "1021V-a": {
+    "verdict": "weak",
+    "why": "Camera-translator overlay (~8–12 s) shows the meaning; the answer drops out (~10 s vs ~17 s available); tight but fits.",
+    "fix": "accept"
+  },
+  "1031V-a": {
+    "verdict": "weak",
+    "why": "Blind: the key is the 'middle' option (each distractor differs from it in one feature: .com / no dot), so a test-wise guess finds it without audio.",
+    "fix": "Replace c 'tinarossi@mail.de' with 'tinarossi@mail.com' (exactly what the man says); the majority-feature guess then points to a distractor."
+  },
+  "2011V-a": {
+    "verdict": "weak",
+    "why": "Camera-translator overlay (~8–12 s) shows the meaning; the answer drops out ('bedroom … bed'); fits only just inside ~17 s.",
+    "fix": "accept"
+  },
+  "1071V-a": {
+    "verdict": "holds",
+    "why": "Audio only; options morgen / am Sonntag / heute are all spoken, nothing on screen helps.",
+    "fix": ""
+  },
+  "1081V-a": {
+    "verdict": "weak",
+    "why": "Camera-translator overlay (~8–12 s) shows the meaning; the answer drops out (options translate to call / buy / see); tight fit.",
+    "fix": "accept"
+  },
+  "2121V-a": {
+    "verdict": "weak",
+    "why": "Camera-translator overlay (~8–12 s) shows the meaning; the answer drops out ('goes to Canada … farewell party'); tight fit.",
+    "fix": "accept"
+  },
+  "1041V-a": {
+    "verdict": "weak",
+    "why": "Camera-translator overlay (~8–12 s) shows the meaning; the answer drops out ('would like'); tight fit.",
+    "fix": "accept"
+  },
+  "1101V-a": {
+    "verdict": "weak",
+    "why": "Camera-translator overlay (~8–12 s) shows the meaning; the answer drops out ('fruit: apples and bananas'); tight fit.",
+    "fix": "accept"
+  },
+  "2051V-a": {
+    "verdict": "weak",
+    "why": "Camera-translator overlay (~8–12 s) shows the meaning; the answer drops out ('desserts'); tight fit.",
+    "fix": "accept"
+  },
+  "1013G-a": {
+    "verdict": "falls",
+    "why": "Translator useless (Der/Die/Das all = 'the'), but Chatbot photo round-trip (~15–25 s: snap, ask, read reply) fits ~34 s available.",
+    "fix": "accept"
+  },
+  "1023G-a": {
+    "verdict": "falls",
+    "why": "Chatbot photo round-trip (~15–25 s: snap, ask, read reply) fits ~34 s available; translator alone does not help.",
+    "fix": "accept"
+  },
+  "1033G-a": {
+    "verdict": "falls",
+    "why": "Translator alone gives it ('is / has / are'); chatbot also fits.",
+    "fix": "accept"
+  },
+  "1083G-a": {
+    "verdict": "falls",
+    "why": "Chatbot photo round-trip (~15–25 s: snap, ask, read reply) fits; translator alone does not separate the word orders.",
+    "fix": "accept"
+  },
+  "1043G-a": {
+    "verdict": "falls",
+    "why": "Chatbot photo round-trip (~15–25 s: snap, ask, read reply) fits; translator alone does not separate the word orders.",
+    "fix": "accept"
+  },
+  "1103G-a": {
+    "verdict": "falls",
+    "why": "Chatbot photo round-trip (~15–25 s: snap, ask, read reply) fits; translator does not help with the ending.",
+    "fix": "accept"
+  },
+  "2042G-a": {
+    "verdict": "falls",
+    "why": "Chatbot photo round-trip (~15–25 s: snap, ask, read reply) fits; translator does not help with the ending.",
+    "fix": "accept"
+  },
+  "2052G-a": {
+    "verdict": "falls",
+    "why": "Translator alone gives it ('was'); fastest cheat in the task.",
+    "fix": "accept"
+  },
+  "2011V-b": {
+    "verdict": "falls",
+    "why": "Blind: answerable from world knowledge — only a table belongs in a kitchen (sofa, bed don't); plus translator.",
+    "fix": "Ask 'Was ist alt?' with a) das Sofa b) das Bett c) der Tisch (text: 'altes Sofa', Bett 'neu'); all three are furniture, none excluded by common sense."
+  },
+  "2013X-a": {
+    "verdict": "falls",
+    "why": "Overlay translation of the text (~20 s) is as fast as A1 reading; 'neu und sehr groß' survives translation.",
+    "fix": "accept"
+  },
+  "1082X-a": {
+    "verdict": "falls",
+    "why": "Overlay translation of the text (~20 s) is as fast as A1 reading; times survive translation; the 'aber morgen erst' contrast is clear in English.",
+    "fix": "accept"
+  },
+  "2041V-a": {
+    "verdict": "falls",
+    "why": "Overlay translation of the text (~20 s) is as fast as A1 reading; colour words survive translation.",
+    "fix": "accept"
+  },
+  "2123X-a": {
+    "verdict": "falls",
+    "why": "Overlay translation of the text (~20 s) is as fast as A1 reading; 'bis Mittwoch' survives translation.",
+    "fix": "accept"
+  },
+  "2051V-b": {
+    "verdict": "falls",
+    "why": "Overlay translation of the text (~20 s) is as fast as A1 reading; 'starter 4,50 €' survives translation.",
+    "fix": "accept"
+  },
+  "1101V-b": {
+    "verdict": "falls",
+    "why": "Overlay translation of the text (~20 s) is as fast as A1 reading; inference (no meat → vegetable pasta) is trivial in L1 or for a chatbot.",
+    "fix": "accept"
+  },
+  "1012X-a": {
+    "verdict": "holds",
+    "why": "Audio only; phone dictation of a spelled, unfamiliar name is unreliable and needs setup before play.",
+    "fix": ""
+  },
+  "1031V-b": {
+    "verdict": "weak",
+    "why": "Phone dictation/live transcription held to the speaker renders the digit groups verbatim; needs setup, but then it is copy work.",
+    "fix": "accept"
+  },
+  "1061V-a": {
+    "verdict": "holds",
+    "why": "Screen shows only the empty field; transcript would show both 18:15 and 18:45, learner must still follow the correction.",
+    "fix": ""
+  },
+  "1062X-a": {
+    "verdict": "holds",
+    "why": "Screen shows only the empty field; 'halb fünf' must be heard.",
+    "fix": ""
+  },
+  "1041V-b": {
+    "verdict": "holds",
+    "why": "All three foods are spoken (Kuchen not available, Salat refused); no screen clue.",
+    "fix": ""
+  },
+  "1042X-a": {
+    "verdict": "holds",
+    "why": "All three prices are spoken or contrasted (drei siebzig / dreizehn / dreißig); no screen clue.",
+    "fix": ""
+  },
+  "2102G-a": {
+    "verdict": "falls",
+    "why": "One photo of the email + 'fill the gaps' → a chatbot returns all six forms in ~25–30 s; the best points-per-cheat in the test.",
+    "fix": "accept"
+  },
+  "2012G-a": {
+    "verdict": "falls",
+    "why": "One photo of the email + 'fill the gaps' → a chatbot returns all six forms in ~25–30 s; the best points-per-cheat in the test.",
+    "fix": "accept"
+  },
+  "1073G-a": {
+    "verdict": "falls",
+    "why": "One photo of the email + 'fill the gaps' → a chatbot returns all six forms in ~25–30 s; the best points-per-cheat in the test.",
+    "fix": "accept"
+  },
+  "2082G-a": {
+    "verdict": "falls",
+    "why": "One photo of the email + 'fill the gaps' → a chatbot returns all six forms in ~25–30 s; the best points-per-cheat in the test.",
+    "fix": "accept"
+  },
+  "1063G-a": {
+    "verdict": "falls",
+    "why": "One photo of the email + 'fill the gaps' → a chatbot returns all six forms in ~25–30 s; the best points-per-cheat in the test.",
+    "fix": "accept"
+  },
+  "2122G-a": {
+    "verdict": "falls",
+    "why": "One photo of the email + 'fill the gaps' → a chatbot returns all six forms in ~25–30 s; the best points-per-cheat in the test.",
+    "fix": "accept"
+  },
+  "2021V-a": {
+    "verdict": "falls",
+    "why": "Camera-translator overlay (~8–12 s) shows the meaning; the answer drops out 'watch a film → cinema' (~10 s vs ~25 s available).",
+    "fix": "accept"
+  },
+  "2031V-a": {
+    "verdict": "falls",
+    "why": "Camera-translator overlay (~8–12 s) shows the meaning; the answer drops out 'hair too long → hairdresser' (~10 s vs ~25 s available).",
+    "fix": "accept"
+  },
+  "1051V-a": {
+    "verdict": "falls",
+    "why": "Camera-translator overlay (~8–12 s) shows the meaning; the answer drops out 'I bring the food → waiter' (~10 s vs ~25 s available).",
+    "fix": "accept"
+  },
+  "1121V-a": {
+    "verdict": "falls",
+    "why": "Camera-translator overlay (~8–12 s) shows the meaning; the answer drops out 'new flat, citizens office → register' (~10 s vs ~25 s available).",
+    "fix": "accept"
+  },
+  "2061V-a": {
+    "verdict": "falls",
+    "why": "Camera-translator overlay (~8–12 s) shows the meaning; the answer drops out 'every day with customers → phone' (~10 s vs ~25 s available).",
+    "fix": "accept"
+  },
+  "1091V-a": {
+    "verdict": "falls",
+    "why": "Camera-translator overlay (~8–12 s) shows the meaning; the answer drops out 'take photos' (~10 s vs ~25 s available).",
+    "fix": "accept"
+  },
+  "2111V-a": {
+    "verdict": "falls",
+    "why": "Camera-translator overlay (~8–12 s) shows the meaning; the answer drops out '31 December → New Year's Eve' (~10 s vs ~25 s available).",
+    "fix": "accept"
+  },
+  "1113G-a": {
+    "verdict": "falls",
+    "why": "Chatbot photo round-trip (~15–25 s: snap, ask, read reply) fits ~37 s; translator does not help with der/den/dem.",
+    "fix": "accept"
+  },
+  "2032G-a": {
+    "verdict": "falls",
+    "why": "Chatbot photo round-trip (~15–25 s: snap, ask, read reply) fits; translator does not help with the article.",
+    "fix": "accept"
+  },
+  "1053G-a": {
+    "verdict": "falls",
+    "why": "Chatbot photo round-trip (~15–25 s: snap, ask, read reply) fits; translator does not help with the ending.",
+    "fix": "accept"
+  },
+  "1123G-a": {
+    "verdict": "falls",
+    "why": "Chatbot photo round-trip (~15–25 s: snap, ask, read reply) fits; translator does not help with the ending.",
+    "fix": "accept"
+  },
+  "2062G-a": {
+    "verdict": "falls",
+    "why": "Chatbot photo round-trip (~15–25 s: snap, ask, read reply) fits; translator does not separate the forms.",
+    "fix": "accept"
+  },
+  "2072G-a": {
+    "verdict": "falls",
+    "why": "Chatbot photo round-trip (~15–25 s: snap, ask, read reply) fits; translator does not separate the forms.",
+    "fix": "accept"
+  },
+  "1093G-a": {
+    "verdict": "falls",
+    "why": "Chatbot photo round-trip (~15–25 s: snap, ask, read reply) fits; nicht/kein/keine all translate as 'no/not'.",
+    "fix": "accept"
+  },
+  "2092G-a": {
+    "verdict": "falls",
+    "why": "Translator partly gives it ('warmer'); chatbot certainly fits.",
+    "fix": "accept"
+  },
+  "2101V-a": {
+    "verdict": "falls",
+    "why": "Overlay translation of the 40–70-word text (~20 s) is as fast as A1 reading; 'no holiday by the sea, we hike' survives translation.",
+    "fix": "accept"
+  },
+  "1111V-a": {
+    "verdict": "falls",
+    "why": "Overlay translation of the 40–70-word text (~20 s) is as fast as A1 reading; 'by train' survives translation.",
+    "fix": "accept"
+  },
+  "2081V-a": {
+    "verdict": "falls",
+    "why": "Overlay translation of the 40–70-word text (~20 s) is as fast as A1 reading; 'campsite' survives translation.",
+    "fix": "accept"
+  },
+  "2091V-a": {
+    "verdict": "falls",
+    "why": "Overlay translation of the 40–70-word text (~20 s) is as fast as A1 reading; 'today the sun shines' survives translation.",
+    "fix": "accept"
+  },
+  "2083X-a": {
+    "verdict": "falls",
+    "why": "Overlay translation of the 40–70-word text (~20 s) is as fast as A1 reading; 'double room 68 €' + 'two people' is trivial in L1.",
+    "fix": "accept"
+  },
+  "2063X-a": {
+    "verdict": "falls",
+    "why": "Overlay translation of the 40–70-word text (~20 s) is as fast as A1 reading; 'not at 9 … at 11' survives translation.",
+    "fix": "accept"
+  },
+  "2113X-a": {
+    "verdict": "falls",
+    "why": "Overlay translation of the 40–70-word text (~20 s) is as fast as A1 reading; 'I'm off on Monday' survives translation.",
+    "fix": "accept"
+  },
+  "1122X-a": {
+    "verdict": "falls",
+    "why": "Overlay translation of the 40–70-word text (~20 s) is as fast as A1 reading; shopping list survives translation.",
+    "fix": "accept"
+  },
+  "2022G-a": {
+    "verdict": "weak",
+    "why": "Blind: two options start 'Ausgang, dann …', so 'Zu Gleis 4' looks like the odd one out → 50 % guess without audio.",
+    "fix": "Optional: c 'Zu Gleis 4' → 'Gleis 4, dann links'; the majority-feature guess then points to a distractor. Low priority."
+  },
+  "2023X-a": {
+    "verdict": "holds",
+    "why": "One play; all three times are on screen but 10:12 and 10:50 are also spoken; no clue.",
+    "fix": ""
+  },
+  "2061V-b": {
+    "verdict": "holds",
+    "why": "All three actions are spoken with days; no screen clue.",
+    "fix": ""
+  },
+  "2072G-b": {
+    "verdict": "falls",
+    "why": "Blind: world knowledge — a doctor tells a sick man to drink tea, not to do sport or go to work. Answerable without audio.",
+    "fix": "Make all three options plausible doctor advice: options 'Tabletten nehmen / Viel Tee trinken / Spazieren gehen'; audio: 'Die Ärztin sagt: Nehmen Sie keine Tabletten. Trinken Sie viel Tee. Und gehen Sie heute nicht spazieren.'"
+  },
+  "2111V-b": {
+    "verdict": "holds",
+    "why": "Geburtstag and Silvester are spoken as distractors; no screen clue.",
+    "fix": ""
+  },
+  "2112G-a": {
+    "verdict": "holds",
+    "why": "All three activities spoken with different days; no screen clue.",
+    "fix": ""
+  },
+  "1012X-b": {
+    "verdict": "weak",
+    "why": "Phone dictation (German voice input) held to the speaker transcribes the 6–9 words verbatim; retyping takes ~10–15 s, inside 2 plays + 20 s. Needs setup, speaker not headphones.",
+    "fix": "accept"
+  },
+  "1032X-a": {
+    "verdict": "weak",
+    "why": "Phone dictation (German voice input) held to the speaker transcribes the 6–9 words verbatim; retyping takes ~10–15 s, inside 2 plays + 20 s. Needs setup, speaker not headphones.",
+    "fix": "accept"
+  },
+  "2082G-b": {
+    "verdict": "weak",
+    "why": "Phone dictation (German voice input) held to the speaker transcribes the 6–9 words verbatim; retyping takes ~10–15 s, inside 2 plays + 20 s. Needs setup, speaker not headphones.",
+    "fix": "accept"
+  },
+  "2093X-a": {
+    "verdict": "weak",
+    "why": "Phone dictation (German voice input) held to the speaker transcribes the 6–9 words verbatim; retyping takes ~10–15 s, inside 2 plays + 20 s. Needs setup, speaker not headphones.",
+    "fix": "accept"
+  },
+  "1072X-a": {
+    "verdict": "falls",
+    "why": "The L1 content line 'yes, Thursday at 3 pm' typed into a translator gives a full-score German reply; type + read + retype ~25–35 s vs 60 s. The German message need not be read.",
+    "fix": "accept"
+  },
+  "1082X-b": {
+    "verdict": "falls",
+    "why": "The L1 content line 'work starts at 8, ends at 5' typed into a translator gives a full-score German reply; type + read + retype ~25–35 s vs 60 s. The German message need not be read.",
+    "fix": "accept"
+  },
+  "2123X-b": {
+    "verdict": "falls",
+    "why": "The L1 content line 'yes, I'm coming and bring a cake' typed into a translator gives a full-score German reply; type + read + retype ~25–35 s vs 60 s. The German message need not be read.",
+    "fix": "accept"
+  },
+  "2053X-a": {
+    "verdict": "falls",
+    "why": "The L1 content line 'a salad and an apple juice' typed into a translator gives a full-score German reply; type + read + retype ~25–35 s vs 60 s. The German message need not be read.",
+    "fix": "accept"
+  },
+  "1052X-a": {
+    "verdict": "falls",
+    "why": "The L1 content line 'colleagues funny, boss young' typed into a translator gives a full-score German reply; type + read + retype ~25–35 s vs 60 s. The German message need not be read.",
+    "fix": "accept"
+  },
+  "1092X-a": {
+    "verdict": "falls",
+    "why": "The L1 content line 'like cooking, not watching TV' typed into a translator gives a full-score German reply; type + read + retype ~25–35 s vs 60 s. The German message need not be read.",
+    "fix": "accept"
+  },
+  "2103X-a": {
+    "verdict": "falls",
+    "why": "The L1 content line 'I was in Spain, it was beautiful' typed into a translator gives a full-score German reply; type + read + retype ~25–35 s vs 60 s. The German message need not be read.",
+    "fix": "accept"
+  },
+  "1102X-a": {
+    "verdict": "falls",
+    "why": "Translator on the L1 content line 'where is the milk?' (~10–15 s), then read it aloud: ~20 s vs ~50 s. One take doesn't help: the learner decides when to press record.",
+    "fix": "accept"
+  },
+  "2043X-a": {
+    "verdict": "falls",
+    "why": "Translator on the L1 content line 'size M? how much?' (~10–15 s), then read it aloud: ~20 s vs ~50 s. One take doesn't help: the learner decides when to press record.",
+    "fix": "accept"
+  },
+  "1112X-a": {
+    "verdict": "falls",
+    "why": "Translator on the L1 content line 'one return ticket to Munich' (~10–15 s), then read it aloud: ~20 s vs ~50 s. One take doesn't help: the learner decides when to press record.",
+    "fix": "accept"
+  },
+  "2033X-a": {
+    "verdict": "falls",
+    "why": "Translator on the L1 content line 'pick up a parcel' (~10–15 s), then read it aloud: ~20 s vs ~50 s. One take doesn't help: the learner decides when to press record.",
+    "fix": "accept"
+  },
+  "2071V-a": {
+    "verdict": "falls",
+    "why": "Translator on the L1 content line 'my head hurts' (~10–15 s), then read it aloud: ~20 s vs ~50 s. One take doesn't help: the learner decides when to press record.",
+    "fix": "accept"
+  },
+  "2073X-a": {
+    "verdict": "falls",
+    "why": "Translator on the L1 content line 'appointment tomorrow' (~10–15 s), then read it aloud: ~20 s vs ~50 s. One take doesn't help: the learner decides when to press record.",
+    "fix": "accept"
+  }
+}

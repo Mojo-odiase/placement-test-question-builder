@@ -1,0 +1,110 @@
+{
+  "task": 6,
+  "items": {
+    "2102G-a": {
+      "blind_answer": "b",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2012G-a": {
+      "blind_answer": "a",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "1073G-a": {
+      "blind_answer": "c",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2082G-a": {
+      "blind_answer": "c",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": "",
+      "note": "Checked: no option also correct (möchten/möchtest ungrammatical after ich; no mögen/wollen forms). Task 11 2082G-b (hotel room dictation) comes later and doesn't leak."
+    },
+    "1063G-a": {
+      "blind_answer": "a",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2122G-a": {
+      "blind_answer": "b",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [
+        "wrong_options.a: example changed from '(hilfst du mich)' to '(kannst du mich helfen)' to match the gap sentence."
+      ],
+      "send_back": ""
+    }
+  }
+}

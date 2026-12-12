@@ -1,0 +1,109 @@
+{
+  "task": 13,
+  "items": {
+    "1102X-a": {
+      "blind_answer": "Entschuldigung, wo ist die Milch?",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2043X-a": {
+      "blind_answer": "Haben Sie die Jacke in Größe M, und was kostet sie?",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "1112X-a": {
+      "blind_answer": "Eine Fahrkarte nach München, hin und zurück, bitte.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": false,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [
+        "counts_if 'hin und zurück': added 'Hin- und Rückfahrt', 'Rückfahrt' as accepted forms."
+      ],
+      "send_back": "Checkpoint 'München' scores knowledge of the German exonym (English 'Munich' = 0), which is world knowledge, not ticket buying; a learner who buys the ticket correctly loses ½. Use a destination with the same name in both languages and make the first checkpoint the ticket request (Fahrkarte / Ticket / einmal), or accept 'Munich'."
+    },
+    "2033X-a": {
+      "blind_answer": "Ich möchte ein Paket abholen.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2071V-a": {
+      "blind_answer": "Ich habe Kopfschmerzen. / Mein Kopf tut weh.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "2073X-a": {
+      "blind_answer": "Ich möchte bitte einen Termin für morgen.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    }
+  }
+}

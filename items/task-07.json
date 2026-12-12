@@ -137,10 +137,10 @@
       "response": "mc",
       "material": null,
       "situation": "Bei der Arbeit. Sara sagt:",
-      "question": "„Ich ___ jeden Tag mit Kunden.“",
+      "question": "„Ich ___ jeden Tag am Computer.“",
       "options": {
         "a": "kopiere",
-        "b": "telefoniere",
+        "b": "arbeite",
         "c": "organisiere"
       },
       "tokens": null,
@@ -148,13 +148,13 @@
       "time": 14,
       "answer": "b",
       "wrong_options": {
-        "a": "kopiere: an office activity that needs a thing to copy; it does not work with only 'mit Kunden'.",
-        "c": "organisiere: an office activity that needs a thing to organise; it does not work with only 'mit Kunden'."
+        "a": "kopiere: an office activity that needs a thing to copy (Briefe kopieren); it does not work with only 'am Computer'.",
+        "c": "organisiere: an office activity that needs a thing to organise (ein Meeting organisieren); it does not work with only 'am Computer'."
       },
       "checkpoints": null,
-      "clarity_check": "One sentence with one gap; three office verbs with the same ending (two of them long), so only the meaning decides.",
+      "clarity_check": "One sentence with one gap; three work verbs with the same ending, so only the meaning decides.",
       "cheat_check": "Small: a translator solves it in about the item time; one point at low stakes.",
-      "notes": "Task 10 has 2061V-b (audio); that writer should not make 'telefonieren' the key. Kunde and telefonieren are in the Goethe A1 list; kopieren and organisieren are not, but are standard office verbs for Kap. 6. 'organisiere' (not 'drucke') so the key is not the only long option."
+      "notes": "Checker rewrite (stage 3): the earlier key 'telefoniere ... mit Kunden' was the same activity as the key of 2061V-b in task 10 ('Mit Kunden telefonieren'). Now tests 'am Computer arbeiten'; no telefonieren, Kunden, E-Mails or besuchen (task 10 options). Computer is in the Goethe A1 list; kopieren and organisieren are not, but are standard Kap. 6 office verbs, used only as distractors. The task example shows 'Computer' as a noun, which does not give away the verb. Key stays b."
     },
     {
       "id": "1091V-a",

@@ -1,0 +1,116 @@
+{
+  "task": 5,
+  "items": {
+    "1012X-a": {
+      "blind_answer": "Screen only: cannot answer. With audio: Ojukwu",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "1031V-b": {
+      "blind_answer": "Screen only: cannot answer. With audio: 030 45 61 17",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [
+        "Added accepted spacings '0 30 45 61 17', '0 30 456117' and mixed 'null drei null 45 61 17'."
+      ],
+      "send_back": "",
+      "note": "Minor realism: Berlin numbers after 030 have 7-8 digits, this has 6. Not sent back. Grader should ideally ignore spaces in this field."
+    },
+    "1061V-a": {
+      "blind_answer": "Screen only: cannot answer. With audio: 18:45",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [
+        "Added accepted '18:45h', '18:45 h', '18 Uhr funfundvierzig' (u without e), '6:45/6.45 Uhr abends', 'Viertel vor sieben am Abend', 'viertel vor 7 am Abend'."
+      ],
+      "send_back": ""
+    },
+    "1062X-a": {
+      "blind_answer": "Screen only: cannot answer. With audio: 16:30 / halb fünf",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [
+        "Added accepted '16:30h', '16:30 h', '1630 Uhr', '04:30 Uhr', 'halb funf' + Uhr/am Nachmittag/nachmittags (u without e), 'halb 5 nachmittags/am Nachmittag', 'halb fünf/fuenf Uhr nachmittags', '4:30/4.30 (Uhr) nachmittags', '4 Uhr 30 nachmittags', 'vier Uhr dreißig/dreissig nachmittags'."
+      ],
+      "send_back": ""
+    },
+    "1041V-b": {
+      "blind_answer": "Screen only: cannot answer. With audio: b (Brötchen)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": ""
+    },
+    "1042X-a": {
+      "blind_answer": "Screen only: weak guess c by convergence (7,30 shares one feature with each distractor), not reliable. With audio: c (7,30 Euro)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "level": true,
+        "one_answer": true,
+        "tests_lesson": true,
+        "needs_material": true,
+        "distractors_plausible": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      },
+      "fixes": [],
+      "send_back": "",
+      "note": "Mild convergence cue (3,70 looks like a digit swap of 7,30); typical of number distractors, not sent back. Red team may look at it."
+    }
+  },
+  "general": "Audio natural; wrong options spoken; questions in recording order; material times realistic (M1 110 s for 93 words incl. slow spelling, 2 plays). Validator WARN (two response formats) is fixed by the requirements."
+}

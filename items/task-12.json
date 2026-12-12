@@ -219,17 +219,17 @@
       "question": null,
       "options": null,
       "tokens": null,
-      "instruction": "Read the message. Write a reply. Write: you were in Spain, and it was beautiful.",
+      "instruction": "Read the message. Write a reply. Write: you were in France, and it was beautiful.",
       "time": 45,
-      "answer": ["Ich war in Spanien und es war sehr schön.", "Ich bin in Spanien gewesen. Es war toll!"],
+      "answer": ["Ich war in Frankreich und es war sehr schön.", "Ich bin in Frankreich gewesen. Es war toll!"],
       "wrong_options": null,
       "checkpoints": [
-        {"name": "Spanien", "counts_if": "names Spain as the place: Spanien (any spelling that is clearly the German word, e.g. Spanian, Schpanien). The English or learner-language name (Spain, España) does not count; nor does a city or region instead of Spanien.", "examples": ["in Spanien"]},
+        {"name": "Frankreich", "counts_if": "names France as the place: Frankreich (any spelling that is clearly the German word, e.g. Frankraich, Frankreisch). The English or learner-language name (France, Francia) does not count; nor does a city or region instead of Frankreich.", "examples": ["in Frankreich"]},
         {"name": "schön", "counts_if": "says the holiday was good in a positive word: schön, wunderschön, toll, super, gut, sehr gut, wunderbar, prima, klasse, fantastisch. A neutral or negative word (okay, interessant, langweilig) or no evaluation does not count.", "examples": ["Es war schön."]}
       ],
       "clarity_check": "The friend's two short questions match the two points in the content line (where, how).",
-      "cheat_check": "Fixed place and evaluation: an AI reply scores no more than 'Spanien, schön'.",
-      "notes": "Draft left the place free; fixed to Spain so the place checkpoint needs the German name and two raters check the same word. Tense (war / bin gewesen) is not scored. Task 1 asks for the learner's own country, not a holiday place, so no overlap."
+      "cheat_check": "Fixed place and evaluation: an AI reply scores no more than 'Frankreich, schön'.",
+      "notes": "Draft left the place free; fixed to France so the place checkpoint needs the German name and two raters check the same word. Tense (war / bin gewesen) is not scored. Task 1 asks for the learner's own country, not a holiday place, so no overlap. Checker fix (stage 3): Spain -> France, because task 6 (T06 email: 'Im Urlaub in Spanien ... Es war sehr schön') and task 4 ('Kunden aus Spanien') show the German word for the place checkpoint on screen earlier; Frankreich appears in no other task (Goethe A1 list: 'Aus Frankreich.')."
     }
   ]
 }

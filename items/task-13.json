@@ -84,7 +84,7 @@
       "wrong_options": null,
       "checkpoints": [
         {"name": "München", "counts_if": "names Munich with the German name: München (also 'Münchn', 'Munchen' if clearly München). The English 'Munich' or another city does not count.", "examples": ["nach München"]},
-        {"name": "hin und zurück", "counts_if": "asks for a return ticket: hin und zurück, 'und zurück', Rückfahrkarte. 'einfach' or no ticket type does not count.", "examples": ["hin und zurück"]}
+        {"name": "hin und zurück", "counts_if": "asks for a return ticket: hin und zurück, 'und zurück', Rückfahrkarte, Hin- und Rückfahrt, Rückfahrt. 'einfach' or no ticket type does not count.", "examples": ["hin und zurück"]}
       ],
       "clarity_check": "The counter is on screen; the content line gives the city and the ticket type.",
       "cheat_check": "One take, 20 s: the scored content is two set words, so a translated sentence earns nothing extra.",

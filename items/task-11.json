@@ -115,13 +115,13 @@
       "tokens": null,
       "instruction": "Listen. Type the sentence.",
       "time": 20,
-      "answer": ["Ich möchte ein Zimmer für zwei Nächte.", "Ich moechte ein Zimmer fuer zwei Naechte.", "Ich möchte ein Zimmer für 2 Nächte.", "Ich moechte ein Zimmer fuer 2 Naechte."],
+      "answer": ["Ich möchte ein Zimmer für zwei Nächte.", "Ich moechte ein Zimmer fuer zwei Naechte.", "Ich möchte ein Zimmer für 2 Nächte.", "Ich moechte ein Zimmer fuer 2 Naechte.", "Ich möchte ein Zimmer für zwei Naechte.", "Ich möchte ein Zimmer für 2 Naechte.", "Ich möchte ein Zimmer fuer zwei Nächte.", "Ich möchte ein Zimmer fuer 2 Nächte.", "Ich möchte ein Zimmer fuer zwei Naechte.", "Ich möchte ein Zimmer fuer 2 Naechte.", "Ich moechte ein Zimmer für zwei Nächte.", "Ich moechte ein Zimmer für 2 Nächte.", "Ich moechte ein Zimmer für zwei Naechte.", "Ich moechte ein Zimmer für 2 Naechte.", "Ich moechte ein Zimmer fuer zwei Nächte.", "Ich moechte ein Zimmer fuer 2 Nächte."],
       "scoring": "1 / ⅔ / ⅓ / 0 (existing grader)",
       "wrong_options": null,
       "checkpoints": null,
       "clarity_check": "Same screen as the solved example: play button, plays left, one text box.",
       "cheat_check": "Nothing to paste: the sentence exists only as audio, played twice without pause.",
-      "notes": "Draft kept. 2082G-a in task 6 is a different setting (email to a friend, 'Ich möchte gern für alle kochen') with different key words; no hotel or room in task 6. Mixed spellings (e.g. 'möchte' with 'fuer') count as well."
+      "notes": "Draft kept. 2082G-a in task 6 is a different setting (email to a friend, 'Ich möchte gern für alle kochen') with different key words; no hotel or room in task 6. Mixed spellings (e.g. 'möchte' with 'fuer') count as well; all 16 umlaut/number combinations are listed (checker fix)."
     },
     {
       "id": "2093X-a",

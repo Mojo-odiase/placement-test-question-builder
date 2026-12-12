@@ -165,7 +165,7 @@
       "answer": "a",
       "wrong_options": {
         "b": "9 Uhr is the old time ('nicht um 9 Uhr'): the learner takes the first time and misses 'nicht'.",
-        "c": "Not in the text; a guess for a learner who didn't find the time line."
+        "c": "Not a time in the text: the learner takes the number from 'Raum 21' and turns the digits round (21/12), a typical A1 number confusion."
       },
       "checkpoints": null,
       "clarity_check": "The question repeats 'Treffen' and 'Dienstag' from the first line of the email; options are clock times.",
