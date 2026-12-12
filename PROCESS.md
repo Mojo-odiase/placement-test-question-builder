@@ -35,22 +35,18 @@ Every rule from `feedback/run-1.md` Part 2 applies at stages 2–5. Every change
 
 ## 3 Blind check
 
-Checkers see the item JSON **without** the writer's reasoning: they run `python3 -I tools/blind.py NN`, which prints the learner view (instruction, example, situation, material, question, options) without answers, wrong-option reasons, clarity or cheat checks. They first answer every item themselves from that view, then compare with the key, then answer the brief's 10 yes/no questions.
+Checkers see the item JSON **without** the writer's reasoning: they run `python3 -I tools/blind.py NN`, which prints the learner view (instruction, example, situation, material, question, options) without answers, wrong-option reasons, clarity or cheat checks. They first answer every item themselves from that view, then compare with the key, then answer the brief's 10 yes/no questions plus the four feedback questions in `.claude/agents/item-checker.md`.
 
 - Clear-cut fixes (typo, missing accepted answer, an option longer than 4 words, a word above level with an obvious A1 replacement): fix it in the item and log it.
 - Anything else: "no" with a one-line reason; the item goes back.
 
 ## 4 Red team
 
-Simulate a learner with a phone: translator plus chatbot. For each task, estimate whether a translate-and-ask move fits inside the task time per item, using the item's `time` and the length of visible text. Report items that fall and a suggested change that keeps clarity. Audio items: check that nothing on screen gives away the answer without the audio.
+Simulate a learner with a phone: translator plus chatbot. Rate each item `holds` / `risk accepted` / `fix needed` (feedback Part 3.3): `risk accepted` when the brief keeps the format on purpose, `fix needed` only with a concrete fix that keeps clarity. Audio items: check that nothing on screen gives away the answer without the audio.
 
-## 5 Rewrite
+## 5 Rewrite and re-check
 
-Rewrite items that a checker or the red team sent back. Clarity wins over cheat resistance. Changed items get one more blind check.
-
-## 5 Rewrite and re-check (details)
-
-The writer (or lead) rewrites items that are `sent back` or rated `fix needed`, bumps `version`, logs the change, and sets `fixed_in_version` on the round that triggered it. A checker who didn't write the change re-checks it in a new round. Repeat until every item's latest round is `pass` or `fixed by checker`.
+Clarity wins over cheat resistance. The writer (or lead) rewrites items that are `sent back` or rated `fix needed`, bumps `version`, logs the change, and sets `fixed_in_version` on the round that triggered it. A checker who didn't write the change re-checks it in a new round. Repeat until every item's latest round is `pass` or `fixed by checker`.
 
 ## 6 Autochecks, validate and build
 
