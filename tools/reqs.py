@@ -12,6 +12,26 @@ import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+# Theme names for results (feedback run 1, Part 1). Old name -> (DE, EN). Themes not listed keep their name.
+THEMES = {
+    'Ich und andere': ('Persönliche Angaben und Sprache im Kurs', 'Personal details and language in class'),
+    'Zeit, Termine, Einladungen': ('Die Uhrzeit sagen und Pläne machen', 'Telling the time and making plans'),
+    'Arbeit, Ämter, Arzt': ('Bei der Arbeit und beim Arzt', 'At work and at the doctor'),
+    'Freizeit, Wetter, Feste': ('Freizeit und Wetter', 'Free time and the weather'),
+    'Einkaufen und Essen': ('Einkaufen und Essen', 'Shopping and food'),
+    'Unterwegs in der Stadt': ('Unterwegs in der Stadt', 'Getting around town'),
+}
+
+def items_dir():
+    """--items DIR on any tool's command line, else items/."""
+    a = sys.argv
+    return os.path.abspath(a[a.index('--items') + 1]) if '--items' in a else os.path.join(ROOT, 'items')
+
+def theme_names(theme):
+    num, _, name = theme.partition(' ')
+    de, en = THEMES.get(name, (name, ''))
+    return f'{num} {de}', en
+
 def cells(line):
     return [c.strip() for c in line.strip().strip('|').split('|')]
 
@@ -36,7 +56,8 @@ def parse(path=os.path.join(ROOT, 'REQUIREMENTS.md')):
         lesson = r['Lesson']
         n = seen.get(lesson, 0); seen[lesson] = n + 1
         extra = {k: v for k, v in r.items() if k not in ('Theme', 'Chapter', 'Lesson', 'Objective', 'Skill · group')}
-        rows.append({'task': cur, 'task_name': tasks[cur]['name'], 'minutes': tasks[cur]['minutes'],
+        th_de, th_en = theme_names(r['Theme'])
+        rows.append({'task': cur, 'theme_de': th_de, 'theme_en': th_en, 'task_name': tasks[cur]['name'], 'minutes': tasks[cur]['minutes'],
                      'theme': r['Theme'], 'chapter': r['Chapter'], 'lesson': lesson, 'objective': r['Objective'],
                      'skill': sk.strip(), 'group': grp.strip(), 'extra': extra, 'id': f'{lesson}-{"abcdefgh"[n]}'})
     return tasks, rows

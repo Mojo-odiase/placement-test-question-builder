@@ -4,10 +4,10 @@
 |---|---|---|
 | 1 Sense check | `context-researcher` (small) | `research/brief-check.md` |
 | 2 Write | `item-writer`, one per task pair | `items/task-NN.json` |
-| 3 Blind check | `item-checker`, never on its own tasks | `checks/check-task-NN.json`, fixes in items |
-| 4 Red team | `red-team` | `checks/redteam.md`, `checks/redteam.json` |
-| 5 Rewrite | writer or lead | items updated; re-check changed items |
-| 6 Validate and build | lead | `python3 -I tools/validate.py`, `python3 -I tools/build_xlsx.py` → `out/a1-check-items.xlsx` |
+| 3 Blind check | `item-checker`, never on its own tasks | `checks/task-NN.json` (round 1), fixes in items |
+| 4 Red team | `red-team` | `checks/redteam.json` (round 1), `checks/redteam.md` |
+| 5 Rewrite and re-check | writer or lead, then a fresh checker | items with `version` + `change_log`; new rounds in `checks/` |
+| 6 Autochecks, validate and build | lead | `tools/autochecks.py` → `checks/autochecks.md`; `tools/validate.py`; `tools/build_xlsx.py` → `out/a1-check-items.xlsx` |
 
 ## 1 Sense check (small role)
 
@@ -31,6 +31,8 @@ One writer per task pair. Each writer:
 - runs `python3 -I tools/validate.py --task NN` until it reports 0 errors;
 - records in `notes` any deviation from a suggested format or draft, with a one-line reason.
 
+Every rule from `feedback/run-1.md` Part 2 applies at stages 2–5. Every change after the first check bumps the item's `version` and adds a `change_log` line, and every check or red-team verdict is recorded as a new round naming the version it saw (FORMAT §8). Nothing that was sent back may end up recorded as "pass" without a re-check round.
+
 ## 3 Blind check
 
 Checkers see the item JSON **without** the writer's reasoning: they run `python3 -I tools/blind.py NN`, which prints the learner view (instruction, example, situation, material, question, options) without answers, wrong-option reasons, clarity or cheat checks. They first answer every item themselves from that view, then compare with the key, then answer the brief's 10 yes/no questions.
@@ -46,6 +48,12 @@ Simulate a learner with a phone: translator plus chatbot. For each task, estimat
 
 Rewrite items that a checker or the red team sent back. Clarity wins over cheat resistance. Changed items get one more blind check.
 
-## 6 Validate and build
+## 5 Rewrite and re-check (details)
 
-`validate.py` must report 0 errors for all tasks. Warnings are reviewed and either fixed or explained in the item's `notes`. Then build the Excel file.
+The writer (or lead) rewrites items that are `sent back` or rated `fix needed`, bumps `version`, logs the change, and sets `fixed_in_version` on the round that triggered it. A checker who didn't write the change re-checks it in a new round. Repeat until every item's latest round is `pass` or `fixed by checker`.
+
+## 6 Autochecks, validate and build
+
+1. `python3 -I tools/autochecks.py`: read `checks/autochecks.md`. Every word-matching or number-format flag is fixed or explained in the item's `notes`. Every word outside the Goethe list is either fixed, listed in `lesson_words`, or turned into a `course_team_questions` entry.
+2. `python3 -I tools/validate.py`: 0 errors; warnings fixed or explained in `notes`.
+3. `python3 -I tools/build_xlsx.py`, commit, push.
