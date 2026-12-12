@@ -38,6 +38,7 @@ Every text or recording that items refer to is a material, even if only one item
 
 - Audio `content` is the exact script. Every line starts with the speaker and a colon (`Frau:`, `Mann:`, `Ansage:`, `Ärztin:` …). Spelled letters with dashes: `O – K – A`. Numbers in words as spoken, digits in brackets only if needed for the voice actor: `null eins sieben zwei (0172)`.
 - Text `content` is exactly what the screen shows. Text type in `situation` (e.g. "Eine Nachricht von Ihrer Kollegin.").
+- Form tasks: put the empty form as shown on screen in an extra `form` field of the audio material.
 - A material used only by the example gets an id ending in `-EX` (e.g. `T02-EX`). Its time counts towards the task budget like any other.
 - Lesen texts 30–80 words; Sprachbausteine email 60–90 words with gaps written `(1)` … `(6)`, the example gap `(0)`.
 

@@ -21,6 +21,8 @@ def show(it, mats, audio_seen):
             else: out.append(f"(text {m['id']} as above)")
         else:
             out.append(f"[AUDIO {m['id']}, plays {m.get('plays')}] {m.get('situation','')}")
+            if m.get('form') and m['id'] not in audio_seen:
+                out.append('FORM ON SCREEN:\n' + m['form']); audio_seen.add(m['id'])
     out.append('Instruction: ' + str(it.get('instruction', '')))
     if it.get('question'): out.append('Q: ' + it['question'])
     if it.get('options'): out += [f"  {k}) {v}" for k, v in sorted(it['options'].items())]

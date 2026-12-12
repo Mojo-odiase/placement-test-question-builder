@@ -1,0 +1,193 @@
+{
+  "task": 6,
+  "format": "One email with 6 gaps, 3 options each (on screen)",
+  "format_reason": "As suggested.",
+  "task_instruction": "Read the email. Choose a, b or c for each gap.",
+  "rules": "There is one email with 6 gaps. You have 4 minutes. Gap (0) is an example.",
+  "materials": [
+    {
+      "id": "T06-M1",
+      "kind": "text",
+      "situation": "Eine Freundin schreibt Ihnen eine E-Mail.",
+      "content": "Hallo Sofia,\nich (0) wieder in Hamburg. Im Urlaub in Spanien habe ich viele Fotos (1). Es war sehr schön und das Wetter war gut.\n(2) Bruder Leon ist jetzt auch hier. Er bleibt zwei Wochen.\nHast du am (3) Juni Zeit? Das ist ein Samstag. Ich (4) gern für alle kochen. Wir essen (5) 19 Uhr. Kannst du (6) bitte beim Einkaufen helfen?\nLiebe Grüße\nElif",
+      "time": 60
+    }
+  ],
+  "example": {
+    "id": "T06-example",
+    "lesson": null,
+    "response": "mc",
+    "material": "T06-M1",
+    "situation": null,
+    "question": "(0)",
+    "options": {
+      "a": "bist",
+      "b": "bin",
+      "c": "ist"
+    },
+    "tokens": null,
+    "instruction": "Read the email. Choose a, b or c for each gap.",
+    "time": 10,
+    "answer": "b",
+    "wrong_options": {
+      "a": "du-form of sein after ich",
+      "c": "er/sie/es-form of sein after ich"
+    },
+    "checkpoints": null,
+    "clarity_check": "Shown solved with b marked: the learner sees that each number in the email is a gap and a/b/c below it fills that gap.",
+    "cheat_check": "Unscored.",
+    "notes": "Tests sein (ich bin), which is not one of this task's lessons, so the example gives nothing away."
+  },
+  "items": [
+    {
+      "id": "2102G-a",
+      "lesson": "2102G",
+      "response": "mc",
+      "material": "T06-M1",
+      "situation": null,
+      "question": "(1)",
+      "options": {
+        "a": "machen",
+        "b": "gemacht",
+        "c": "macht"
+      },
+      "tokens": null,
+      "instruction": "Read the email. Choose a, b or c for each gap.",
+      "time": 20,
+      "answer": "b",
+      "wrong_options": {
+        "a": "infinitive after haben, as after a modal verb (habe … machen)",
+        "c": "present tense form without ge-…-t (habe … macht)"
+      },
+      "checkpoints": null,
+      "clarity_check": "Same layout as the solved gap (0); the gap sits in a holiday sentence with 'habe' already given.",
+      "cheat_check": "A translator or chatbot fills it at once if the learner copies the email in; the 4-minute limit for the whole email and six gaps makes a copy-and-ask per gap slow, but the gain is real (brief: text-based Sprachbausteine stay, every point counts 1).",
+      "notes": "Regular participle on purpose: irregular Perfekt forms are lesson 2112G (Kap. 11), after this chapter. No other Perfekt in the email, so nothing shows the pattern."
+    },
+    {
+      "id": "2012G-a",
+      "lesson": "2012G",
+      "response": "mc",
+      "material": "T06-M1",
+      "situation": null,
+      "question": "(2)",
+      "options": {
+        "a": "Mein",
+        "b": "Meine",
+        "c": "Meinen"
+      },
+      "tokens": null,
+      "instruction": "Read the email. Choose a, b or c for each gap.",
+      "time": 20,
+      "answer": "a",
+      "wrong_options": {
+        "b": "feminine ending -e on a masculine noun (meine Bruder)",
+        "c": "accusative ending -en for the subject (meinen Bruder ist …)"
+      },
+      "checkpoints": null,
+      "clarity_check": "Same layout as gap (0); the gap starts the sentence, so all three options are capitalised and the capital gives nothing away.",
+      "cheat_check": "Answerable by a chatbot from a photo of the email, but only inside the shared 4-minute limit; no other possessive in the email shows the form.",
+      "notes": "Bruder (masculine) so the key is the bare form. No other possessive article appears in the email, so nothing shows the ending."
+    },
+    {
+      "id": "1073G-a",
+      "lesson": "1073G",
+      "response": "mc",
+      "material": "T06-M1",
+      "situation": null,
+      "question": "(3)",
+      "options": {
+        "a": "zwölf",
+        "b": "zwölfte",
+        "c": "zwölften"
+      },
+      "tokens": null,
+      "instruction": "Read the email. Choose a, b or c for each gap.",
+      "time": 20,
+      "answer": "c",
+      "wrong_options": {
+        "a": "cardinal number instead of the date form (am zwölf Juni)",
+        "b": "ending of 'Heute ist der zwölfte' used after am (am zwölfte Juni)"
+      },
+      "checkpoints": null,
+      "clarity_check": "Same layout as gap (0); 'am … Juni' and the question 'Hast du … Zeit?' show at once that a date is asked for.",
+      "cheat_check": "A translator gives the date but not the ending choice; a chatbot would, at the cost of time inside the shared limit.",
+      "notes": "The date is written in words because a gap with digits ('12.') cannot test the -ten ending. 'Das ist ein Samstag' is true for 12 June 2027 but nothing depends on it. Temporal prepositions are tested separately in gap (5) with 'um', so 'am' here is part of the frame, not an answer."
+    },
+    {
+      "id": "2082G-a",
+      "lesson": "2082G",
+      "response": "mc",
+      "material": "T06-M1",
+      "situation": null,
+      "question": "(4)",
+      "options": {
+        "a": "möchten",
+        "b": "möchtest",
+        "c": "möchte"
+      },
+      "tokens": null,
+      "instruction": "Read the email. Choose a, b or c for each gap.",
+      "time": 20,
+      "answer": "c",
+      "wrong_options": {
+        "a": "wir/Sie-form or infinitive after ich (ich möchten)",
+        "b": "du-form, as in 'Möchtest du …?', after ich"
+      },
+      "checkpoints": null,
+      "clarity_check": "Same layout as gap (0); 'Ich … gern für alle kochen' is a plain wish sentence.",
+      "cheat_check": "A chatbot answers from a photo, but only inside the shared 4-minute limit; no other form of möchte appears in the email.",
+      "notes": "Distractors are forms of möchte, not mögen/wollen: 'Magst du …' is a normal polite wish in southern German and 'will' is grammatical, so either would give two right answers. Different setting and key words from 2082G-b in task 11 (hotel room, spoken): neither item gives the other away."
+    },
+    {
+      "id": "1063G-a",
+      "lesson": "1063G",
+      "response": "mc",
+      "material": "T06-M1",
+      "situation": null,
+      "question": "(5)",
+      "options": {
+        "a": "um",
+        "b": "am",
+        "c": "im"
+      },
+      "tokens": null,
+      "instruction": "Read the email. Choose a, b or c for each gap.",
+      "time": 20,
+      "answer": "a",
+      "wrong_options": {
+        "b": "preposition for days and dates used for a clock time (am 19 Uhr)",
+        "c": "preposition for months and seasons used for a clock time (im 19 Uhr)"
+      },
+      "checkpoints": null,
+      "clarity_check": "Same layout as gap (0); '… 19 Uhr' shows that a clock time follows.",
+      "cheat_check": "A chatbot answers from a photo, but only inside the shared 4-minute limit; 'um' appears nowhere else in the email.",
+      "notes": "'am' is visible in gap (3)'s frame (am … Juni); that is a distractor cue for 'am 19 Uhr', not a hint to the key."
+    },
+    {
+      "id": "2122G-a",
+      "lesson": "2122G",
+      "response": "mc",
+      "material": "T06-M1",
+      "situation": null,
+      "question": "(6)",
+      "options": {
+        "a": "mich",
+        "b": "mir",
+        "c": "ich"
+      },
+      "tokens": null,
+      "instruction": "Read the email. Choose a, b or c for each gap.",
+      "time": 20,
+      "answer": "b",
+      "wrong_options": {
+        "a": "accusative after helfen, the most common A1 mistake (hilfst du mich)",
+        "c": "nominative pronoun as object (helfen ich)"
+      },
+      "checkpoints": null,
+      "clarity_check": "Same layout as gap (0); 'Kannst du … bitte beim Einkaufen helfen?' is a short request.",
+      "cheat_check": "A chatbot answers from a photo, but only inside the shared 4-minute limit; the email contains no other dative pronoun (no 'dir', 'uns').",
+      "notes": "The objective covers pronouns after verbs and after prepositions; this gap uses the verb helfen. The email deliberately avoids 'Wie geht es dir?' and 'bei uns', which would show a dative pronoun."
+    }
+  ]
+}

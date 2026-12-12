@@ -1,0 +1,218 @@
+{
+  "task": 9,
+  "format": "3 short texts (postcard, ad, email), 3-option multiple choice",
+  "format_reason": "As suggested (as Lesen 1). No true/false, so the whole task keeps one format (research/brief-check.md §2).",
+  "task_instruction": "Read. Choose a, b or c.",
+  "rules": "You have 5 minutes for 3 short texts and 8 questions. The questions follow the order of the texts.",
+  "materials": [
+    {
+      "id": "T09-M1",
+      "kind": "text",
+      "situation": "Eine Postkarte von Ihrer Freundin Marta.",
+      "content": "Liebe Grüße aus Österreich!\nDieses Jahr machen wir keinen Urlaub am Meer. Wir wandern jeden Tag in den Bergen. Unser Auto ist kaputt. Hier fahren wir immer mit der Bahn. Hotels sind hier sehr teuer. Wir schlafen auf einem Campingplatz am See. Heute scheint die Sonne und es ist warm. Aber morgen regnet es.\nBis bald!\nMarta",
+      "time": 40
+    },
+    {
+      "id": "T09-M2",
+      "kind": "text",
+      "situation": "Sie suchen ein Zimmer für den Urlaub. Sie lesen eine Anzeige.",
+      "content": "Pension Seeblick\nEinzelzimmer: 45 € pro Nacht\nDoppelzimmer: 68 € pro Nacht\nFrühstück: 9 € pro Person\nAlle Zimmer haben ein Bad und WLAN. Hunde sind leider nicht erlaubt. Zum Bahnhof sind es nur 5 Minuten zu Fuß.",
+      "time": 25
+    },
+    {
+      "id": "T09-M3",
+      "kind": "text",
+      "situation": "Eine E-Mail von Ihrer Kollegin Aylin.",
+      "content": "Hallo,\ndas Treffen mit Frau Brandt am Dienstag ist nicht um 9 Uhr. Es beginnt um 11 Uhr in Raum 21.\nIch habe am Montag frei. Am Dienstag bin ich wieder im Büro.\nKannst du bitte am Montag einkaufen? Wir brauchen:\n– Kaffee\n– Milch\n– Saft\nWasser und Tee haben wir noch.\nDanke!\nAylin",
+      "time": 35
+    }
+  ],
+  "example": {
+    "id": "T09-example",
+    "lesson": null,
+    "response": "mc",
+    "material": "T09-M1",
+    "situation": null,
+    "question": "Woher schreibt Marta?",
+    "options": {"a": "aus Österreich", "b": "aus Italien", "c": "aus Spanien"},
+    "tokens": null,
+    "instruction": "Read. Choose a, b or c.",
+    "time": 10,
+    "answer": "a",
+    "wrong_options": {"b": "Not in the text.", "c": "Not in the text."},
+    "checkpoints": null,
+    "clarity_check": "Beispiel 0 on the first text: the answer is in the first line, so the learner sees how text, question and buttons belong together.",
+    "cheat_check": "Unscored.",
+    "notes": "Uses the first text, like Goethe's Beispiel 0, so it costs no extra reading time. It tests nothing from the scored items."
+  },
+  "items": [
+    {
+      "id": "2101V-a",
+      "lesson": "2101V",
+      "response": "mc",
+      "material": "T09-M1",
+      "situation": null,
+      "question": "Welchen Urlaub macht Marta dieses Jahr?",
+      "options": {"a": "Strandurlaub", "b": "Skiurlaub", "c": "Wanderurlaub"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 20,
+      "answer": "c",
+      "wrong_options": {
+        "a": "'keinen Urlaub am Meer': the learner misses 'keinen' or doesn't link Meer and Strand.",
+        "b": "The learner sees 'Bergen' and picks the other mountain holiday without reading 'wandern' (and 'es ist warm')."
+      },
+      "checkpoints": null,
+      "clarity_check": "Same layout as the example; three holiday words of the same shape, so the learner knows a type of holiday is asked.",
+      "cheat_check": "The key is a paraphrase ('wir wandern' → Wanderurlaub) and the Meer sentence is negated, so spotting one word doesn't give it away.",
+      "notes": "The holiday-type compounds are lesson words, not in the Goethe list (Urlaub, Meer, wandern are). If Lingoda Kap. 10 doesn't teach 'Skiurlaub', replace it with 'Städtereise'."
+    },
+    {
+      "id": "1111V-a",
+      "lesson": "1111V",
+      "response": "mc",
+      "material": "T09-M1",
+      "situation": null,
+      "question": "Wie fährt Marta in Österreich?",
+      "options": {"a": "mit dem Auto", "b": "mit dem Zug", "c": "mit dem Bus"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 20,
+      "answer": "b",
+      "wrong_options": {
+        "a": "The car is mentioned but 'kaputt': the learner spots 'Auto' and misses the reason.",
+        "c": "The learner knows 'Bahn' means public transport but not that 'die Bahn' is the train."
+      },
+      "checkpoints": null,
+      "clarity_check": "A 'Wie fährt …?' question with three 'mit dem …' options, the pattern learners know from class.",
+      "cheat_check": "The key is a paraphrase (Bahn → Zug), so the learner needs the transport words, and the car is a mentioned distractor.",
+      "notes": "Bahn = Zug paraphrase as writer note 8 suggests. 'Bahn' is in the Goethe list only in Bahnhof; Zug, Auto, Bus are in it. If checkers find 'Bahn' ambiguous, change the text to 'mit dem Zug' and keep the item."
+    },
+    {
+      "id": "2081V-a",
+      "lesson": "2081V",
+      "response": "mc",
+      "material": "T09-M1",
+      "situation": null,
+      "question": "Wo schläft Marta?",
+      "options": {"a": "auf einem Campingplatz", "b": "im Hotel", "c": "in einer Ferienwohnung"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 20,
+      "answer": "a",
+      "wrong_options": {
+        "b": "Hotels are mentioned as 'sehr teuer': the learner spots 'Hotel' and misses that Marta doesn't stay there.",
+        "c": "The learner confuses the types of accommodation (Ferienwohnung vs Campingplatz)."
+      },
+      "checkpoints": null,
+      "clarity_check": "Short question; three accommodation types as options.",
+      "cheat_check": "Small gain: the key is spotted in the text, but 'Hotel' is there too, so the learner must read 'teuer' and the next sentence.",
+      "notes": "Campingplatz and Ferienwohnung are lesson words, not in the Goethe list (Hotel is). Options: 'auf einem Campingplatz' (3 words) is the longest, but 'in einer Ferienwohnung' is about as long, so length gives nothing away."
+    },
+    {
+      "id": "2091V-a",
+      "lesson": "2091V",
+      "response": "mc",
+      "material": "T09-M1",
+      "situation": null,
+      "question": "Wie ist das Wetter heute?",
+      "options": {"a": "Es regnet.", "b": "Es ist sonnig.", "c": "Es ist kalt."},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 18,
+      "answer": "b",
+      "wrong_options": {
+        "a": "Rain is tomorrow ('morgen regnet es'): the learner doesn't separate heute and morgen.",
+        "c": "The text says 'warm': the learner confuses warm and kalt."
+      },
+      "checkpoints": null,
+      "clarity_check": "The standard weather question learners know from class; three short weather sentences.",
+      "cheat_check": "The key is a paraphrase ('die Sonne scheint' → 'sonnig'), and the rain option is in the text for tomorrow.",
+      "notes": "sonnig, warm are not in the Goethe list (Sonne, regnen, kalt are) but are core words of this lesson."
+    },
+    {
+      "id": "2083X-a",
+      "lesson": "2083X",
+      "response": "mc",
+      "material": "T09-M2",
+      "situation": "Sie sind zwei Personen.",
+      "question": "Was kostet Ihr Zimmer pro Nacht?",
+      "options": {"a": "9 €", "b": "45 €", "c": "68 €"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 20,
+      "answer": "c",
+      "wrong_options": {
+        "a": "9 € is breakfast per person: the learner reads the 'Person' line instead of the room line.",
+        "b": "45 € is the Einzelzimmer: the learner confuses Einzelzimmer and Doppelzimmer."
+      },
+      "checkpoints": null,
+      "clarity_check": "Situation line gives the one fact needed (two people); options are three prices from the ad.",
+      "cheat_check": "All options are in the ad; the key needs 'zwei Personen' → Doppelzimmer, a detail only the German shows.",
+      "notes": "Einzelzimmer, Doppelzimmer, Frühstück, Person, Nacht are in the Goethe list."
+    },
+    {
+      "id": "2063X-a",
+      "lesson": "2063X",
+      "response": "mc",
+      "material": "T09-M3",
+      "situation": null,
+      "question": "Wann beginnt das Treffen am Dienstag?",
+      "options": {"a": "um 11 Uhr", "b": "um 9 Uhr", "c": "um 12 Uhr"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 18,
+      "answer": "a",
+      "wrong_options": {
+        "b": "9 Uhr is the old time ('nicht um 9 Uhr'): the learner takes the first time and misses 'nicht'.",
+        "c": "Not in the text; a guess for a learner who didn't find the time line."
+      },
+      "checkpoints": null,
+      "clarity_check": "The question repeats 'Treffen' and 'Dienstag' from the first line of the email; options are clock times.",
+      "cheat_check": "The key depends on 'nicht um 9 Uhr … um 11 Uhr', the corrected-time pattern from the official exams; the room number 21 is a further number to keep apart.",
+      "notes": ""
+    },
+    {
+      "id": "2113X-a",
+      "lesson": "2113X",
+      "response": "mc",
+      "material": "T09-M3",
+      "situation": null,
+      "question": "Wann ist Aylin nicht im Büro?",
+      "options": {"a": "am Dienstag", "b": "am Montag", "c": "am Mittwoch"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 18,
+      "answer": "b",
+      "wrong_options": {
+        "a": "Dienstag is the day she is 'wieder im Büro' (and the meeting day): the learner spots 'Büro' and picks that day.",
+        "c": "Not in the text; a guess for a learner who doesn't know 'frei haben'."
+      },
+      "checkpoints": null,
+      "clarity_check": "Short question with a day as the answer; three day options.",
+      "cheat_check": "The key is a paraphrase ('Ich habe am Montag frei' → 'nicht im Büro'), and the word 'Büro' points to the wrong day.",
+      "notes": "Tests understanding 'frei haben' through a paraphrase. No holiday names (2111V is in tasks 7 and 10)."
+    },
+    {
+      "id": "1122X-a",
+      "lesson": "1122X",
+      "response": "mc",
+      "material": "T09-M3",
+      "situation": null,
+      "question": "Was sollen Sie kaufen?",
+      "options": {"a": "Wasser", "b": "Tee", "c": "Milch"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 20,
+      "answer": "c",
+      "wrong_options": {
+        "a": "'Wasser … haben wir noch': the learner spots the drink and misses that it is already there.",
+        "b": "'Tee haben wir noch': same mistake, not reading the line under the list."
+      },
+      "checkpoints": null,
+      "clarity_check": "The shopping list is printed as a list; the question asks what to buy, options are single words.",
+      "cheat_check": "All three drinks are in the text; the key needs the list plus 'haben wir noch', so spotting gives a 1-in-3 guess.",
+      "notes": "All words in the Goethe list (Kaffee, Milch, Saft, Wasser, Tee, einkaufen, brauchen)."
+    }
+  ]
+}

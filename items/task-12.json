@@ -1,0 +1,235 @@
+{
+  "task": 12,
+  "format": "Short written reply (1–2 sentences) to a short incoming message, two named content checkpoints",
+  "format_reason": "As suggested.",
+  "task_instruction": "Read the message. Write a reply.",
+  "rules": "Write one or two sentences in German for each message. You have 7 minutes for 7 messages. Grammar and spelling don't count here, only the content.",
+  "materials": [
+    {
+      "id": "T12-EX",
+      "kind": "text",
+      "situation": "Ihr Freund Ben schreibt Ihnen.",
+      "content": "Ich bin im Supermarkt. Brauchst du etwas?",
+      "time": 5
+    },
+    {
+      "id": "T12-M1",
+      "kind": "text",
+      "situation": "Ihre Freundin Fatma schreibt Ihnen.",
+      "content": "Hallo! Hast du nächste Woche Zeit für einen Kaffee?",
+      "time": 5
+    },
+    {
+      "id": "T12-M2",
+      "kind": "text",
+      "situation": "Ihr Freund Malik schreibt Ihnen.",
+      "content": "Wann beginnt deine Arbeit und wann ist sie zu Ende?",
+      "time": 5
+    },
+    {
+      "id": "T12-M3",
+      "kind": "text",
+      "situation": "Ihr Kollege Tomasz schreibt Ihnen.",
+      "content": "Ich habe am Samstag Geburtstag. Kommst du?",
+      "time": 5
+    },
+    {
+      "id": "T12-M4",
+      "kind": "text",
+      "situation": "Das Café Linde schreibt Ihnen.",
+      "content": "Hallo! Was möchten Sie heute bestellen?",
+      "time": 5
+    },
+    {
+      "id": "T12-M5",
+      "kind": "text",
+      "situation": "Ihre Freundin Priya schreibt Ihnen.",
+      "content": "Wie sind deine Kollegen und dein Chef?",
+      "time": 5
+    },
+    {
+      "id": "T12-M6",
+      "kind": "text",
+      "situation": "Ihr Kollege Jonas schreibt Ihnen.",
+      "content": "Was machst du gern am Wochenende?",
+      "time": 5
+    },
+    {
+      "id": "T12-M7",
+      "kind": "text",
+      "situation": "Ihre Freundin Amara schreibt Ihnen.",
+      "content": "Wo warst du im Urlaub? Wie war es?",
+      "time": 5
+    }
+  ],
+  "example": {
+    "id": "T12-example",
+    "lesson": null,
+    "response": "written_reply",
+    "material": "T12-EX",
+    "situation": null,
+    "question": null,
+    "options": null,
+    "tokens": null,
+    "instruction": "Read the message. Write a reply. Write: yes, bread and bananas.",
+    "time": 45,
+    "answer": ["Ja, bitte Brot und Bananen."],
+    "wrong_options": null,
+    "checkpoints": [
+      {"name": "Brot", "counts_if": "names bread (Brot, Brötchen)", "examples": ["Brot"]},
+      {"name": "Bananen", "counts_if": "names bananas (Banane, Bananen)", "examples": ["Bananen"]}
+    ],
+    "clarity_check": "The solved reply sits under the message and the screen says it contains Brot and Bananen, so the learner sees that a short sentence with the two named things is enough.",
+    "cheat_check": "Unscored.",
+    "notes": "Shopping words only; no item in tasks 12–13 tests bread or bananas, and no checkpoint word of a scored item appears here."
+  },
+  "items": [
+    {
+      "id": "1072X-a",
+      "lesson": "1072X",
+      "response": "written_reply",
+      "material": "T12-M1",
+      "situation": null,
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Read the message. Write a reply. Write: yes, Thursday at 3 pm.",
+      "time": 45,
+      "answer": ["Ja, gern! Am Donnerstag um 15 Uhr?", "Ja, ich habe am Donnerstag um drei Zeit."],
+      "wrong_options": null,
+      "checkpoints": [
+        {"name": "Donnerstag", "counts_if": "names Thursday: Donnerstag, Do., Do (any spelling that is clearly Donnerstag, e.g. Donerstag). Another day does not count.", "examples": ["am Donnerstag", "Donnerstag?"]},
+        {"name": "15 Uhr", "counts_if": "names 3 o'clock in any format: 15 Uhr, 15:00, 15.00, 15h, 3 Uhr, drei Uhr, um drei, fünfzehn Uhr. Another time (e.g. 13 Uhr, halb drei) does not count.", "examples": ["um 15 Uhr", "um drei"]}
+      ],
+      "clarity_check": "One-line question from a friend plus a content line that names the day and the time; the example showed that naming the two things is enough.",
+      "cheat_check": "A translator or AI only turns the English content line into German; the scored content is fixed (day, time), so a perfect AI reply earns no more than the learner's own short one.",
+      "notes": "Draft kept. 'Say yes' changed to 'Write: yes' so the verb matches the action. Sender renamed (Anna → Fatma) for name variety."
+    },
+    {
+      "id": "1082X-b",
+      "lesson": "1082X",
+      "response": "written_reply",
+      "material": "T12-M2",
+      "situation": null,
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Read the message. Write a reply. Write: your work starts at 8 am and ends at 5 pm.",
+      "time": 45,
+      "answer": ["Meine Arbeit beginnt um 8 Uhr und ist um 17 Uhr zu Ende.", "Ich arbeite von acht bis fünf."],
+      "wrong_options": null,
+      "checkpoints": [
+        {"name": "Beginn 8 Uhr", "counts_if": "names 8 o'clock as the start: 8 Uhr, 8:00, 8.00, acht, um acht, with beginnt / fängt an / von / ab, or as the first of two times ('von 8 bis 17'). 8 given as the end time, or another start time, does not count.", "examples": ["beginnt um 8 Uhr", "von acht"]},
+        {"name": "Ende 17 Uhr", "counts_if": "names 5 pm as the end: 17 Uhr, 17:00, 17.00, 5 Uhr, fünf Uhr, siebzehn Uhr, with zu Ende / endet / bis / aus / fertig, or as the second of two times. Another end time does not count.", "examples": ["ist um 17 Uhr zu Ende", "bis fünf"]}
+      ],
+      "clarity_check": "The friend's question asks for two times, and the content line gives both, so the learner knows exactly what to write.",
+      "cheat_check": "Fixed times in the content line: an AI reply scores the same as the learner's own 'von 8 bis 17 Uhr'. The incoming message is 10 words, so a translator adds little.",
+      "notes": "Draft asked for the learner's own times; fixed times (8 am / 5 pm) instead, so two raters check the same two facts (BRIEF: 'say exactly what to produce'). Does not repeat task 1 (job title): this asks only for the times of the working day. 1082X-a is in task 4 (reading); this item uses no text from it."
+    },
+    {
+      "id": "2123X-b",
+      "lesson": "2123X",
+      "response": "written_reply",
+      "material": "T12-M3",
+      "situation": null,
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Read the message. Write a reply. Write: yes, you come, and you bring a cake.",
+      "time": 45,
+      "answer": ["Ja, ich komme gern und ich bringe einen Kuchen mit.", "Ja, gern! Ich mache einen Kuchen."],
+      "wrong_options": null,
+      "checkpoints": [
+        {"name": "Zusage (ja)", "counts_if": "says yes to the party: ja, gern, ich komme, klar, natürlich, super. A no, 'vielleicht', or no answer to 'Kommst du?' does not count.", "examples": ["Ja, ich komme gern."]},
+        {"name": "Kuchen", "counts_if": "says they bring or make a cake: Kuchen (also Torte, Geburtstagskuchen) with bringe / mitbringen / mache / backe, or 'einen Kuchen für dich'. 'Kuchen' alone in a yes-reply also counts. Another food does not count.", "examples": ["Ich bringe einen Kuchen mit."]}
+      ],
+      "clarity_check": "An invitation question that a beginner reads in seconds; the content line names both points (yes, cake).",
+      "cheat_check": "The scored content is fixed; a translated or AI reply earns no more than 'Ja, ich komme. Ich bringe Kuchen mit.'",
+      "notes": "Draft kept. Sender renamed (Tom → Tomasz). 2123X-a is in task 4 (reading an invitation); this item reacts in writing and shares no key word with a reading question about times or places."
+    },
+    {
+      "id": "2053X-a",
+      "lesson": "2053X",
+      "response": "written_reply",
+      "material": "T12-M4",
+      "situation": null,
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Read the message. Write a reply. Order: a salad and an apple juice.",
+      "time": 45,
+      "answer": ["Ich möchte einen Salat und einen Apfelsaft, bitte.", "Einen Salat und einen Apfelsaft, bitte."],
+      "wrong_options": null,
+      "checkpoints": [
+        {"name": "Salat", "counts_if": "names a salad as the food ordered: Salat (any spelling that is clearly Salat, e.g. Salad, Sallat). Another dish does not count.", "examples": ["einen Salat"]},
+        {"name": "Apfelsaft", "counts_if": "names apple juice as the drink: Apfelsaft, Apfel-Saft, Saft vom Apfel, Apfelschorle. 'Saft' alone or another drink does not count.", "examples": ["einen Apfelsaft"]}
+      ],
+      "clarity_check": "The café asks 'Was möchten Sie bestellen?' and the content line names the dish and the drink, so the reply is a plain order.",
+      "cheat_check": "Fixed dish and drink: an AI reply scores the same as the learner's own two nouns; nothing on screen needs translating except a 6-word question.",
+      "notes": "Changed from booking a table to ordering food and a drink (brief-check: the objective is 'Speisen und Getränke bestellen'), with an incoming one-line message so 'Read the message. Write a reply.' fits. Checkpoints dish · drink. Grammar (einen Salat) is not scored."
+    },
+    {
+      "id": "1052X-a",
+      "lesson": "1052X",
+      "response": "written_reply",
+      "material": "T12-M5",
+      "situation": null,
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Read the message. Write a reply. Write: your colleagues are funny, and your boss is young.",
+      "time": 45,
+      "answer": ["Meine Kollegen sind lustig und mein Chef ist jung.", "Die Kollegen sind sehr lustig, der Chef ist noch jung."],
+      "wrong_options": null,
+      "checkpoints": [
+        {"name": "Kollegen: lustig", "counts_if": "says the colleagues are funny: lustig or witzig, about the colleagues (Kollegen, Kolleginnen, sie). 'lustig' said only about the boss, or another adjective, does not count.", "examples": ["Meine Kollegen sind lustig."]},
+        {"name": "Chef: jung", "counts_if": "says the boss is young: jung (also 'nicht alt', 'noch jung'), about the boss (Chef, Chefin, er/sie). 'neu' or another adjective does not count; 'Kollegen und Chef sind lustig' gives only the first checkpoint.", "examples": ["Mein Chef ist jung."]}
+      ],
+      "clarity_check": "The friend asks about colleagues and the boss; the content line gives one word for each, so the learner writes two short descriptions.",
+      "cheat_check": "Fixed adjectives: an AI answer scores no higher than 'Kollegen lustig, Chef jung'. The 7-word message takes seconds to read without help.",
+      "notes": "Changed per brief-check: the draft's checkpoint 'Kollegen' was in the question (free half point). Now colleagues and boss, which the objective names, with one fixed adjective each. lustig and jung are in the Goethe A1 list; 'nett' (more natural) is not in sources/goethe-a1-wortliste.txt, so it is not used in the content line or model answer."
+    },
+    {
+      "id": "1092X-a",
+      "lesson": "1092X",
+      "response": "written_reply",
+      "material": "T12-M6",
+      "situation": null,
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Read the message. Write a reply. Write: you like cooking, but you don't like watching TV.",
+      "time": 45,
+      "answer": ["Ich koche gern, aber ich sehe nicht gern fern.", "Ich mag Kochen, aber Fernsehen mag ich nicht."],
+      "wrong_options": null,
+      "checkpoints": [
+        {"name": "kochen: gern", "counts_if": "says they like cooking: kochen / Kochen / koche with gern, mag, liebe, finde gut, ist toll / super / schön. Cooking with no liking word, or cooking negated, does not count.", "examples": ["Ich koche gern."]},
+        {"name": "fernsehen: nicht gern", "counts_if": "says they don't like watching TV: fernsehen / Fernsehen / sehe fern / TV with nicht gern, mag nicht, nie, finde nicht gut, ist langweilig / doof. TV with no negative word, or TV liked, does not count.", "examples": ["Ich sehe nicht gern fern."]}
+      ],
+      "clarity_check": "The colleague asks what you like doing at the weekend; the content line names one thing you like and one you don't.",
+      "cheat_check": "Fixed activities: an AI reply earns no more than 'Kochen gern, fernsehen nicht gern'.",
+      "notes": "Draft left the activities free; fixed (cooking / TV) so it doesn't repeat task 1's own hobby and two raters check the same words. The message contains 'gern', but neither checkpoint can be met by copying it: each needs the activity plus like/dislike."
+    },
+    {
+      "id": "2103X-a",
+      "lesson": "2103X",
+      "response": "written_reply",
+      "material": "T12-M7",
+      "situation": null,
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Read the message. Write a reply. Write: you were in Spain, and it was beautiful.",
+      "time": 45,
+      "answer": ["Ich war in Spanien und es war sehr schön.", "Ich bin in Spanien gewesen. Es war toll!"],
+      "wrong_options": null,
+      "checkpoints": [
+        {"name": "Spanien", "counts_if": "names Spain as the place: Spanien (any spelling that is clearly the German word, e.g. Spanian, Schpanien). The English or learner-language name (Spain, España) does not count; nor does a city or region instead of Spanien.", "examples": ["in Spanien"]},
+        {"name": "schön", "counts_if": "says the holiday was good in a positive word: schön, wunderschön, toll, super, gut, sehr gut, wunderbar, prima, klasse, fantastisch. A neutral or negative word (okay, interessant, langweilig) or no evaluation does not count.", "examples": ["Es war schön."]}
+      ],
+      "clarity_check": "The friend's two short questions match the two points in the content line (where, how).",
+      "cheat_check": "Fixed place and evaluation: an AI reply scores no more than 'Spanien, schön'.",
+      "notes": "Draft left the place free; fixed to Spain so the place checkpoint needs the German name and two raters check the same word. Tense (war / bin gewesen) is not scored. Task 1 asks for the learner's own country, not a holiday place, so no overlap."
+    }
+  ]
+}

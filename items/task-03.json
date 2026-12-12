@@ -1,0 +1,232 @@
+{
+  "task": 3,
+  "format": "3-option choice on screen (gap sentence, options 1–3 words)",
+  "format_reason": "Choice, not word order, for all 8 items: six lessons test word forms (articles, endings, sein/haben, war/hatte, dies-), which word order cannot test; verb position (1083G) and question order (1043G) work as a choice between orders of the same words, so the task keeps one format. All on screen: audio would add a listening load to grammar items (BRIEF: one thing at a time).",
+  "task_instruction": "Read. Choose a, b or c.",
+  "rules": "There are 8 sentences. You have 5 minutes. Only one answer is right.",
+  "materials": [],
+  "example": {
+    "id": "T03-example",
+    "lesson": "example",
+    "response": "mc",
+    "material": null,
+    "situation": "Sie stellen sich vor.",
+    "question": "Ich ___ Anna Rossi.",
+    "options": {
+      "a": "heiße",
+      "b": "heißt",
+      "c": "heißen"
+    },
+    "tokens": null,
+    "instruction": "Read. Choose a, b or c.",
+    "time": 20,
+    "answer": "a",
+    "checkpoints": null,
+    "clarity_check": "Solved before the items: the learner sees a gap sentence, three one-word options and the marked answer.",
+    "cheat_check": "Unscored example.",
+    "notes": "Answer shown to the learner. Uses ich-form only, so it gives nothing away for 1023G (er-form).",
+    "wrong_options": null
+  },
+  "items": [
+    {
+      "id": "1013G-a",
+      "lesson": "1013G",
+      "response": "mc",
+      "material": null,
+      "situation": "Im Deutschkurs.",
+      "question": "___ Lehrerin heißt Frau Kim.",
+      "options": {
+        "a": "Der",
+        "b": "Die",
+        "c": "Das"
+      },
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 20,
+      "answer": "b",
+      "wrong_options": {
+        "a": "der: default article, ignores that -in words are feminine.",
+        "c": "das: neuter article chosen at random; the classic der/die/das guess."
+      },
+      "checkpoints": null,
+      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+      "notes": "Kap. 1 word set unknown; Lehrer/Lehrerin is in the Goethe list and typical of a first course lesson."
+    },
+    {
+      "id": "1023G-a",
+      "lesson": "1023G",
+      "response": "mc",
+      "material": null,
+      "situation": "Sie sprechen über einen Freund.",
+      "question": "Karim ___ jetzt in Köln.",
+      "options": {
+        "a": "wohnst",
+        "b": "wohnen",
+        "c": "wohnt"
+      },
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 20,
+      "answer": "c",
+      "wrong_options": {
+        "a": "wohnst: du-ending used for er/sie.",
+        "b": "wohnen: infinitive / wir-form, no conjugation."
+      },
+      "checkpoints": null,
+      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+      "notes": ""
+    },
+    {
+      "id": "1033G-a",
+      "lesson": "1033G",
+      "response": "mc",
+      "material": null,
+      "situation": "Sie sprechen über Ihre Familie.",
+      "question": "Meine Schwester ___ 24 Jahre alt.",
+      "options": {
+        "a": "ist",
+        "b": "hat",
+        "c": "sind"
+      },
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 20,
+      "answer": "a",
+      "wrong_options": {
+        "b": "hat: age with haben, transferred from Spanish/Italian/French (tener/avere/avoir ... años).",
+        "c": "sind: plural form of sein for a singular subject."
+      },
+      "checkpoints": null,
+      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+      "notes": "Age chosen because 'hat … Jahre alt' is the most frequent A1 sein/haben mistake. Uses 24, not 30, so it does not echo the task 11 dictation (1032X)."
+    },
+    {
+      "id": "1083G-a",
+      "lesson": "1083G",
+      "response": "mc",
+      "material": null,
+      "situation": "Leon spricht über seinen Arbeitstag.",
+      "question": "Am Morgen ___.",
+      "options": {
+        "a": "ich trinke Kaffee",
+        "b": "ich Kaffee trinke",
+        "c": "trinke ich Kaffee"
+      },
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 25,
+      "answer": "c",
+      "wrong_options": {
+        "a": "ich trinke Kaffee: subject-verb order kept after a time phrase (verb in third place, English/French pattern).",
+        "b": "ich Kaffee trinke: verb at the end, as in a subordinate clause or an SOV language (Turkish, Japanese, Persian)."
+      },
+      "checkpoints": null,
+      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 25 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+      "notes": "Draft suggestion allowed word order; verb position is tested as a choice between three orders of the same three words so the whole task keeps one format. The opening 'Am Morgen' forces inversion, which is the lesson."
+    },
+    {
+      "id": "1043G-a",
+      "lesson": "1043G",
+      "response": "mc",
+      "material": null,
+      "situation": "Im Café.",
+      "question": "Guten Tag! Was ___?",
+      "options": {
+        "a": "Sie trinken",
+        "b": "trinken Sie",
+        "c": "trinken"
+      },
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 20,
+      "answer": "b",
+      "wrong_options": {
+        "a": "Sie trinken: statement order kept after the question word.",
+        "c": "trinken: subject left out, as in pro-drop languages (Spanish, Italian, Arabic)."
+      },
+      "checkpoints": null,
+      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+      "notes": "W-question chosen over a yes/no question: 'Sie trinken Kaffee?' is acceptable spoken German, so a yes/no frame would have two correct answers."
+    },
+    {
+      "id": "1103G-a",
+      "lesson": "1103G",
+      "response": "mc",
+      "material": null,
+      "situation": "Im Supermarkt.",
+      "question": "Ich kaufe ___ Kuchen für Sonntag.",
+      "options": {
+        "a": "einen",
+        "b": "ein",
+        "c": "eine"
+      },
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 20,
+      "answer": "a",
+      "wrong_options": {
+        "b": "ein: nominative form used for the object (no -en for masculine accusative).",
+        "c": "eine: wrong gender (Kuchen taken as feminine)."
+      },
+      "checkpoints": null,
+      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+      "notes": ""
+    },
+    {
+      "id": "2042G-a",
+      "lesson": "2042G",
+      "response": "mc",
+      "material": null,
+      "situation": "Im Kleidungsgeschäft.",
+      "question": "___ Pullover kostet 30 Euro.",
+      "options": {
+        "a": "Diese",
+        "b": "Dieses",
+        "c": "Dieser"
+      },
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 20,
+      "answer": "c",
+      "wrong_options": {
+        "a": "Diese: the most frequent form, used for every noun.",
+        "b": "Dieses: neuter ending (Pullover taken as das)."
+      },
+      "checkpoints": null,
+      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+      "notes": "Pullover is not in the Goethe list (no clothing items beyond Jacke/Schuhe are), but clothes are taught in this chapter (2041V, A1.2 Kap. 4). Jacke avoided because task 13 (2043X) uses it. 'kostet' (singular) rules out a plural reading of 'Diese Pullover'."
+    },
+    {
+      "id": "2052G-a",
+      "lesson": "2052G",
+      "response": "mc",
+      "material": null,
+      "situation": "Sie schreiben einer Freundin.",
+      "question": "Gestern ___ ich mit Paolo im Restaurant.",
+      "options": {
+        "a": "bin",
+        "b": "war",
+        "c": "hatte"
+      },
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 20,
+      "answer": "b",
+      "wrong_options": {
+        "a": "bin: present form despite 'gestern'.",
+        "c": "hatte: past of haben instead of sein (war/hatte mixed up)."
+      },
+      "checkpoints": null,
+      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+      "notes": ""
+    }
+  ]
+}

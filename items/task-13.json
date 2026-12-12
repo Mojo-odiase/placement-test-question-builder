@@ -1,0 +1,157 @@
+{
+  "task": 13,
+  "format": "One spoken sentence to a situation on screen, one take, max. 20 s, two named content checkpoints",
+  "format_reason": "As suggested.",
+  "task_instruction": "Read the situation. Press record. Say one sentence.",
+  "rules": "You can record each answer once, up to 20 seconds. You have 5 minutes for 6 situations. Grammar and pronunciation don't count if the words are clear, only the content.",
+  "materials": [],
+  "example": {
+    "id": "T13-example",
+    "lesson": null,
+    "response": "spoken_reply",
+    "material": null,
+    "situation": "Im Café. Sie möchten gehen.",
+    "question": null,
+    "options": null,
+    "tokens": null,
+    "instruction": "Read the situation. Press record. Say one sentence. Say: you want to pay, by card.",
+    "time": 35,
+    "answer": ["Ich möchte bitte mit Karte zahlen."],
+    "wrong_options": null,
+    "checkpoints": [
+      {"name": "zahlen", "counts_if": "says they want to pay (zahlen, bezahlen)", "examples": ["Ich möchte zahlen."]},
+      {"name": "mit Karte", "counts_if": "says by card (mit Karte, mit der Karte, Kreditkarte, EC-Karte)", "examples": ["mit Karte"]}
+    ],
+    "clarity_check": "The solved example plays a model recording and says it contains 'zahlen' and 'mit Karte', so the learner sees one short sentence with the two named things is enough.",
+    "cheat_check": "Unscored.",
+    "notes": "Café/paying is not tested by any item in tasks 12–13; no checkpoint word of a scored item appears here."
+  },
+  "items": [
+    {
+      "id": "1102X-a",
+      "lesson": "1102X",
+      "response": "spoken_reply",
+      "material": null,
+      "situation": "Im Supermarkt. Sie sprechen mit einer Verkäuferin.",
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Read the situation. Press record. Say one sentence. Ask her where the milk is.",
+      "time": 35,
+      "answer": ["Entschuldigung, wo ist die Milch?", "Wo finde ich hier Milch, bitte?"],
+      "wrong_options": null,
+      "checkpoints": [
+        {"name": "wo (Frage)", "counts_if": "asks where, with the word 'wo' (Wo ist …? Wo finde ich …? Wo gibt es …?). A question without 'wo' (e.g. 'Haben Sie Milch?') does not count.", "examples": ["Wo ist …?"]},
+        {"name": "Milch", "counts_if": "names milk: Milch (also H-Milch, Milch-Regal). Another product does not count.", "examples": ["die Milch"]}
+      ],
+      "clarity_check": "The place and the person are on screen, and the content line says exactly what to ask.",
+      "cheat_check": "One take within 20 s and fixed content: a translator could give 'Wo ist die Milch?', but that scores no more than the learner's own sentence, and live help has little time.",
+      "notes": "Draft situation 'Sie finden keine Milch' put the checkpoint word on screen in German (free half point); the situation now names no product, and 'milk' is only in the English content line."
+    },
+    {
+      "id": "2043X-a",
+      "lesson": "2043X",
+      "response": "spoken_reply",
+      "material": null,
+      "situation": "Im Geschäft. Sie möchten eine Jacke.",
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Read the situation. Press record. Say one sentence. Ask: do they have it in size M, and how much does it cost?",
+      "time": 40,
+      "answer": ["Haben Sie die Jacke in Größe M und was kostet sie?", "Haben Sie die in M? Wie viel kostet die Jacke?"],
+      "wrong_options": null,
+      "checkpoints": [
+        {"name": "Größe M", "counts_if": "asks for size M: 'M' with Größe, in, haben Sie, gibt es (e.g. 'in M', 'Größe M', 'die Jacke in M'). Another size or no size does not count. One joined sentence or two short questions both count.", "examples": ["Haben Sie die Jacke in Größe M?"]},
+        {"name": "Preis", "counts_if": "asks the price: Was kostet …? Wie viel kostet …? Wie teuer ist …? Was ist der Preis? A statement about price without a question does not count. One joined sentence or two short questions both count.", "examples": ["Was kostet sie?"]}
+      ],
+      "clarity_check": "The shop and the jacket are on screen; the content line names both questions, and the rules say only the content counts.",
+      "cheat_check": "Fixed content in one take of 20 s: an AI phrasing scores the same as 'Größe M? Was kostet die Jacke?'.",
+      "notes": "Two points in one sentence (brief-check): the instruction stays 'Say one sentence', and counts_if also accepts two short questions in the one take. Time 40 s (two points) instead of 35 s."
+    },
+    {
+      "id": "1112X-a",
+      "lesson": "1112X",
+      "response": "spoken_reply",
+      "material": null,
+      "situation": "Am Bahnhof, am Schalter.",
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Read the situation. Press record. Say one sentence. Say: one ticket to Munich, there and back.",
+      "time": 35,
+      "answer": ["Einmal nach München, hin und zurück, bitte.", "Ich möchte eine Fahrkarte nach München, hin und zurück."],
+      "wrong_options": null,
+      "checkpoints": [
+        {"name": "München", "counts_if": "names Munich with the German name: München (also 'Münchn', 'Munchen' if clearly München). The English 'Munich' or another city does not count.", "examples": ["nach München"]},
+        {"name": "hin und zurück", "counts_if": "asks for a return ticket: hin und zurück, 'und zurück', Rückfahrkarte. 'einfach' or no ticket type does not count.", "examples": ["hin und zurück"]}
+      ],
+      "clarity_check": "The counter is on screen; the content line gives the city and the ticket type.",
+      "cheat_check": "One take, 20 s: the scored content is two set words, so a translated sentence earns nothing extra.",
+      "notes": "Draft checkpoints were 'Fahrkarte · Hamburg'. Hamburg is the same word in English, so it was a free half point, and 'Fahrkarte' is optional in the real phrase ('Einmal München, bitte'). Changed to München (German name differs) and hin und zurück (Goethe A1 list: 'Hin und zurück? – Nein, bitte nur einfach.'). The ticket request is still the action; 'Fahrkarte' / 'Ticket' is accepted but not required."
+    },
+    {
+      "id": "2033X-a",
+      "lesson": "2033X",
+      "response": "spoken_reply",
+      "material": null,
+      "situation": "Bei der Post, am Schalter.",
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Read the situation. Press record. Say one sentence. Say you want to pick up a parcel.",
+      "time": 35,
+      "answer": ["Ich möchte ein Paket abholen, bitte.", "Guten Tag, ich hole mein Paket ab."],
+      "wrong_options": null,
+      "checkpoints": [
+        {"name": "Paket", "counts_if": "names a parcel: Paket, Päckchen. 'Brief' or another thing does not count.", "examples": ["ein Paket"]},
+        {"name": "abholen", "counts_if": "says pick up: abholen, hole … ab, holen. 'schicken', 'senden', 'bekommen' or no verb does not count.", "examples": ["abholen"]}
+      ],
+      "clarity_check": "The post-office counter is on screen; the content line names the thing and the action.",
+      "cheat_check": "One take, 20 s, fixed content: a translator's 'Ich möchte ein Paket abholen' scores the same as the learner's own.",
+      "notes": "Draft kept. The situation line does not name the parcel, so 'Paket' must come from the learner. 'Paket' is not in the Goethe list but is taught in this lesson (brief-check note 11)."
+    },
+    {
+      "id": "2071V-a",
+      "lesson": "2071V",
+      "response": "spoken_reply",
+      "material": null,
+      "situation": "Beim Arzt. Die Ärztin fragt: „Was fehlt Ihnen?“",
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Read the situation. Press record. Say one sentence. Say that your head hurts.",
+      "time": 35,
+      "answer": ["Ich habe Kopfschmerzen.", "Mein Kopf tut weh."],
+      "wrong_options": null,
+      "checkpoints": [
+        {"name": "Kopf", "counts_if": "names the head: Kopf, also inside Kopfschmerzen or Kopfweh. Another body part (Bauch, Hals) does not count.", "examples": ["Mein Kopf …", "Kopfschmerzen"]},
+        {"name": "Schmerzen", "counts_if": "names pain in any form: Schmerzen, Kopfschmerzen, Kopfweh, tut weh, wehtun. 'Ich bin krank' alone does not count.", "examples": ["… tut weh", "Kopfschmerzen"]}
+      ],
+      "clarity_check": "The doctor's question is on screen and the content line says what to answer.",
+      "cheat_check": "One take, 20 s; 'Ich habe Kopfschmerzen' is short either way, so help gains little.",
+      "notes": "counts_if per brief-check: 'Kopfschmerzen' alone meets both checkpoints, and 'Mein Kopf tut weh' does too. 'Schmerzen' is not in the Goethe list but is taught in this lesson (brief-check note 11)."
+    },
+    {
+      "id": "2073X-a",
+      "lesson": "2073X",
+      "response": "spoken_reply",
+      "material": null,
+      "situation": "Sie rufen beim Arzt an. Sie hören: „Praxis Dr. Novak, guten Tag.“",
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Read the situation. Press record. Say one sentence. Ask for an appointment tomorrow.",
+      "time": 35,
+      "answer": ["Guten Tag, ich möchte bitte morgen einen Termin.", "Haben Sie morgen einen Termin frei?"],
+      "wrong_options": null,
+      "checkpoints": [
+        {"name": "Termin", "counts_if": "asks for an appointment: Termin (also Arzttermin). 'Kann ich morgen kommen?' without 'Termin' does not count.", "examples": ["einen Termin"]},
+        {"name": "morgen", "counts_if": "names tomorrow: morgen, morgen früh, morgen Vormittag. 'heute', 'übermorgen' or a weekday does not count.", "examples": ["morgen"]}
+      ],
+      "clarity_check": "The phone greeting is on screen, so the learner knows they are calling a practice; the content line names both points.",
+      "cheat_check": "One take, 20 s, fixed content: a translation scores no more than the learner's own 'Termin morgen, bitte'.",
+      "notes": "Draft kept; doctor's name changed (Berg → Novak) for name variety. The greeting is shown as text, not audio, so every item in the task works the same way (read, then record)."
+    }
+  ]
+}

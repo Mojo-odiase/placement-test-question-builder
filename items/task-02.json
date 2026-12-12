@@ -1,0 +1,255 @@
+{
+  "task": 2,
+  "format": "3-option multiple choice: 8 short items on screen, 2 items with a short recording (email address, heute/morgen)",
+  "format_reason": "As suggested.",
+  "task_instruction": "Read. Choose a, b or c.",
+  "rules": "You have 4 minutes for 10 questions. Two questions have a short recording: you hear it twice.",
+  "materials": [
+    {
+      "id": "T02-M1",
+      "kind": "audio",
+      "situation": "Am Telefon. Frau Rossi sagt ihre E-Mail-Adresse.",
+      "plays": 2,
+      "content": "Mann: Ihre E-Mail-Adresse, bitte?\nFrau: Tina Punkt Rossi at mail Punkt de.\nMann: Tina Rossi at mail Punkt com?\nFrau: Nein. Tina Punkt Rossi, mit Punkt. Und am Ende Punkt de.",
+      "time": 34
+    },
+    {
+      "id": "T02-M2",
+      "kind": "audio",
+      "situation": "Zwei Freunde sprechen am Telefon.",
+      "plays": 2,
+      "content": "Frau: Gehen wir morgen ins Kino?\nMann: Morgen nicht, da arbeite ich. Und am Sonntag besuche ich meine Mutter.\nFrau: Und heute?\nMann: Heute habe ich Zeit. Also heute!",
+      "time": 32
+    }
+  ],
+  "example": {
+    "id": "T02-example",
+    "lesson": null,
+    "response": "mc",
+    "material": null,
+    "situation": "Sie zeigen ein Foto von Ihrer Familie.",
+    "question": "Mein Vater und meine Mutter sind meine ___.",
+    "options": {"a": "Kinder", "b": "Eltern", "c": "Freunde"},
+    "tokens": null,
+    "instruction": "Read. Choose a, b or c.",
+    "time": 12,
+    "answer": "b",
+    "wrong_options": {"a": "Kinder: the wrong family word (children, not parents).", "c": "Freunde: not family."},
+    "checkpoints": null,
+    "clarity_check": "Very easy, solved and marked: shows that the ___ is the gap and that one of three words fills it.",
+    "cheat_check": "Not scored.",
+    "notes": "Family words are not tested in this task, so the example gives nothing away. It shows the on-screen format used by 8 of 10 items; the two audio items add only a play button and their own one-line instruction."
+  },
+  "items": [
+    {
+      "id": "1011V-a",
+      "lesson": "1011V",
+      "response": "mc",
+      "material": null,
+      "situation": "Es ist Abend. Sie kommen zu Frau Nowak.",
+      "question": "Was sagen Sie?",
+      "options": {"a": "Gute Nacht!", "b": "Guten Morgen!", "c": "Guten Abend!"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 14,
+      "answer": "c",
+      "wrong_options": {
+        "a": "Gute Nacht: the classic A1 mistake of using the bedtime/goodbye phrase as an evening greeting.",
+        "b": "Guten Morgen: greeting for the wrong time of day."
+      },
+      "checkpoints": null,
+      "clarity_check": "Situation (evening, arriving) plus 'Was sagen Sie?' and three greetings: same layout as the example.",
+      "cheat_check": "A translator gives 'Good night' vs 'Good evening', so it helps a little; the item takes ~14 s and the gain is one easy point.",
+      "notes": "'Abend' appears in the situation, so learners who know the time words can match it; the point of the item is Gute Nacht (leaving/bedtime) vs Guten Abend (arriving). 'Kommen zu' rather than 'Nachbarin' (not in the Goethe A1 list)."
+    },
+    {
+      "id": "1021V-a",
+      "lesson": "1021V",
+      "response": "mc",
+      "material": null,
+      "situation": "Im Deutschkurs. Ana sagt:",
+      "question": "„Ich komme aus Peru. Ich ___ Spanisch.“",
+      "options": {"a": "spreche", "b": "wohne", "c": "komme"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 15,
+      "answer": "a",
+      "wrong_options": {
+        "b": "wohne: mixes up the introduction verbs (wohnen in ... is the place, not the language).",
+        "c": "komme: repeats the verb of the first sentence (kommen aus ... is the country)."
+      },
+      "checkpoints": null,
+      "clarity_check": "A self-introduction with one gap, as in the example; all options have the same ending, so only the meaning decides.",
+      "cheat_check": "Small: a translator solves it, but that takes most of the 15 s; one point at low stakes.",
+      "notes": "Tests the three core introduction verbs (heißen/kommen/wohnen/sprechen) from Kap. 2."
+    },
+    {
+      "id": "1031V-a",
+      "lesson": "1031V",
+      "response": "mc",
+      "material": "T02-M1",
+      "situation": "Am Telefon. Frau Rossi sagt ihre E-Mail-Adresse.",
+      "question": "Wie ist die E-Mail-Adresse von Frau Rossi?",
+      "options": {"a": "tina.rossi@mail.com", "b": "tina.rossi@mail.de", "c": "tinarossi@mail.de"},
+      "tokens": null,
+      "instruction": "Read the question. Then listen. Choose a, b or c.",
+      "time": 10,
+      "answer": "b",
+      "wrong_options": {
+        "a": "Keeps 'com' from the man's wrong repeat; misses the correction 'Punkt de'.",
+        "c": "Misses 'Punkt' between the names (the man's wrong repeat, then corrected: 'mit Punkt')."
+      },
+      "checkpoints": null,
+      "clarity_check": "Question and three addresses are on screen before the audio; the play button and 'you hear it twice' are shown; the options differ only in what is heard.",
+      "cheat_check": "Nothing on screen gives the answer; a translator cannot catch spoken 'Punkt' and 'de' in time, and the audio plays only twice.",
+      "notes": "Per brief-check, 1031V tests email words here ('Punkt', 'at', 'am Ende Punkt de'); the phone number stays in task 5 (1031V-b). Voice actor: 'at' is said [ɛt]; 'de' is said 'de'. Both wrong options are spoken by the man and then corrected."
+    },
+    {
+      "id": "2011V-a",
+      "lesson": "2011V",
+      "response": "mc",
+      "material": null,
+      "situation": "Ein Freund zeigt Ihnen seine Wohnung.",
+      "question": "„Das ist mein Schlafzimmer. Hier steht mein ___.“",
+      "options": {"a": "Bett", "b": "Herd", "c": "Kühlschrank"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 15,
+      "answer": "a",
+      "wrong_options": {
+        "b": "Herd: a kitchen appliance; mixes up furniture and appliance words.",
+        "c": "Kühlschrank: a kitchen appliance; mixes up furniture and appliance words."
+      },
+      "checkpoints": null,
+      "clarity_check": "Same layout as the example: situation, one sentence with ___, three nouns; all take 'mein', so grammar gives nothing away.",
+      "cheat_check": "Small: a translator solves it in about the item time; one point at low stakes.",
+      "notes": "Tests rooms + furniture + appliances (Schlafzimmer, Bett, Herd, Kühlschrank: all in the Goethe A1 list). Task 4 has 2011V-b; that writer should avoid Schlafzimmer/Bett as key words."
+    },
+    {
+      "id": "1071V-a",
+      "lesson": "1071V",
+      "response": "mc",
+      "material": "T02-M2",
+      "situation": "Zwei Freunde sprechen am Telefon.",
+      "question": "Wann gehen die Freunde ins Kino?",
+      "options": {"a": "morgen", "b": "am Sonntag", "c": "heute"},
+      "tokens": null,
+      "instruction": "Read the question. Then listen. Choose a, b or c.",
+      "time": 10,
+      "answer": "c",
+      "wrong_options": {
+        "a": "morgen: the first day mentioned, then rejected ('Morgen nicht').",
+        "b": "am Sonntag: mentioned, but he visits his mother then."
+      },
+      "checkpoints": null,
+      "clarity_check": "Question and three short options on screen before the audio; all three are spoken, the key comes last and is repeated ('Also heute!').",
+      "cheat_check": "The screen alone gives no clue; the answer is only in the audio, played twice, no pause.",
+      "notes": "Audio because time words are a listening load (brief: numbers, prices, times as audio). No past tense in the script ('gestern war' not used) to keep to Kap. 7."
+    },
+    {
+      "id": "1081V-a",
+      "lesson": "1081V",
+      "response": "mc",
+      "material": null,
+      "situation": "Am Samstag. Jonas sagt:",
+      "question": "„Ich ___ heute im Supermarkt ein.“",
+      "options": {"a": "rufe", "b": "kaufe", "c": "sehe"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 14,
+      "answer": "b",
+      "wrong_options": {
+        "a": "rufe: stem of anrufen; wrong verb for the separated part 'ein'.",
+        "c": "sehe: stem of fernsehen; wrong verb for the separated part 'ein'."
+      },
+      "checkpoints": null,
+      "clarity_check": "One sentence with one gap, three verbs with the same ending; the separated 'ein' is visible at the end.",
+      "cheat_check": "A translator may not resolve the split verb quickly; an AI would, in about the item time. One point at low stakes.",
+      "notes": "Tests recognising a separable verb across the sentence (ein...kaufen) with distractors from the same Kap. 8 set (anrufen, fernsehen)."
+    },
+    {
+      "id": "2121V-a",
+      "lesson": "2121V",
+      "response": "mc",
+      "material": null,
+      "situation": "Mia geht im Mai nach Kanada.",
+      "question": "Am Freitag macht sie eine ___.",
+      "options": {"a": "Abschiedsparty", "b": "Willkommensparty", "c": "Geburtstagsparty"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 15,
+      "answer": "a",
+      "wrong_options": {
+        "b": "Willkommensparty: the opposite party type (for someone who arrives).",
+        "c": "Geburtstagsparty: the most familiar party word, chosen by learners who only recognise 'Party'."
+      },
+      "checkpoints": null,
+      "clarity_check": "Situation (Mia leaves) and one sentence with a gap; three party words of the same shape.",
+      "cheat_check": "A translator helps (farewell / welcome / birthday party), but needs the situation translated too; ~15 s, one point.",
+      "notes": "Key is a paraphrase (leaving -> Abschied), so word-spotting does not work. Unsure: whether Lingoda Kap. 12 teaches 'Abschiedsparty' and 'Willkommensparty' (not in the Goethe A1 list; 'Party' and 'Geburtstag' are). If not, swap for the party types the chapter does teach."
+    },
+    {
+      "id": "1041V-a",
+      "lesson": "1041V",
+      "response": "mc",
+      "material": null,
+      "situation": "Im Café. Sie bestellen.",
+      "question": "„Ich ___ einen Tee und ein Wasser, bitte.“",
+      "options": {"a": "habe", "b": "mache", "c": "möchte"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 14,
+      "answer": "c",
+      "wrong_options": {
+        "a": "habe: transfer from English 'I'll have a tea'.",
+        "b": "mache: a frequent verb that does not order anything (it means making the tea yourself)."
+      },
+      "checkpoints": null,
+      "clarity_check": "Situation names the action (bestellen) and the sentence is the standard order phrase with one gap.",
+      "cheat_check": "Small: a translator solves it in about the item time; one point at low stakes.",
+      "notes": "Tests the ordering phrase 'Ich möchte ..., bitte'. Task 5 has 1041V-b (café audio); that writer should not use Tee/Wasser as key words. 'nehme' (also correct) is deliberately not an option."
+    },
+    {
+      "id": "1101V-a",
+      "lesson": "1101V",
+      "response": "mc",
+      "material": null,
+      "situation": "Auf dem Markt. Lucía sagt:",
+      "question": "„Ich esse gern Obst: Äpfel und ___.“",
+      "options": {"a": "Kartoffeln", "b": "Bananen", "c": "Käse"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 14,
+      "answer": "b",
+      "wrong_options": {
+        "a": "Kartoffeln: vegetable, the typical Obst/Gemüse mix-up.",
+        "c": "Käse: a food, but not fruit."
+      },
+      "checkpoints": null,
+      "clarity_check": "One sentence with a category word (Obst) and one gap; three food words.",
+      "cheat_check": "Small: a translator solves it in about the item time; one point at low stakes.",
+      "notes": "Obst, Apfel, Banane, Kartoffel, Käse are all in the Goethe A1 list. Task 4 has 1101V-b; avoid Obst/Banane as key words there."
+    },
+    {
+      "id": "2051V-a",
+      "lesson": "2051V",
+      "response": "mc",
+      "material": null,
+      "situation": "Im Restaurant. Sie lesen die Speisekarte.",
+      "question": "Kuchen und Eis sind ___.",
+      "options": {"a": "Nachspeisen", "b": "Vorspeisen", "c": "Getränke"},
+      "tokens": null,
+      "instruction": "Read. Choose a, b or c.",
+      "time": 13,
+      "answer": "a",
+      "wrong_options": {
+        "b": "Vorspeisen: the Vor-/Nach- mix-up, the typical menu-word error.",
+        "c": "Getränke: wrong menu section (drinks)."
+      },
+      "checkpoints": null,
+      "clarity_check": "Situation (reading the menu) and one short sentence with a gap; three menu-section words.",
+      "cheat_check": "Small: a translator solves it in about the item time; one point at low stakes.",
+      "notes": "Unsure whether Lingoda uses 'Nachspeise', 'Nachtisch' or 'Dessert' (none is in the Goethe A1 list). If the chapter uses 'Dessert(s)', change the key word, keep the Vor-/Nach- logic only if 'Vorspeise' is taught. Task 4 has 2051V-b (menu text): avoid this sentence there."
+    }
+  ]
+}

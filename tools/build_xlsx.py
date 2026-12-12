@@ -66,7 +66,7 @@ def main():
             irows.append([it['id'], 'example' if is_ex else 'item', n, tasks[n]['name'], r.get('theme', ''), r.get('chapter', ''),
                           r.get('lesson', '') or it.get('lesson', ''), r.get('objective', ''), r.get('skill', ''), r.get('group', ''),
                           d.get('format', '') + ('' if d.get('format_reason') in ('', 'As suggested.', None) else f" ({d['format_reason']})"),
-                          it.get('response'), it.get('situation') or m.get('situation', ''), m.get('id', ''), m.get('content', ''),
+                          it.get('response'), it.get('situation') or m.get('situation', ''), m.get('id', ''), m.get('content', '') + (('\n\n[Form on screen]\n' + m['form']) if m.get('form') else ''),
                           m.get('plays', '') if m.get('kind') == 'audio' else '', it.get('question', ''),
                           opts.get('a', ''), opts.get('b', ''), opts.get('c', ''), ' | '.join(it.get('tokens') or []),
                           it.get('instruction', ''), it.get('time'), fmt_answer(it),
@@ -81,7 +81,7 @@ def main():
         tsum = OVERHEAD + sum(m.get('time') or 0 for m in mats.values()) + sum(i.get('time') or 0 for i in d.get('items', []))
         for mid, m in mats.items():
             nw = script_words(m['content']) if m.get('kind') == 'audio' else words(m['content'])
-            mrows.append([mid, n, m.get('kind'), m.get('situation', ''), m.get('plays', ''), nw, m.get('time'), m.get('content'), ', '.join(used.get(mid, []))])
+            mrows.append([mid, n, m.get('kind'), m.get('situation', ''), m.get('plays', ''), nw, m.get('time'), m.get('content') + (('\n\n[Form on screen]\n' + m['form']) if m.get('form') else ''), ', '.join(used.get(mid, []))])
         keys = [i.get('answer') for i in d.get('items', []) if i.get('response') in ('mc', 'true_false')]
         trows.append([n, tasks[n]['name'], tasks[n]['minutes'], len(d.get('items', [])), d.get('format', ''), d.get('format_reason', ''),
                       d.get('task_instruction', ''), d.get('rules', ''), f"{tsum} / {tasks[n]['minutes']*60}",
