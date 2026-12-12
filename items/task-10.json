@@ -1,217 +1,217 @@
 {
-  "task": 10,
-  "format": "Three recordings (announcement, phone message, conversation), 2 questions each, 3 options",
-  "format_reason": "As suggested. Lessons grouped by topic in requirement order: directions + timetable in a station announcement (played once), work activities + doctor's instructions in a colleague's phone message, festivals + irregular Perfekt in a conversation.",
-  "task_instruction": "Read the question. Then listen. Choose a, b or c.",
-  "rules": "You hear the announcement once. You hear the other recordings twice. You have 5 minutes.",
-  "materials": [
-    {
-      "id": "T10-EX",
-      "kind": "audio",
-      "situation": "Eine Freundin ruft Ben an.",
-      "plays": 2,
-      "content": "Frau: Hallo Ben! Kommst du am Freitag?\nMann: Freitag nicht, Sonntag auch nicht. Aber Samstag gern!",
-      "time": 19
-    },
-    {
-      "id": "T10-M1",
-      "kind": "audio",
-      "situation": "Sie sind am Bahnhof. Sie möchten nach Potsdam fahren.",
-      "plays": 1,
-      "content": "Ansage: Der Zug nach Potsdam um zehn Uhr zwölf von Gleis vier fährt heute nicht. Bitte nehmen Sie den Bus. Gehen Sie zum Ausgang und dann nach rechts, nicht nach links. Noch einmal: Ausgang, dann rechts. Der Bus fährt um zehn Uhr zwanzig und ist um zehn Uhr fünfzig in Potsdam. Noch einmal: Abfahrt zehn Uhr zwanzig.",
-      "time": 32,
-      "notes": "Station announcement voice, light station noise. Both tested facts (Ausgang, dann rechts · zehn Uhr zwanzig) are said twice, as in Goethe Hören 2."
-    },
-    {
-      "id": "T10-M2",
-      "kind": "audio",
-      "situation": "Kemal ruft seine Kollegin Ines an. Sie hören seine Nachricht.",
-      "plays": 2,
-      "content": "Mann: Hallo Ines, hier ist Kemal. Ich bin krank. Kannst du morgen bitte mit unseren Kunden telefonieren? Die E-Mails schreibe ich am Freitag. Und die Kunden besuche ich nächste Woche. Also bitte nur telefonieren. Die Ärztin sagt: Machen Sie keinen Sport und gehen Sie nicht zur Arbeit. Trinken Sie viel Tee. Danke!",
-      "time": 60,
-      "notes": "Answering-machine message, slightly hoarse voice."
-    },
-    {
-      "id": "T10-M3",
-      "kind": "audio",
-      "situation": "Montag bei der Arbeit. Zwei Kollegen sprechen über das Wochenende.",
-      "plays": 2,
-      "content": "Frau: Hallo Daniel! Hast du am Samstag Geburtstag gefeiert?\nMann: Nein, mein Geburtstag ist im Mai. Am Samstag war die Hochzeit von meinem Bruder.\nFrau: Oh, eine Hochzeit! Schön! Und am Sonntag?\nMann: Am Sonntag habe ich lange geschlafen. Heute gehe ich ins Kino, und morgen esse ich im Restaurant.\nFrau: Und Silvester feierst du mit uns?\nMann: Ja, gern!",
-      "time": 60
-    }
-  ],
-  "example": {
-    "id": "T10-example",
-    "lesson": null,
-    "response": "mc",
-    "material": "T10-EX",
-    "situation": null,
-    "question": "Wann kommt Ben?",
-    "options": {
-      "a": "Am Freitag",
-      "b": "Am Samstag",
-      "c": "Am Sonntag"
-    },
-    "tokens": null,
-    "instruction": "Read the question. Then listen. Choose a, b or c.",
-    "time": 10,
-    "answer": "b",
-    "wrong_options": null,
-    "checkpoints": null,
-    "clarity_check": "Easy item in exactly the task's layout; all three days are spoken and two are rejected, so the learner sees that wrong options are mentioned in the audio.",
-    "cheat_check": "Unscored.",
-    "notes": "Shown solved (b marked) before the first recording."
+ "task": 10,
+ "format": "Three recordings (announcement, phone message, conversation), 2 questions each, 3 options",
+ "format_reason": "As suggested. Lessons grouped by topic in requirement order: directions + timetable in a station announcement (played once), work activities + doctor's instructions in a colleague's phone message, festivals + irregular Perfekt in a conversation.",
+ "task_instruction": "Read the question. Then listen. Choose a, b or c.",
+ "rules": "You hear the announcement once. You hear the other recordings twice. You have 5 minutes.",
+ "materials": [
+  {
+   "id": "T10-EX",
+   "kind": "audio",
+   "situation": "Eine Freundin ruft Ben an.",
+   "plays": 2,
+   "content": "Frau: Hallo Ben! Kommst du am Freitag?\nMann: Freitag nicht, Sonntag auch nicht. Aber Samstag gern!",
+   "time": 19
   },
-  "items": [
-    {
-      "id": "2022G-a",
-      "lesson": "2022G",
-      "response": "mc",
-      "material": "T10-M1",
-      "situation": null,
-      "question": "Wie kommen Sie zum Bus?",
-      "options": {
-        "a": "Zu Gleis 4",
-        "b": "Ausgang, dann links",
-        "c": "Ausgang, dann rechts"
-      },
-      "tokens": null,
-      "instruction": "Read the question. Then listen. Choose a, b or c.",
-      "time": 14,
-      "answer": "c",
-      "wrong_options": {
-        "a": "Gleis 4 is spoken, but it is the platform of the cancelled train: a place word heard, not the direction.",
-        "b": "'nach links' is spoken in 'nicht nach links': missing the negation / left-right mix-up."
-      },
-      "checkpoints": null,
-      "clarity_check": "Situation line on screen (station, going to Potsdam); 'Wie kommen …?' is the standard directions question; options read before the one play.",
-      "cheat_check": "The direction exists only in the audio, which plays once; the screen text alone gives no basis to choose.",
-      "notes": "Directions as Sie-imperative ('Gehen Sie zum Ausgang und dann nach rechts'), said twice because the announcement plays once. Unsure which grammar Lingoda Kap. 2 pairs with directions (imperative or zu + dative); the item needs both only receptively."
-    },
-    {
-      "id": "2023X-a",
-      "lesson": "2023X",
-      "response": "mc",
-      "material": "T10-M1",
-      "situation": null,
-      "question": "Wann fährt der Bus?",
-      "options": {
-        "a": "10:12 Uhr",
-        "b": "10:20 Uhr",
-        "c": "10:50 Uhr"
-      },
-      "tokens": null,
-      "instruction": "Read the question. Then listen. Choose a, b or c.",
-      "time": 14,
-      "answer": "b",
-      "wrong_options": {
-        "a": "10:12 is the time of the cancelled train: the first time heard, not the bus.",
-        "c": "10:50 is the arrival time in Potsdam: departure and arrival confused."
-      },
-      "checkpoints": null,
-      "clarity_check": "Short question, three times in digits; the announcement closes with 'Abfahrt zehn Uhr zwanzig'.",
-      "cheat_check": "All three times are spoken; without the one play there is nothing to choose by.",
-      "notes": "Key said twice (writer note 3) and last ('Noch einmal: Abfahrt …')."
-    },
-    {
-      "id": "2061V-b",
-      "lesson": "2061V",
-      "response": "mc",
-      "material": "T10-M2",
-      "situation": null,
-      "question": "Was soll Ines morgen machen?",
-      "options": {
-        "a": "Mit Kunden telefonieren",
-        "b": "E-Mails schreiben",
-        "c": "Kunden besuchen"
-      },
-      "tokens": null,
-      "instruction": "Read the question. Then listen. Choose a, b or c.",
-      "time": 14,
-      "answer": "a",
-      "wrong_options": {
-        "b": "E-mails are mentioned, but Kemal writes them himself on Friday: activity heard, wrong person and day.",
-        "c": "Visiting clients is mentioned for next week, by Kemal: activity heard, wrong person and time."
-      },
-      "checkpoints": null,
-      "clarity_check": "Situation line names who calls whom; question names Ines and 'morgen'; options are three everyday work activities.",
-      "cheat_check": "All three activities are spoken; only who does what and when decides, which needs the audio.",
-      "notes": "Key confirmed ('Also bitte nur telefonieren', writer note 1). 'soll' in the question: modal sollen is A1.2; if Lingoda teaches it after Kap. 6, use 'Was macht Ines morgen für Kemal?'. Different situation from 2061V-a in task 7 (not seen)."
-    },
-    {
-      "id": "2072G-b",
-      "lesson": "2072G",
-      "response": "mc",
-      "material": "T10-M2",
-      "situation": null,
-      "question": "Was sagt die Ärztin? Kemal soll …",
-      "options": {
-        "a": "Sport machen",
-        "b": "Zur Arbeit gehen",
-        "c": "Viel Tee trinken"
-      },
-      "tokens": null,
-      "instruction": "Read the question. Then listen. Choose a, b or c.",
-      "time": 14,
-      "answer": "c",
-      "wrong_options": {
-        "a": "'Machen Sie keinen Sport': missing 'kein' in a negated instruction.",
-        "b": "'gehen Sie nicht zur Arbeit': missing 'nicht' in a negated instruction."
-      },
-      "checkpoints": null,
-      "clarity_check": "The question repeats 'die Ärztin', the words that introduce the instructions in the message; options are short instructions.",
-      "cheat_check": "All three activities are spoken; only the negations in the audio decide.",
-      "notes": "Sie-imperative from the doctor, reported by Kemal; key last. Changed after the coordinator's overlap note: 2072G-a in task 8 uses 'im Bett bleiben', so this item tests 'viel trinken' and the message no longer mentions the bed."
-    },
-    {
-      "id": "2111V-b",
-      "lesson": "2111V",
-      "response": "mc",
-      "material": "T10-M3",
-      "situation": null,
-      "question": "Welches Fest war am Samstag?",
-      "options": {
-        "a": "Geburtstag",
-        "b": "Hochzeit",
-        "c": "Silvester"
-      },
-      "tokens": null,
-      "instruction": "Read the question. Then listen. Choose a, b or c.",
-      "time": 14,
-      "answer": "b",
-      "wrong_options": {
-        "a": "The colleague asks about a birthday and Daniel says no: a rejected option heard first.",
-        "c": "Silvester is mentioned at the end as a future plan: a festival heard, wrong day."
-      },
-      "checkpoints": null,
-      "clarity_check": "Situation line (Monday, colleagues, weekend); one-word festival options read before the audio.",
-      "cheat_check": "All three festivals are spoken; no festival can be inferred from the screen.",
-      "notes": "Key confirmed by the colleague ('Oh, eine Hochzeit!'). Silvester is not in the Goethe A1 list but belongs to this lesson (festivals), like Weihnachten in brief-check note 11. Q2 does not name the festival, so it does not leak Q1. Different words from 2111V-a in task 7 (not seen)."
-    },
-    {
-      "id": "2112G-a",
-      "lesson": "2112G",
-      "response": "mc",
-      "material": "T10-M3",
-      "situation": null,
-      "question": "Was hat Daniel am Sonntag gemacht?",
-      "options": {
-        "a": "Lange geschlafen",
-        "b": "Ins Kino gegangen",
-        "c": "Im Restaurant gegessen"
-      },
-      "tokens": null,
-      "instruction": "Read the question. Then listen. Choose a, b or c.",
-      "time": 14,
-      "answer": "a",
-      "wrong_options": {
-        "b": "Cinema is today's plan in the present ('Heute gehe ich ins Kino'): present form taken for the Perfekt 'gegangen'.",
-        "c": "Restaurant is tomorrow's plan ('morgen esse ich'): present form taken for the Perfekt 'gegessen'."
-      },
-      "checkpoints": null,
-      "clarity_check": "Question in the Perfekt with three short Perfekt options; the audio answers 'Am Sonntag habe ich lange geschlafen.'",
-      "cheat_check": "All three activities are spoken; only the tense and day in the audio decide.",
-      "notes": "All options use irregular participles (geschlafen, gegangen, gegessen); only one is said as Perfekt, the others are said in the present, so the item hinges on recognising the Perfekt form."
-    }
-  ]
+  {
+   "id": "T10-M1",
+   "kind": "audio",
+   "situation": "Sie sind am Bahnhof. Sie möchten nach Potsdam fahren.",
+   "plays": 1,
+   "content": "Ansage: Der Zug nach Potsdam um zehn Uhr zwölf von Gleis vier fährt heute nicht. Bitte nehmen Sie den Bus. Gehen Sie zum Ausgang und dann nach rechts, nicht nach links. Noch einmal: Ausgang, dann rechts. Der Bus fährt um zehn Uhr zwanzig und ist um zehn Uhr fünfzig in Potsdam. Noch einmal: Abfahrt zehn Uhr zwanzig.",
+   "time": 32,
+   "notes": "Station announcement voice, light station noise. Both tested facts (Ausgang, dann rechts · zehn Uhr zwanzig) are said twice, as in Goethe Hören 2."
+  },
+  {
+   "id": "T10-M2",
+   "kind": "audio",
+   "situation": "Kemal ruft seine Kollegin Ines an. Sie hören seine Nachricht.",
+   "plays": 2,
+   "content": "Mann: Hallo Ines, hier ist Kemal. Ich bin krank. Kannst du morgen bitte mit unseren Kunden telefonieren? Die E-Mails schreibe ich am Freitag. Und die Kunden besuche ich nächste Woche. Also bitte nur telefonieren. Die Ärztin sagt: Tabletten brauchen Sie nicht. Gehen Sie nicht spazieren. Trinken Sie viel Tee. Danke!",
+   "time": 60,
+   "notes": "Answering-machine message, slightly hoarse voice."
+  },
+  {
+   "id": "T10-M3",
+   "kind": "audio",
+   "situation": "Montag bei der Arbeit. Zwei Kollegen sprechen über das Wochenende.",
+   "plays": 2,
+   "content": "Frau: Hallo Daniel! Hast du am Samstag Geburtstag gefeiert?\nMann: Nein, mein Geburtstag ist im Mai. Am Samstag war die Hochzeit von meinem Bruder.\nFrau: Oh, eine Hochzeit! Schön! Und am Sonntag?\nMann: Am Sonntag habe ich lange geschlafen. Heute gehe ich ins Kino, und morgen esse ich im Restaurant.\nFrau: Und Silvester feierst du mit uns?\nMann: Ja, gern!",
+   "time": 60
+  }
+ ],
+ "example": {
+  "id": "T10-example",
+  "lesson": null,
+  "response": "mc",
+  "material": "T10-EX",
+  "situation": null,
+  "question": "Wann kommt Ben?",
+  "options": {
+   "a": "Am Freitag",
+   "b": "Am Samstag",
+   "c": "Am Sonntag"
+  },
+  "tokens": null,
+  "instruction": "Read the question. Then listen. Choose a, b or c.",
+  "time": 10,
+  "answer": "b",
+  "wrong_options": null,
+  "checkpoints": null,
+  "clarity_check": "Easy item in exactly the task's layout; all three days are spoken and two are rejected, so the learner sees that wrong options are mentioned in the audio.",
+  "cheat_check": "Unscored.",
+  "notes": "Shown solved (b marked) before the first recording."
+ },
+ "items": [
+  {
+   "id": "2022G-a",
+   "lesson": "2022G",
+   "response": "mc",
+   "material": "T10-M1",
+   "situation": null,
+   "question": "Wie kommen Sie zum Bus?",
+   "options": {
+    "a": "Gleis 4, dann links",
+    "b": "Ausgang, dann links",
+    "c": "Ausgang, dann rechts"
+   },
+   "tokens": null,
+   "instruction": "Read the question. Then listen. Choose a, b or c.",
+   "time": 14,
+   "answer": "c",
+   "wrong_options": {
+    "a": "Gleis 4 is the platform of the cancelled train, and 'links' comes from 'nicht nach links'.",
+    "b": "'nach links' is spoken in 'nicht nach links': missing the negation / left-right mix-up."
+   },
+   "checkpoints": null,
+   "clarity_check": "Situation line on screen (station, going to Potsdam); 'Wie kommen …?' is the standard directions question; options read before the one play.",
+   "cheat_check": "The direction exists only in the audio, which plays once; the screen text alone gives no basis to choose.",
+   "notes": "Directions as Sie-imperative ('Gehen Sie zum Ausgang und dann nach rechts'), said twice because the announcement plays once. Unsure which grammar Lingoda Kap. 2 pairs with directions (imperative or zu + dative); the item needs both only receptively. | REWRITE (lead, stage 5): option a changed (red team): 'Zu Gleis 4' was the odd one out, a 50 % blind guess."
+  },
+  {
+   "id": "2023X-a",
+   "lesson": "2023X",
+   "response": "mc",
+   "material": "T10-M1",
+   "situation": null,
+   "question": "Wann fährt der Bus?",
+   "options": {
+    "a": "10:12 Uhr",
+    "b": "10:20 Uhr",
+    "c": "10:50 Uhr"
+   },
+   "tokens": null,
+   "instruction": "Read the question. Then listen. Choose a, b or c.",
+   "time": 14,
+   "answer": "b",
+   "wrong_options": {
+    "a": "10:12 is the time of the cancelled train: the first time heard, not the bus.",
+    "c": "10:50 is the arrival time in Potsdam: departure and arrival confused."
+   },
+   "checkpoints": null,
+   "clarity_check": "Short question, three times in digits; the announcement closes with 'Abfahrt zehn Uhr zwanzig'.",
+   "cheat_check": "All three times are spoken; without the one play there is nothing to choose by.",
+   "notes": "Key said twice (writer note 3) and last ('Noch einmal: Abfahrt …')."
+  },
+  {
+   "id": "2061V-b",
+   "lesson": "2061V",
+   "response": "mc",
+   "material": "T10-M2",
+   "situation": null,
+   "question": "Was soll Ines morgen machen?",
+   "options": {
+    "a": "Mit Kunden telefonieren",
+    "b": "E-Mails schreiben",
+    "c": "Kunden besuchen"
+   },
+   "tokens": null,
+   "instruction": "Read the question. Then listen. Choose a, b or c.",
+   "time": 14,
+   "answer": "a",
+   "wrong_options": {
+    "b": "E-mails are mentioned, but Kemal writes them himself on Friday: activity heard, wrong person and day.",
+    "c": "Visiting clients is mentioned for next week, by Kemal: activity heard, wrong person and time."
+   },
+   "checkpoints": null,
+   "clarity_check": "Situation line names who calls whom; question names Ines and 'morgen'; options are three everyday work activities.",
+   "cheat_check": "All three activities are spoken; only who does what and when decides, which needs the audio.",
+   "notes": "Key confirmed ('Also bitte nur telefonieren', writer note 1). 'soll' in the question: modal sollen is A1.2; if Lingoda teaches it after Kap. 6, use 'Was macht Ines morgen für Kemal?'. Different situation from 2061V-a in task 7 (not seen)."
+  },
+  {
+   "id": "2072G-b",
+   "lesson": "2072G",
+   "response": "mc",
+   "material": "T10-M2",
+   "situation": null,
+   "question": "Was sagt die Ärztin? Kemal soll …",
+   "options": {
+    "a": "Tabletten nehmen",
+    "b": "Spazieren gehen",
+    "c": "Viel Tee trinken"
+   },
+   "tokens": null,
+   "instruction": "Read the question. Then listen. Choose a, b or c.",
+   "time": 14,
+   "answer": "c",
+   "wrong_options": {
+    "a": "'Tabletten brauchen Sie nicht': the learner hears 'Tabletten' and misses 'nicht'.",
+    "b": "'Gehen Sie nicht spazieren': the learner hears the instruction and misses 'nicht'."
+   },
+   "checkpoints": null,
+   "clarity_check": "The question repeats 'die Ärztin', the words that introduce the instructions in the message; options are short instructions.",
+   "cheat_check": "All three activities are spoken; only the negations in the audio decide.",
+   "notes": "Sie-imperative from the doctor, reported by Kemal; key last. Changed after the coordinator's overlap note: 2072G-a in task 8 uses 'im Bett bleiben', so this item tests 'viel trinken' and the message no longer mentions the bed. | REWRITE (lead, stage 5): options changed: 'Sport machen' / 'Zur Arbeit gehen' were ruled out by common sense for a sick patient. All three are now plausible doctor's advice; two are negated in the audio, the key comes last."
+  },
+  {
+   "id": "2111V-b",
+   "lesson": "2111V",
+   "response": "mc",
+   "material": "T10-M3",
+   "situation": null,
+   "question": "Welches Fest war am Samstag?",
+   "options": {
+    "a": "Geburtstag",
+    "b": "Hochzeit",
+    "c": "Silvester"
+   },
+   "tokens": null,
+   "instruction": "Read the question. Then listen. Choose a, b or c.",
+   "time": 14,
+   "answer": "b",
+   "wrong_options": {
+    "a": "The colleague asks about a birthday and Daniel says no: a rejected option heard first.",
+    "c": "Silvester is mentioned at the end as a future plan: a festival heard, wrong day."
+   },
+   "checkpoints": null,
+   "clarity_check": "Situation line (Monday, colleagues, weekend); one-word festival options read before the audio.",
+   "cheat_check": "All three festivals are spoken; no festival can be inferred from the screen.",
+   "notes": "Key confirmed by the colleague ('Oh, eine Hochzeit!'). Silvester is not in the Goethe A1 list but belongs to this lesson (festivals), like Weihnachten in brief-check note 11. Q2 does not name the festival, so it does not leak Q1. Different words from 2111V-a in task 7 (not seen)."
+  },
+  {
+   "id": "2112G-a",
+   "lesson": "2112G",
+   "response": "mc",
+   "material": "T10-M3",
+   "situation": null,
+   "question": "Was hat Daniel am Wochenende gemacht?",
+   "options": {
+    "a": "Lange geschlafen",
+    "b": "Ins Kino gegangen",
+    "c": "Im Restaurant gegessen"
+   },
+   "tokens": null,
+   "instruction": "Read the question. Then listen. Choose a, b or c.",
+   "time": 14,
+   "answer": "a",
+   "wrong_options": {
+    "b": "Cinema is today's plan in the present ('Heute gehe ich ins Kino'): present form taken for the Perfekt 'gegangen'.",
+    "c": "Restaurant is tomorrow's plan ('morgen esse ich'): present form taken for the Perfekt 'gegessen'."
+   },
+   "checkpoints": null,
+   "clarity_check": "Question in the Perfekt with three short Perfekt options; the audio answers 'Am Sonntag habe ich lange geschlafen.'",
+   "cheat_check": "All three activities are spoken; only the tense and day in the audio decide.",
+   "notes": "All options use irregular participles (geschlafen, gegangen, gegessen); only one is said as Perfekt, the others are said in the present, so the item hinges on recognising the Perfekt form. | REWRITE (lead, stage 5): question no longer names 'am Sonntag' (matched the audio and gave the key without the Perfekt)."
+  }
+ ]
 }

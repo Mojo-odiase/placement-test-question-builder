@@ -1,232 +1,232 @@
 {
-  "task": 4,
-  "format": "3 short texts (message, email, menu), 3-option multiple choice",
-  "format_reason": "As suggested. No true/false, so the whole task keeps one format (research/brief-check.md §2).",
-  "task_instruction": "Read. Choose a, b or c.",
-  "rules": "You have 5 minutes for 3 short texts and 7 questions. The questions follow the order of the texts.",
-  "materials": [
-    {
-      "id": "T04-M1",
-      "kind": "text",
-      "situation": "Eine Nachricht von Ihrer Freundin Sofia.",
-      "content": "Hallo!\nIch wohne jetzt in Köln. Meine Wohnung hat zwei Zimmer, eine Küche und ein Bad. Die Küche ist klein, aber hell. In der Küche stehen ein Tisch und zwei Stühle. Im Wohnzimmer steht mein altes Sofa. Das Bett im Schlafzimmer ist neu und sehr groß.\nLiebe Grüße\nSofia",
-      "time": 35
-    },
-    {
-      "id": "T04-M2",
-      "kind": "text",
-      "situation": "Eine E-Mail von Ihrer Kollegin Petra.",
-      "content": "Hallo,\nmorgen kommen Kunden aus Spanien. Wir fangen schon um 8 Uhr an. Jeden Tag machen wir um 12 Uhr Mittagspause, aber morgen erst um 14 Uhr. Trag bitte ein weißes Hemd und eine schwarze Hose, keine blaue Jeans.\nAm Freitag grillen wir bei mir im Garten. Kommst du? Schreib mir bitte bis Mittwoch.\nViele Grüße\nPetra",
-      "time": 40
-    },
-    {
-      "id": "T04-M3",
-      "kind": "text",
-      "situation": "Sie sind im Gasthaus Krone. Sie lesen die Mittagskarte.",
-      "content": "Gasthaus Krone – Mittagskarte\nMontag bis Freitag, 11.30 bis 14.30 Uhr\n\nVorspeise\nTomatensuppe 4,50 €\n\nHauptgerichte\nHähnchen mit Reis 9,80 €\nNudeln mit Schinken 8,90 €\nNudeln mit Gemüse 8,40 €\n\nNachspeise\nApfelkuchen 3,80 €",
-      "time": 25
-    }
-  ],
-  "example": {
-    "id": "T04-example",
-    "lesson": null,
-    "response": "mc",
-    "material": "T04-M1",
-    "situation": null,
-    "question": "Wo wohnt Sofia jetzt?",
-    "options": {
-      "a": "in Berlin",
-      "b": "in Köln",
-      "c": "in Hamburg"
-    },
-    "tokens": null,
-    "instruction": "Read. Choose a, b or c.",
-    "time": 10,
-    "answer": "b",
-    "wrong_options": {
-      "a": "Not in the text.",
-      "c": "Not in the text."
-    },
-    "checkpoints": null,
-    "clarity_check": "Beispiel 0 on the first text: the answer is one word copied from the first line, so the learner sees how text, question and buttons belong together.",
-    "cheat_check": "Unscored.",
-    "notes": "Uses the first text, like Goethe's Beispiel 0, so it costs no extra reading time. It tests nothing from the scored items."
+ "task": 4,
+ "format": "3 short texts (message, email, menu), 3-option multiple choice",
+ "format_reason": "As suggested. No true/false, so the whole task keeps one format (research/brief-check.md §2).",
+ "task_instruction": "Read. Choose a, b or c.",
+ "rules": "You have 5 minutes for 3 short texts and 7 questions. The questions follow the order of the texts.",
+ "materials": [
+  {
+   "id": "T04-M1",
+   "kind": "text",
+   "situation": "Eine Nachricht von Ihrer Freundin Sofia.",
+   "content": "Hallo!\nIch wohne jetzt in Köln. Meine Wohnung hat zwei Zimmer, eine Küche und ein Bad. Die Küche ist klein, aber hell. In der Küche stehen ein Tisch und zwei Stühle. Im Wohnzimmer steht mein altes Sofa. Im Schlafzimmer stehen ein Fernseher und das Bett. Das Bett ist neu und sehr groß.\nLiebe Grüße\nSofia",
+   "time": 39
   },
-  "items": [
-    {
-      "id": "2011V-b",
-      "lesson": "2011V",
-      "response": "mc",
-      "material": "T04-M1",
-      "situation": null,
-      "question": "Was steht in Sofias Küche?",
-      "options": {
-        "a": "ein Sofa",
-        "b": "ein Tisch",
-        "c": "ein Bett"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 20,
-      "answer": "b",
-      "wrong_options": {
-        "a": "The sofa is in the Wohnzimmer: the learner doesn't tell Küche from Wohnzimmer.",
-        "c": "The bed is in the Schlafzimmer: the learner matches furniture to the wrong room word."
-      },
-      "checkpoints": null,
-      "clarity_check": "Same layout as the example; the question names the room and the options are three pieces of furniture from the text.",
-      "cheat_check": "All three options are in the text; only knowing which room word goes with which furniture word gives the key. A photo translation still takes longer than reading 6 short sentences.",
-      "notes": "Hinges on room words (Küche, Wohnzimmer, Schlafzimmer) and furniture (Tisch, Sofa, Bett). Task 2 also tests 2011V: please check that its key word is not Küche/Tisch. 'Stuhl' and 'Wohnzimmer' are not in the Goethe list but are core words of this lesson (Wohnzimmer = Wohnen + Zimmer)."
-    },
-    {
-      "id": "2013X-a",
-      "lesson": "2013X",
-      "response": "mc",
-      "material": "T04-M1",
-      "situation": null,
-      "question": "Wie ist das Bett?",
-      "options": {
-        "a": "alt",
-        "b": "klein",
-        "c": "groß"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 20,
-      "answer": "c",
-      "wrong_options": {
-        "a": "'alt' belongs to the sofa: the learner takes the adjective from the wrong piece of furniture.",
-        "b": "'klein' belongs to the kitchen: the learner takes the nearest adjective, not the one for Bett."
-      },
-      "checkpoints": null,
-      "clarity_check": "One-word question about one piece of furniture; three one-word adjectives that all appear in the text.",
-      "cheat_check": "Every option is in the text, so word-spotting gives a 1-in-3 guess; the learner must link 'Bett … neu und sehr groß'.",
-      "notes": "Adjectives are in the Goethe list (alt, klein, groß, neu, hell)."
-    },
-    {
-      "id": "1082X-a",
-      "lesson": "1082X",
-      "response": "mc",
-      "material": "T04-M2",
-      "situation": null,
-      "question": "Wann ist morgen die Mittagspause?",
-      "options": {
-        "a": "um 14 Uhr",
-        "b": "um 12 Uhr",
-        "c": "um 8 Uhr"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 20,
-      "answer": "a",
-      "wrong_options": {
-        "b": "12 Uhr is the usual lunch break ('jeden Tag'): the learner takes the first time and misses 'aber morgen erst'.",
-        "c": "8 Uhr is when work starts ('fangen … an'): the learner confuses start of work with the break."
-      },
-      "checkpoints": null,
-      "clarity_check": "The question repeats the words 'morgen' and 'Mittagspause' from the text; options are three clock times.",
-      "cheat_check": "All three times are in the text; the key depends on 'jeden Tag … aber morgen erst', a detail only the German shows.",
-      "notes": "Task 12 (1082X-b) asks for the learner's own start and end times; this item tests the lunch break and the typical-day vs tomorrow contrast instead, so nothing leaks either way."
-    },
-    {
-      "id": "2041V-a",
-      "lesson": "2041V",
-      "response": "mc",
-      "material": "T04-M2",
-      "situation": null,
-      "question": "Welche Farbe soll Ihr Hemd haben?",
-      "options": {
-        "a": "schwarz",
-        "b": "weiß",
-        "c": "blau"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 20,
-      "answer": "b",
-      "wrong_options": {
-        "a": "Schwarz is for the Hose: the learner doesn't tell Hemd from Hose.",
-        "c": "Blau is the Jeans Petra says no to ('keine blaue Jeans'): the learner misses 'keine'."
-      },
-      "checkpoints": null,
-      "clarity_check": "Short question with the clothing word; three one-word colours from the text.",
-      "cheat_check": "All three colours are in one sentence; the key needs the clothing words Hemd/Hose/Jeans and 'keine'.",
-      "notes": "Hemd and Hose are not in the Goethe list but are core words of this lesson; colours are in the list. 'tragen' is lesson vocabulary too."
-    },
-    {
-      "id": "2123X-a",
-      "lesson": "2123X",
-      "response": "mc",
-      "material": "T04-M2",
-      "situation": null,
-      "question": "Bis wann sollen Sie antworten?",
-      "options": {
-        "a": "bis Freitag",
-        "b": "bis morgen",
-        "c": "bis Mittwoch"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 20,
-      "answer": "c",
-      "wrong_options": {
-        "a": "Freitag is the day of the party: the learner confuses the party day with the reply deadline.",
-        "b": "'morgen' is when the customers come: the learner takes the first time word in the email."
-      },
-      "checkpoints": null,
-      "clarity_check": "One question about the invitation at the end of the email; three short time phrases.",
-      "cheat_check": "The key is a paraphrase ('Schreib mir bitte bis …' → 'antworten'), and all three days are in the text, so spotting one word doesn't give it away.",
-      "notes": "Task 12 (2123X-b) has a Saturday birthday and a cake; this invitation is a Friday barbecue and the item tests the reply deadline, so key words differ."
-    },
-    {
-      "id": "2051V-b",
-      "lesson": "2051V",
-      "response": "mc",
-      "material": "T04-M3",
-      "situation": null,
-      "question": "Was kostet die Vorspeise?",
-      "options": {
-        "a": "4,50 €",
-        "b": "3,80 €",
-        "c": "9,80 €"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 20,
-      "answer": "a",
-      "wrong_options": {
-        "b": "3,80 € is the Nachspeise: the classic Vorspeise/Nachspeise mix-up.",
-        "c": "9,80 € is the first Hauptgericht: the learner doesn't know the menu section words."
-      },
-      "checkpoints": null,
-      "clarity_check": "One menu-section word in the question; three prices printed on the menu.",
-      "cheat_check": "Needs the menu headings; a translator gives them, but reading 'Vorspeise' is faster than photographing, so the gain is small.",
-      "notes": "Hinges on the menu headings Vorspeise / Hauptgerichte / Nachspeise (not in the Goethe list, but they are what this lesson teaches). Task 2 also tests 2051V: please check its key word is not Vorspeise."
-    },
-    {
-      "id": "1101V-b",
-      "lesson": "1101V",
-      "response": "mc",
-      "material": "T04-M3",
-      "situation": "Sie essen kein Fleisch.",
-      "question": "Was kostet Ihr Hauptgericht?",
-      "options": {
-        "a": "9,80 €",
-        "b": "8,40 €",
-        "c": "8,90 €"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 25,
-      "answer": "b",
-      "wrong_options": {
-        "a": "Hähnchen mit Reis: the learner doesn't know that Hähnchen is meat.",
-        "c": "Nudeln mit Schinken: the learner sees 'Nudeln' and doesn't know that Schinken is meat."
-      },
-      "checkpoints": null,
-      "clarity_check": "Situation line says what you don't eat; options are prices, so the learner looks at the three Hauptgerichte.",
-      "cheat_check": "Options are prices, so nothing is answerable without the menu; the learner needs Hähnchen, Schinken and Gemüse, and the two 'Nudeln' dishes defeat word-spotting.",
-      "notes": "Prices as options so the item can't be answered from the options alone (dish names would be world knowledge). Hähnchen, Schinken, Gemüse, Fleisch, Reis are in the Goethe list; Nudeln is not, but is a basic food word of this lesson. Task 2 also tests 1101V: please check its key word is not Hähnchen/Schinken/Gemüse."
-    }
-  ]
+  {
+   "id": "T04-M2",
+   "kind": "text",
+   "situation": "Eine E-Mail von Ihrer Kollegin Petra.",
+   "content": "Hallo,\nmorgen kommen Kunden aus Spanien. Wir fangen schon um 8 Uhr an. Jeden Tag machen wir um 12 Uhr Mittagspause, aber morgen erst um 14 Uhr. Trag bitte ein weißes Hemd und eine schwarze Hose, keine blaue Jeans.\nAm Freitag grillen wir bei mir im Garten. Kommst du? Schreib mir bitte bis Mittwoch.\nViele Grüße\nPetra",
+   "time": 40
+  },
+  {
+   "id": "T04-M3",
+   "kind": "text",
+   "situation": "Sie sind im Gasthaus Krone. Sie lesen die Mittagskarte.",
+   "content": "Gasthaus Krone – Mittagskarte\nMontag bis Freitag, 11.30 bis 14.30 Uhr\n\nVorspeise\nTomatensuppe 4,50 €\n\nHauptgerichte\nHähnchen mit Reis 9,80 €\nNudeln mit Schinken 8,90 €\nNudeln mit Gemüse 8,40 €\n\nNachspeise\nApfelkuchen 3,80 €",
+   "time": 25
+  }
+ ],
+ "example": {
+  "id": "T04-example",
+  "lesson": null,
+  "response": "mc",
+  "material": "T04-M1",
+  "situation": null,
+  "question": "Wo wohnt Sofia jetzt?",
+  "options": {
+   "a": "in Berlin",
+   "b": "in Köln",
+   "c": "in Hamburg"
+  },
+  "tokens": null,
+  "instruction": "Read. Choose a, b or c.",
+  "time": 10,
+  "answer": "b",
+  "wrong_options": {
+   "a": "Not in the text.",
+   "c": "Not in the text."
+  },
+  "checkpoints": null,
+  "clarity_check": "Beispiel 0 on the first text: the answer is one word copied from the first line, so the learner sees how text, question and buttons belong together.",
+  "cheat_check": "Unscored.",
+  "notes": "Uses the first text, like Goethe's Beispiel 0, so it costs no extra reading time. It tests nothing from the scored items."
+ },
+ "items": [
+  {
+   "id": "2011V-b",
+   "lesson": "2011V",
+   "response": "mc",
+   "material": "T04-M1",
+   "situation": null,
+   "question": "Wo steht der Fernseher?",
+   "options": {
+    "a": "in der Küche",
+    "b": "im Wohnzimmer",
+    "c": "im Schlafzimmer"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 20,
+   "answer": "c",
+   "wrong_options": {
+    "a": "Küche is the first room in the text: the learner matches the first room word, not the one next to 'Fernseher'.",
+    "b": "Wohnzimmer is where a TV often is: the learner guesses from habit instead of reading the room word."
+   },
+   "checkpoints": null,
+   "clarity_check": "Same layout as the example; the question names the room and the options are three pieces of furniture from the text.",
+   "cheat_check": "All three options are in the text; only knowing which room word goes with which furniture word gives the key. A photo translation still takes longer than reading 6 short sentences.",
+   "notes": "Hinges on room words (Küche, Wohnzimmer, Schlafzimmer) and furniture (Tisch, Sofa, Bett). Task 2 also tests 2011V: please check that its key word is not Küche/Tisch. 'Stuhl' and 'Wohnzimmer' are not in the Goethe list but are core words of this lesson (Wohnzimmer = Wohnen + Zimmer). | REWRITE (lead, stage 5): rewritten: the old options were answerable from world knowledge (only a table fits a kitchen). A TV can stand in any of the three rooms; the key is the less typical room, so guessing from habit fails."
+  },
+  {
+   "id": "2013X-a",
+   "lesson": "2013X",
+   "response": "mc",
+   "material": "T04-M1",
+   "situation": null,
+   "question": "Wie ist das Bett?",
+   "options": {
+    "a": "alt",
+    "b": "klein",
+    "c": "groß"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 20,
+   "answer": "c",
+   "wrong_options": {
+    "a": "'alt' belongs to the sofa: the learner takes the adjective from the wrong piece of furniture.",
+    "b": "'klein' belongs to the kitchen: the learner takes the nearest adjective, not the one for Bett."
+   },
+   "checkpoints": null,
+   "clarity_check": "One-word question about one piece of furniture; three one-word adjectives that all appear in the text.",
+   "cheat_check": "Every option is in the text, so word-spotting gives a 1-in-3 guess; the learner must link 'Bett … neu und sehr groß'.",
+   "notes": "Adjectives are in the Goethe list (alt, klein, groß, neu, hell)."
+  },
+  {
+   "id": "1082X-a",
+   "lesson": "1082X",
+   "response": "mc",
+   "material": "T04-M2",
+   "situation": null,
+   "question": "Wann ist morgen die Mittagspause?",
+   "options": {
+    "a": "um 14 Uhr",
+    "b": "um 12 Uhr",
+    "c": "um 8 Uhr"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 20,
+   "answer": "a",
+   "wrong_options": {
+    "b": "12 Uhr is the usual lunch break ('jeden Tag'): the learner takes the first time and misses 'aber morgen erst'.",
+    "c": "8 Uhr is when work starts ('fangen … an'): the learner confuses start of work with the break."
+   },
+   "checkpoints": null,
+   "clarity_check": "The question repeats the words 'morgen' and 'Mittagspause' from the text; options are three clock times.",
+   "cheat_check": "All three times are in the text; the key depends on 'jeden Tag … aber morgen erst', a detail only the German shows.",
+   "notes": "Task 12 (1082X-b) asks for the learner's own start and end times; this item tests the lunch break and the typical-day vs tomorrow contrast instead, so nothing leaks either way."
+  },
+  {
+   "id": "2041V-a",
+   "lesson": "2041V",
+   "response": "mc",
+   "material": "T04-M2",
+   "situation": null,
+   "question": "Welche Farbe soll Ihr Hemd haben?",
+   "options": {
+    "a": "schwarz",
+    "b": "weiß",
+    "c": "blau"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 20,
+   "answer": "b",
+   "wrong_options": {
+    "a": "Schwarz is for the Hose: the learner doesn't tell Hemd from Hose.",
+    "c": "Blau is the Jeans Petra says no to ('keine blaue Jeans'): the learner misses 'keine'."
+   },
+   "checkpoints": null,
+   "clarity_check": "Short question with the clothing word; three one-word colours from the text.",
+   "cheat_check": "All three colours are in one sentence; the key needs the clothing words Hemd/Hose/Jeans and 'keine'.",
+   "notes": "Hemd and Hose are not in the Goethe list but are core words of this lesson; colours are in the list. 'tragen' is lesson vocabulary too."
+  },
+  {
+   "id": "2123X-a",
+   "lesson": "2123X",
+   "response": "mc",
+   "material": "T04-M2",
+   "situation": null,
+   "question": "Bis wann sollen Sie antworten?",
+   "options": {
+    "a": "bis Freitag",
+    "b": "bis morgen",
+    "c": "bis Mittwoch"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 20,
+   "answer": "c",
+   "wrong_options": {
+    "a": "Freitag is the day of the party: the learner confuses the party day with the reply deadline.",
+    "b": "'morgen' is when the customers come: the learner takes the first time word in the email."
+   },
+   "checkpoints": null,
+   "clarity_check": "One question about the invitation at the end of the email; three short time phrases.",
+   "cheat_check": "The key is a paraphrase ('Schreib mir bitte bis …' → 'antworten'), and all three days are in the text, so spotting one word doesn't give it away.",
+   "notes": "Task 12 (2123X-b) has a Saturday birthday and a cake; this invitation is a Friday barbecue and the item tests the reply deadline, so key words differ."
+  },
+  {
+   "id": "2051V-b",
+   "lesson": "2051V",
+   "response": "mc",
+   "material": "T04-M3",
+   "situation": null,
+   "question": "Was kostet die Vorspeise?",
+   "options": {
+    "a": "4,50 €",
+    "b": "3,80 €",
+    "c": "9,80 €"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 20,
+   "answer": "a",
+   "wrong_options": {
+    "b": "3,80 € is the Nachspeise: the classic Vorspeise/Nachspeise mix-up.",
+    "c": "9,80 € is the first Hauptgericht: the learner doesn't know the menu section words."
+   },
+   "checkpoints": null,
+   "clarity_check": "One menu-section word in the question; three prices printed on the menu.",
+   "cheat_check": "Needs the menu headings; a translator gives them, but reading 'Vorspeise' is faster than photographing, so the gain is small.",
+   "notes": "Hinges on the menu headings Vorspeise / Hauptgerichte / Nachspeise (not in the Goethe list, but they are what this lesson teaches). Task 2 also tests 2051V: please check its key word is not Vorspeise."
+  },
+  {
+   "id": "1101V-b",
+   "lesson": "1101V",
+   "response": "mc",
+   "material": "T04-M3",
+   "situation": "Sie essen kein Fleisch.",
+   "question": "Was kostet Ihr Hauptgericht?",
+   "options": {
+    "a": "9,80 €",
+    "b": "8,40 €",
+    "c": "8,90 €"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 25,
+   "answer": "b",
+   "wrong_options": {
+    "a": "Hähnchen mit Reis: the learner doesn't know that Hähnchen is meat.",
+    "c": "Nudeln mit Schinken: the learner sees 'Nudeln' and doesn't know that Schinken is meat."
+   },
+   "checkpoints": null,
+   "clarity_check": "Situation line says what you don't eat; options are prices, so the learner looks at the three Hauptgerichte.",
+   "cheat_check": "Options are prices, so nothing is answerable without the menu; the learner needs Hähnchen, Schinken and Gemüse, and the two 'Nudeln' dishes defeat word-spotting.",
+   "notes": "Prices as options so the item can't be answered from the options alone (dish names would be world knowledge). Hähnchen, Schinken, Gemüse, Fleisch, Reis are in the Goethe list; Nudeln is not, but is a basic food word of this lesson. Task 2 also tests 1101V: please check its key word is not Hähnchen/Schinken/Gemüse."
+  }
+ ]
 }

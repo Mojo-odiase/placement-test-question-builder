@@ -1,232 +1,232 @@
 {
-  "task": 8,
-  "format": "3-option choice on screen (gap sentence, options 1–2 words)",
-  "format_reason": "Choice, not word order, for all 8 items: every lesson here is about a form (dative article, verb form with vowel change, modal ending, imperative form, kein/nicht, comparative), which word order cannot show. All on screen, as in task 3, for the same reason (audio would add listening load).",
-  "task_instruction": "Read. Choose a, b or c.",
-  "rules": "There are 8 sentences. You have 5 minutes. Only one answer is right.",
-  "materials": [],
-  "example": {
-    "id": "T08-example",
-    "lesson": "example",
-    "response": "mc",
-    "material": null,
-    "situation": "Sie sprechen mit einer Freundin.",
-    "question": "Wir ___ heute ins Kino.",
-    "options": {
-      "a": "gehen",
-      "b": "geht",
-      "c": "gehst"
-    },
-    "tokens": null,
-    "instruction": "Read. Choose a, b or c.",
-    "time": 20,
-    "answer": "a",
-    "wrong_options": null,
-    "checkpoints": null,
-    "clarity_check": "Solved before the items: the learner sees a gap sentence, three one-word options and the marked answer.",
-    "cheat_check": "Unscored example.",
-    "notes": "Answer shown to the learner. Regular verb, so it gives nothing away for the items."
+ "task": 8,
+ "format": "3-option choice on screen (gap sentence, options 1–2 words)",
+ "format_reason": "Choice, not word order, for all 8 items: every lesson here is about a form (dative article, verb form with vowel change, modal ending, imperative form, kein/nicht, comparative), which word order cannot show. All on screen, as in task 3, for the same reason (audio would add listening load).",
+ "task_instruction": "Read. Choose a, b or c.",
+ "rules": "There are 8 sentences. You have 5 minutes. Only one answer is right.",
+ "materials": [],
+ "example": {
+  "id": "T08-example",
+  "lesson": "example",
+  "response": "mc",
+  "material": null,
+  "situation": "Sie sprechen mit einer Freundin.",
+  "question": "Wir ___ heute ins Kino.",
+  "options": {
+   "a": "gehen",
+   "b": "geht",
+   "c": "gehst"
   },
-  "items": [
-    {
-      "id": "1113G-a",
-      "lesson": "1113G",
-      "response": "mc",
-      "material": null,
-      "situation": "Ein Kollege fragt: „Wie kommst du ins Büro?“",
-      "question": "Ich fahre jeden Tag mit ___ Bus.",
-      "options": {
-        "a": "der",
-        "b": "den",
-        "c": "dem"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 25,
-      "answer": "c",
-      "wrong_options": {
-        "a": "der: nominative article kept after mit.",
-        "b": "den: accusative after mit (mit treated like für)."
-      },
-      "checkpoints": null,
-      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
-      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 25 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
-      "notes": "Bus (a frequent word) rather than a key word of the task 9 Verkehrsmittel text (1111V); the item gives no answer away there."
-    },
-    {
-      "id": "2032G-a",
-      "lesson": "2032G",
-      "response": "mc",
-      "material": null,
-      "situation": "Ein Mann fragt: „Wo ist die Bank?“",
-      "question": "Die Bank ist neben ___ Post.",
-      "options": {
-        "a": "der",
-        "b": "die",
-        "c": "dem"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 25,
-      "answer": "a",
-      "wrong_options": {
-        "b": "die: nominative/accusative kept after neben (no case change for location).",
-        "c": "dem: dative ending for masculine/neuter used with a feminine noun."
-      },
-      "checkpoints": null,
-      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
-      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 25 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
-      "notes": "Location with 'ist' makes the dative the only option; Post and Bank are this chapter's services (A1.2 Kap. 3)."
-    },
-    {
-      "id": "1053G-a",
-      "lesson": "1053G",
-      "response": "mc",
-      "material": null,
-      "situation": "Im Büro.",
-      "question": "Mein Kollege ___ sehr gut Englisch.",
-      "options": {
-        "a": "sprecht",
-        "b": "spricht",
-        "c": "sprechen"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 20,
-      "answer": "b",
-      "wrong_options": {
-        "a": "sprecht: regular -t ending without the vowel change e → i.",
-        "c": "sprechen: infinitive / plural form for a singular subject."
-      },
-      "checkpoints": null,
-      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
-      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
-      "notes": ""
-    },
-    {
-      "id": "1123G-a",
-      "lesson": "1123G",
-      "response": "mc",
-      "material": null,
-      "situation": "Auf dem Amt. Ein Freund hilft Ihnen.",
-      "question": "Du ___ hier das Formular ausfüllen.",
-      "options": {
-        "a": "muss",
-        "b": "müsst",
-        "c": "musst"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 20,
-      "answer": "c",
-      "wrong_options": {
-        "a": "muss: ich/er form, -st ending missing for du.",
-        "b": "müsst: ihr form with umlaut, vowel and ending confused."
-      },
-      "checkpoints": null,
-      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
-      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
-      "notes": "du rather than Sie: a sentence starting 'Sie ___' could be read as 'she' and allow two answers. Amt is not in the Goethe list but is this chapter's topic (1121V Behördengänge); Formular and ausfüllen are in the list."
-    },
-    {
-      "id": "2062G-a",
-      "lesson": "2062G",
-      "response": "mc",
-      "material": null,
-      "situation": "Im Büro. Eine Kollegin sagt:",
-      "question": "„Tom, ___ bitte die E-Mail an Frau Braun!“",
-      "options": {
-        "a": "schreiben",
-        "b": "schreib",
-        "c": "schreibst"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 25,
-      "answer": "b",
-      "wrong_options": {
-        "a": "schreiben: infinitive without Sie; neither du- nor Sie-imperative.",
-        "c": "schreibst: present-tense du-form used as an imperative (keeps -st, no du)."
-      },
-      "checkpoints": null,
-      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
-      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 25 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
-      "notes": "du-imperative at work (colleagues); 2072G uses the Sie-imperative at the doctor, so the two imperative items test different forms and do not leak into each other."
-    },
-    {
-      "id": "2072G-a",
-      "lesson": "2072G",
-      "response": "mc",
-      "material": null,
-      "situation": "Beim Arzt. Die Ärztin sagt:",
-      "question": "„Frau Ito, ___ bitte drei Tage im Bett.“",
-      "options": {
-        "a": "bleiben Sie",
-        "b": "bleibt Sie",
-        "c": "bleiben"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 25,
-      "answer": "a",
-      "wrong_options": {
-        "b": "bleibt Sie: er/sie ending with Sie (formal Sie confused with sie = she).",
-        "c": "bleiben: Sie left out of the formal imperative."
-      },
-      "checkpoints": null,
-      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
-      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 25 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
-      "notes": "Different key words (bleiben, Bett) from typical Arzt listening items; the task 10 writer (2072G-b) should avoid 'im Bett bleiben' as the tested instruction."
-    },
-    {
-      "id": "1093G-a",
-      "lesson": "1093G",
-      "response": "mc",
-      "material": null,
-      "situation": "Sie schreiben einem Freund.",
-      "question": "Am Samstag habe ich ___ Zeit.",
-      "options": {
-        "a": "nicht",
-        "b": "kein",
-        "c": "keine"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 20,
-      "answer": "c",
-      "wrong_options": {
-        "a": "nicht: nicht used for a noun without article (nicht for kein).",
-        "b": "kein: masculine/neuter form for a feminine noun (wrong ending)."
-      },
-      "checkpoints": null,
-      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
-      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
-      "notes": ""
-    },
-    {
-      "id": "2092G-a",
-      "lesson": "2092G",
-      "response": "mc",
-      "material": null,
-      "situation": "Sie sprechen über das Wetter.",
-      "question": "Heute ist es ___ als gestern.",
-      "options": {
-        "a": "mehr warm",
-        "b": "wärmer",
-        "c": "warmer"
-      },
-      "tokens": null,
-      "instruction": "Read. Choose a, b or c.",
-      "time": 20,
-      "answer": "b",
-      "wrong_options": {
-        "a": "mehr warm: comparative built with 'mehr' as in English 'more' / Romance 'più, plus'.",
-        "c": "warmer: -er ending without the umlaut a → ä."
-      },
-      "checkpoints": null,
-      "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
-      "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
-      "notes": "warm is not in the Goethe list (kalt only in an example sentence) but is core weather vocabulary of this chapter (2091V, A1.2 Kap. 9)."
-    }
-  ]
+  "tokens": null,
+  "instruction": "Read. Choose a, b or c.",
+  "time": 20,
+  "answer": "a",
+  "wrong_options": null,
+  "checkpoints": null,
+  "clarity_check": "Solved before the items: the learner sees a gap sentence, three one-word options and the marked answer.",
+  "cheat_check": "Unscored example.",
+  "notes": "Answer shown to the learner. Regular verb, so it gives nothing away for the items."
+ },
+ "items": [
+  {
+   "id": "1113G-a",
+   "lesson": "1113G",
+   "response": "mc",
+   "material": null,
+   "situation": "Ein Kollege fragt: „Wie kommst du ins Büro?“",
+   "question": "Ich fahre jeden Tag mit ___ Bus.",
+   "options": {
+    "a": "der",
+    "b": "den",
+    "c": "dem"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 25,
+   "answer": "c",
+   "wrong_options": {
+    "a": "der: nominative article kept after mit.",
+    "b": "den: accusative after mit (mit treated like für)."
+   },
+   "checkpoints": null,
+   "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+   "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 25 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+   "notes": "Bus (a frequent word) rather than a key word of the task 9 Verkehrsmittel text (1111V); the item gives no answer away there."
+  },
+  {
+   "id": "2032G-a",
+   "lesson": "2032G",
+   "response": "mc",
+   "material": null,
+   "situation": "Ein Mann fragt: „Wo ist die Bank?“",
+   "question": "Die Bank ist neben ___ Post.",
+   "options": {
+    "a": "der",
+    "b": "die",
+    "c": "dem"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 25,
+   "answer": "a",
+   "wrong_options": {
+    "b": "die: nominative/accusative kept after neben (no case change for location).",
+    "c": "dem: dative ending for masculine/neuter used with a feminine noun."
+   },
+   "checkpoints": null,
+   "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+   "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 25 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+   "notes": "Location with 'ist' makes the dative the only option; Post and Bank are this chapter's services (A1.2 Kap. 3)."
+  },
+  {
+   "id": "1053G-a",
+   "lesson": "1053G",
+   "response": "mc",
+   "material": null,
+   "situation": "Im Büro.",
+   "question": "Mein Kollege ___ sehr gut Englisch.",
+   "options": {
+    "a": "sprecht",
+    "b": "spricht",
+    "c": "sprechen"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 20,
+   "answer": "b",
+   "wrong_options": {
+    "a": "sprecht: regular -t ending without the vowel change e → i.",
+    "c": "sprechen: infinitive / plural form for a singular subject."
+   },
+   "checkpoints": null,
+   "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+   "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+   "notes": ""
+  },
+  {
+   "id": "1123G-a",
+   "lesson": "1123G",
+   "response": "mc",
+   "material": null,
+   "situation": "Auf dem Amt. Ein Freund hilft Ihnen.",
+   "question": "Du ___ hier das Formular ausfüllen.",
+   "options": {
+    "a": "muss",
+    "b": "müsst",
+    "c": "musst"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 20,
+   "answer": "c",
+   "wrong_options": {
+    "a": "muss: ich/er form, -st ending missing for du.",
+    "b": "müsst: ihr form with umlaut, vowel and ending confused."
+   },
+   "checkpoints": null,
+   "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+   "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+   "notes": "du rather than Sie: a sentence starting 'Sie ___' could be read as 'she' and allow two answers. Amt is not in the Goethe list but is this chapter's topic (1121V Behördengänge); Formular and ausfüllen are in the list."
+  },
+  {
+   "id": "2062G-a",
+   "lesson": "2062G",
+   "response": "mc",
+   "material": null,
+   "situation": "Im Büro. Eine Kollegin sagt:",
+   "question": "„Tom, ___ bitte die E-Mail an Frau Braun!“",
+   "options": {
+    "a": "schreiben",
+    "b": "schreib",
+    "c": "schreibst"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 25,
+   "answer": "b",
+   "wrong_options": {
+    "a": "schreiben: infinitive without Sie; neither du- nor Sie-imperative.",
+    "c": "schreibst: present-tense du-form used as an imperative (keeps -st, no du)."
+   },
+   "checkpoints": null,
+   "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+   "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 25 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+   "notes": "du-imperative at work (colleagues); 2072G uses the Sie-imperative at the doctor, so the two imperative items test different forms and do not leak into each other."
+  },
+  {
+   "id": "2072G-a",
+   "lesson": "2072G",
+   "response": "mc",
+   "material": null,
+   "situation": "Beim Arzt. Die Ärztin sagt:",
+   "question": "„Frau Ito, ___ bitte drei Tage im Bett.“",
+   "options": {
+    "a": "bleiben Sie",
+    "b": "bleibst",
+    "c": "bleiben"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 25,
+   "answer": "a",
+   "wrong_options": {
+    "b": "bleibst: du form of the present used as an order, and the wrong address for Frau Ito.",
+    "c": "bleiben: Sie left out of the formal imperative."
+   },
+   "checkpoints": null,
+   "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+   "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 25 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+   "notes": "Different key words (bleiben, Bett) from typical Arzt listening items; the task 10 writer (2072G-b) should avoid 'im Bett bleiben' as the tested instruction. | REWRITE (lead, stage 5): option b 'bleibt Sie' replaced with 'bleibst', a form learners actually produce. Key is the only two-word option (validator warning): accepted, because two-word distractors ('Sie bleiben', 'bleibst du') are grammatical here and would give a second answer."
+  },
+  {
+   "id": "1093G-a",
+   "lesson": "1093G",
+   "response": "mc",
+   "material": null,
+   "situation": "Sie schreiben einem Freund.",
+   "question": "Am Samstag habe ich ___ Zeit.",
+   "options": {
+    "a": "nicht",
+    "b": "kein",
+    "c": "keine"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 20,
+   "answer": "c",
+   "wrong_options": {
+    "a": "nicht: nicht used for a noun without article (nicht for kein).",
+    "b": "kein: masculine/neuter form for a feminine noun (wrong ending)."
+   },
+   "checkpoints": null,
+   "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+   "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+   "notes": ""
+  },
+  {
+   "id": "2092G-a",
+   "lesson": "2092G",
+   "response": "mc",
+   "material": null,
+   "situation": "Sie sprechen über das Wetter.",
+   "question": "Heute ist es ___ als gestern.",
+   "options": {
+    "a": "mehr warm",
+    "b": "wärmer",
+    "c": "warmer"
+   },
+   "tokens": null,
+   "instruction": "Read. Choose a, b or c.",
+   "time": 20,
+   "answer": "b",
+   "wrong_options": {
+    "a": "mehr warm: comparative built with 'mehr' as in English 'more' / Romance 'più, plus'.",
+    "c": "warmer: -er ending without the umlaut a → ä."
+   },
+   "checkpoints": null,
+   "clarity_check": "Same instruction for every item; the solved example shows a gap and three short options; the situation line sets the scene.",
+   "cheat_check": "A chatbot answers a photographed gap sentence in about 10–15 s, so the gain is real but bounded by the 20 s limit; on-screen grammar choice is kept as the brief allows (every point counts 1), and audio would add listening load to a grammar item.",
+   "notes": "warm is not in the Goethe list (kalt only in an example sentence) but is core weather vocabulary of this chapter (2091V, A1.2 Kap. 9)."
+  }
+ ]
 }
