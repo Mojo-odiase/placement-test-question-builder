@@ -1,0 +1,418 @@
+{
+  "section": 8,
+  "format": "Hear one line from a colleague or friend (audio, up to 2 plays), choose the best of 3 written reactions",
+  "format_reason": "As suggested.",
+  "section_instruction": "Read the three answers. Then listen. Choose the best answer.",
+  "rules": "You have 5 minutes. There are 8 questions. For each question, you hear one sentence. You can play it 2 times. Read the three answers before you listen.",
+  "parts": null,
+  "materials": [
+    {
+      "id": "S08-EX",
+      "kind": "audio",
+      "situation": "Sie sprechen mit einem Kollegen.",
+      "plays": 2,
+      "duration": 4,
+      "content": "Kollege: Wie war eigentlich dein Urlaub in Portugal?",
+      "people": []
+    },
+    {
+      "id": "S08-M1",
+      "kind": "audio",
+      "situation": "Ein Freund aus Ihrem Fußballverein spricht mit Ihnen.",
+      "plays": 2,
+      "duration": 4,
+      "content": "Freund: Du hast das Training zweimal verpasst. Was passiert jetzt?",
+      "people": []
+    },
+    {
+      "id": "S08-M2",
+      "kind": "audio",
+      "situation": "Sie sind mit einer Freundin beim Einkaufen.",
+      "plays": 2,
+      "duration": 5,
+      "content": "Freundin: Die Jeans ist zwar billig, aber die Arbeiter verdienen fast nichts.",
+      "people": []
+    },
+    {
+      "id": "S08-M3",
+      "kind": "audio",
+      "situation": "Sie sprechen mit einem Kollegen in der Mittagspause.",
+      "plays": 2,
+      "duration": 4,
+      "content": "Kollege: Warum gehst du lieber ins Theater als ins Kino?",
+      "people": []
+    },
+    {
+      "id": "S08-M4",
+      "kind": "audio",
+      "situation": "Eine Kollegin spricht mit Ihnen.",
+      "plays": 2,
+      "duration": 5,
+      "content": "Kollegin: Ab Montag kocht die Kantine nur noch vegetarisch, außer freitags.",
+      "people": []
+    },
+    {
+      "id": "S08-M5",
+      "kind": "audio",
+      "situation": "Ihr Vorstellungsgespräch ist gleich zu Ende.",
+      "plays": 2,
+      "duration": 4,
+      "content": "Personalchef: Wir melden uns dann irgendwann nächste Woche bei Ihnen.",
+      "people": []
+    },
+    {
+      "id": "S08-M6",
+      "kind": "audio",
+      "situation": "Eine Kollegin erzählt von ihren Plänen.",
+      "plays": 2,
+      "duration": 5,
+      "content": "Kollegin: Es könnte sein, dass ich nächstes Jahr in Spanien arbeite.",
+      "people": []
+    },
+    {
+      "id": "S08-M7",
+      "kind": "audio",
+      "situation": "Sie diskutieren mit einem Kollegen über das Wohnen.",
+      "plays": 2,
+      "duration": 5,
+      "content": "Kollege: Ich glaube, in einer WG zu wohnen ist nur etwas für Studenten.",
+      "people": []
+    },
+    {
+      "id": "S08-M8",
+      "kind": "audio",
+      "situation": "Eine Freundin ruft Sie an.",
+      "plays": 2,
+      "duration": 4,
+      "content": "Freundin: Ohne deine Hilfe hätte ich die Prüfung nicht bestanden.",
+      "people": []
+    }
+  ],
+  "examples": [
+    {
+      "id": "example-8",
+      "version": 1,
+      "lesson": null,
+      "part": null,
+      "fs": null,
+      "fs_note": "",
+      "response": "choose_reaction",
+      "material": "S08-EX",
+      "paragraph": null,
+      "question": "Was antworten Sie?",
+      "options": {
+        "a": "Ich fliege im Sommer nach Portugal.",
+        "b": "Sehr schön, nur das Wetter war oft schlecht.",
+        "c": "Gern, ich zeige dir morgen den Weg."
+      },
+      "tokens": null,
+      "instruction": "Read the three answers. Then listen. Choose the best answer.",
+      "answer": "b",
+      "wrong_options": {
+        "a": "Talks about a future trip; the colleague asks about a past holiday.",
+        "c": "Answers a request, not a question about the holiday."
+      },
+      "wrong_option_sources": null,
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 30,
+      "clarity_check": "",
+      "cheat_check": "",
+      "notes": "Other topic (holiday) than the items. Shows: the line is heard, not shown; the answer is the reply that fits what was said.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [],
+      "example_label": "Example answer: choose your answers like this."
+    }
+  ],
+  "items": [
+    {
+      "id": "3024X-a",
+      "version": 1,
+      "lesson": "3024X",
+      "part": null,
+      "fs": "ko_erkl",
+      "fs_note": "",
+      "response": "choose_reaction",
+      "material": "S08-M1",
+      "paragraph": null,
+      "question": "Was antworten Sie?",
+      "options": {
+        "a": "Weil ich diese Woche länger arbeiten musste.",
+        "b": "Das Training ist immer dienstags und donnerstags.",
+        "c": "Deshalb darf ich am Samstag nicht mitspielen."
+      },
+      "tokens": null,
+      "instruction": "Read the three answers. Then listen. Choose the best answer.",
+      "answer": "c",
+      "wrong_options": {
+        "a": "Gives a reason (answers 'Warum?'), but the friend asks what happens now: the consequence.",
+        "b": "Says when training is; does not answer 'Was passiert jetzt?'."
+      },
+      "wrong_option_sources": null,
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 30,
+      "clarity_check": "Same layout and action as the example: three written answers, one play button, one choice.",
+      "cheat_check": "The line is audio only; all three answers fit some line on the topic, so a photo of the screen gives a chatbot nothing to work with. A live transcription app would help, but within ~30 s and two plays the gain is small (brief: Redemittel in the ear).",
+      "notes": "Key states the consequence with 'deshalb'. Distractor a is the reason the learner may expect after 'verpasst'; only 'Was passiert jetzt?' decides.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Is 'deshalb' + consequence the main structure taught in B1.3 Kap. 2 (3024X), or rather 'sodass' / 'folglich'?"
+      ]
+    },
+    {
+      "id": "3084X-a",
+      "version": 1,
+      "lesson": "3084X",
+      "part": null,
+      "fs": "ko_erkl",
+      "fs_note": "",
+      "response": "choose_reaction",
+      "material": "S08-M2",
+      "paragraph": null,
+      "question": "Was antworten Sie?",
+      "options": {
+        "a": "Gut, dann kaufe ich sie, sie ist ja fair produziert.",
+        "b": "Dann kaufe ich lieber eine andere, auch wenn sie mehr kostet.",
+        "c": "Schade, sie ist mir leider zu teuer."
+      },
+      "tokens": null,
+      "instruction": "Read the three answers. Then listen. Choose the best answer.",
+      "answer": "b",
+      "wrong_options": {
+        "a": "Misreads the contrast: the friend says the workers earn almost nothing, so the jeans are not fair.",
+        "c": "Misreads 'billig': the friend says the jeans are cheap."
+      },
+      "wrong_option_sources": null,
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 30,
+      "clarity_check": "Same layout and action as the example: three written answers, one play button, one choice.",
+      "cheat_check": "The line is audio only; all three answers fit some line on the topic, so a photo of the screen gives a chatbot nothing to work with. A live transcription app would help, but within ~30 s and two plays the gain is small (brief: Redemittel in the ear).",
+      "notes": "The line packs a contrast (zwar … aber); the key reacts to both halves with a consequence (dann) and a concession (auch wenn). a and c each catch one half wrongly.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Are 'zwar … aber' and 'auch wenn' among the contrast expressions of B1.3 Kap. 8 (3084X)?"
+      ]
+    },
+    {
+      "id": "2082X-a",
+      "version": 1,
+      "lesson": "2082X",
+      "part": null,
+      "fs": "ko_erkl",
+      "fs_note": "",
+      "response": "choose_reaction",
+      "material": "S08-M3",
+      "paragraph": null,
+      "question": "Was antworten Sie?",
+      "options": {
+        "a": "Ich sehe die Schauspieler nämlich gern live auf der Bühne.",
+        "b": "Weil das Kino direkt bei mir um die Ecke ist.",
+        "c": "Meistens gehe ich am Samstagabend mit meiner Schwester."
+      },
+      "tokens": null,
+      "instruction": "Read the three answers. Then listen. Choose the best answer.",
+      "answer": "a",
+      "wrong_options": {
+        "b": "A reason for preferring the cinema; the colleague asks why the theatre is preferred.",
+        "c": "Says when and with whom; gives no reason."
+      },
+      "wrong_option_sources": null,
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 30,
+      "clarity_check": "Same layout and action as the example: three written answers, one play button, one choice.",
+      "cheat_check": "The line is audio only; all three answers fit some line on the topic, so a photo of the screen gives a chatbot nothing to work with. A live transcription app would help, but within ~30 s and two plays the gain is small (brief: Redemittel in the ear).",
+      "notes": "The key gives the reason with 'nämlich', not 'weil', so 'Warum → weil' matching leads to the wrong option b.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Is 'nämlich' taught as a reason connector by B1.2 Kap. 8 (2082X)?"
+      ]
+    },
+    {
+      "id": "2123X-a",
+      "version": 1,
+      "lesson": "2123X",
+      "part": null,
+      "fs": "ko_erkl",
+      "fs_note": "",
+      "response": "choose_reaction",
+      "material": "S08-M4",
+      "paragraph": null,
+      "question": "Was antworten Sie?",
+      "options": {
+        "a": "Schade, dann gibt es dort gar kein Fleisch mehr.",
+        "b": "Gut, dann gibt es nur am Freitag etwas Vegetarisches.",
+        "c": "Gut, dann gibt es Fleisch nur noch am Freitag."
+      },
+      "tokens": null,
+      "instruction": "Read the three answers. Then listen. Choose the best answer.",
+      "answer": "c",
+      "wrong_options": {
+        "a": "Misses the exception 'außer freitags': there is still meat on Fridays.",
+        "b": "Turns the exception round: Friday is the only day with meat, not the only vegetarian day."
+      },
+      "wrong_option_sources": null,
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 30,
+      "clarity_check": "Same layout and action as the example: three written answers, one play button, one choice.",
+      "cheat_check": "The line is audio only; all three answers fit some line on the topic, so a photo of the screen gives a chatbot nothing to work with. A live transcription app would help, but within ~30 s and two plays the gain is small (brief: Redemittel in the ear).",
+      "notes": "Tests understanding and restating an exception (außer → nur noch am Freitag). Sustainability context (meat-free canteen), neutral.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Is 'Kantine' known by B1.2 Kap. 12, and is 'außer' + time taught as the exception structure in 2123X?"
+      ]
+    },
+    {
+      "id": "3103X-a",
+      "version": 1,
+      "lesson": "3103X",
+      "part": null,
+      "fs": "ko_reag",
+      "fs_note": "",
+      "response": "choose_reaction",
+      "material": "S08-M5",
+      "paragraph": null,
+      "question": "Was antworten Sie?",
+      "options": {
+        "a": "Danke. Darf ich fragen, an welchem Tag genau?",
+        "b": "Danke. Darf ich fragen, warum Sie sich nicht melden?",
+        "c": "Danke. Ist der Montag für Sie wirklich sicher?"
+      },
+      "tokens": null,
+      "instruction": "Read the three answers. Then listen. Choose the best answer.",
+      "answer": "a",
+      "wrong_options": {
+        "b": "Misunderstands the line: the interviewer says they will get in touch.",
+        "c": "No day was named; the interviewer only said 'irgendwann nächste Woche'."
+      },
+      "wrong_option_sources": null,
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 30,
+      "clarity_check": "Same layout and action as the example: three written answers, one play button, one choice.",
+      "cheat_check": "The line is audio only; all three answers fit some line on the topic, so a photo of the screen gives a chatbot nothing to work with. A live transcription app would help, but within ~30 s and two plays the gain is small (brief: Redemittel in the ear).",
+      "notes": "The line is vague ('irgendwann'); the key reacts with a polite, targeted question (vague vs. specific language, interview setting).",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Does 3103X teach 'irgendwann' as a vague expression and polite targeted questions ('Darf ich fragen, …?')?"
+      ]
+    },
+    {
+      "id": "2102X-a",
+      "version": 1,
+      "lesson": "2102X",
+      "part": null,
+      "fs": "ko_erkl",
+      "fs_note": "",
+      "response": "choose_reaction",
+      "material": "S08-M6",
+      "paragraph": null,
+      "question": "Was antworten Sie?",
+      "options": {
+        "a": "Toll! Seit wann arbeitest du denn schon dort?",
+        "b": "Das wäre schön! Wann weißt du, ob es klappt?",
+        "c": "Schade, dass es mit Spanien nicht geklappt hat."
+      },
+      "tokens": null,
+      "instruction": "Read the three answers. Then listen. Choose the best answer.",
+      "answer": "b",
+      "wrong_options": {
+        "a": "Treats the possibility as a fact in the past; the colleague only says it could happen next year.",
+        "c": "Treats it as a failed plan; the colleague has not heard yet."
+      },
+      "wrong_option_sources": null,
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 30,
+      "clarity_check": "Same layout and action as the example: three written answers, one play button, one choice.",
+      "cheat_check": "The line is audio only; all three answers fit some line on the topic, so a photo of the screen gives a chatbot nothing to work with. A live transcription app would help, but within ~30 s and two plays the gain is small (brief: Redemittel in the ear).",
+      "notes": "The line expresses a possibility ('Es könnte sein, dass …'); the key keeps it a possibility ('Das wäre schön', 'ob es klappt').",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Are 'Es könnte sein, dass …' and 'klappen' used in B1.2 Kap. 10 (2102X)?"
+      ]
+    },
+    {
+      "id": "2043X-a",
+      "version": 1,
+      "lesson": "2043X",
+      "part": null,
+      "fs": "ko_reag",
+      "fs_note": "",
+      "response": "choose_reaction",
+      "material": "S08-M7",
+      "paragraph": null,
+      "question": "Was antworten Sie?",
+      "options": {
+        "a": "Das sehe ich anders. Auch viele Ältere wohnen gern zusammen.",
+        "b": "Du hast recht, Studenten sollten lieber allein wohnen.",
+        "c": "Da bin ich anderer Meinung. Auch Studenten wohnen gern in WGs."
+      },
+      "tokens": null,
+      "instruction": "Read the three answers. Then listen. Choose the best answer.",
+      "answer": "a",
+      "wrong_options": {
+        "b": "Agrees with something the colleague did not say: he thinks a WG is for students.",
+        "c": "Disagrees, but with something the colleague did not say: he agrees that students like WGs."
+      },
+      "wrong_option_sources": null,
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 30,
+      "clarity_check": "Same layout and action as the example: three written answers, one play button, one choice.",
+      "cheat_check": "The line is audio only; all three answers fit some line on the topic, so a photo of the screen gives a chatbot nothing to work with. A live transcription app would help, but within ~30 s and two plays the gain is small (brief: Redemittel in the ear).",
+      "notes": "Discussion turn: the key states its own opinion and disagrees politely. Topic neutral (shared flats at any age).",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Is 'WG' (Wohngemeinschaft) taught by B1.2 Kap. 4 (2043X)?"
+      ]
+    },
+    {
+      "id": "3124X-a",
+      "version": 1,
+      "lesson": "3124X",
+      "part": null,
+      "fs": "ko_reag",
+      "fs_note": "",
+      "response": "choose_reaction",
+      "material": "S08-M8",
+      "paragraph": null,
+      "question": "Was antworten Sie?",
+      "options": {
+        "a": "Oh nein, das tut mir wirklich leid für dich.",
+        "b": "Danke, das ist wirklich nett von dir!",
+        "c": "Gern geschehen! Ich freue mich sehr für dich."
+      },
+      "tokens": null,
+      "instruction": "Read the three answers. Then listen. Choose the best answer.",
+      "answer": "c",
+      "wrong_options": {
+        "a": "Hears 'nicht bestanden' and reacts with regret; the friend passed (thanks to your help).",
+        "b": "Thanks the friend, but the friend is thanking you: you helped her."
+      },
+      "wrong_option_sources": null,
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 30,
+      "clarity_check": "Same layout and action as the example: three written answers, one play button, one choice.",
+      "cheat_check": "The line is audio only; all three answers fit some line on the topic, so a photo of the screen gives a chatbot nothing to work with. A live transcription app would help, but within ~30 s and two plays the gain is small (brief: Redemittel in the ear).",
+      "notes": "The friend thanks you indirectly ('Ohne deine Hilfe hätte ich … nicht …'). Key: accept thanks and show joy. a shows regret (as if she had failed), b thanks her back: both emotions of the lesson appear as distractors, so no option is the odd one out.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Does 3124X include reacting to thanks ('Gern geschehen', 'Ich freue mich für dich') and 'ohne … hätte … nicht' for understanding?"
+      ]
+    }
+  ]
+}

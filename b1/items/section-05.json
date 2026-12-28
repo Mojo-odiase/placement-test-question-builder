@@ -1,0 +1,476 @@
+{
+  "section": 5,
+  "format": "Sentence with a gap, 3 options",
+  "format_reason": "As suggested; all 12 items use the gap format (no word-order items) so the section works the same way throughout.",
+  "section_instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+  "rules": "You have 5 minutes. There are 12 sentences. Each sentence has one gap.",
+  "parts": null,
+  "materials": [],
+  "examples": [
+    {
+      "id": "example-5",
+      "version": 1,
+      "lesson": null,
+      "part": null,
+      "fs": null,
+      "fs_note": "",
+      "response": "mc",
+      "material": null,
+      "paragraph": null,
+      "question": "Heute ist das Wetter ___ als gestern.",
+      "options": {
+        "a": "wärmer",
+        "b": "warm",
+        "c": "am wärmsten"
+      },
+      "tokens": null,
+      "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+      "answer": "a",
+      "wrong_options": {},
+      "wrong_option_sources": {},
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 15,
+      "clarity_check": "",
+      "cheat_check": "",
+      "notes": "",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [],
+      "example_label": "Example answer: choose your answers like this."
+    }
+  ],
+  "items": [
+    {
+      "id": "2012G-a",
+      "version": 1,
+      "lesson": "2012G",
+      "part": null,
+      "fs": "gr_zeit",
+      "fs_note": "",
+      "response": "mc",
+      "material": null,
+      "paragraph": null,
+      "question": "Habt ihr schon an einen Namen für das neue Produkt ___?",
+      "options": {
+        "a": "gedenkt",
+        "b": "gedacht",
+        "c": "dachte"
+      },
+      "tokens": null,
+      "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+      "answer": "b",
+      "wrong_options": {
+        "a": "\"gedenkt\" is a present form of \"gedenken\" (the weak-pattern trap: denken without the vowel change); \"habt … gedenkt\" is ungrammatical.",
+        "c": "\"dachte\" is the Präteritum, not the participle; \"habt … dachte\" is ungrammatical."
+      },
+      "wrong_option_sources": {},
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 20,
+      "clarity_check": "One gap after \"habt … schon\": the learner only picks the verb form that completes the sentence.",
+      "cheat_check": "A chatbot solves it from a photo, but a solid learner needs about 20 s; text-section risk accepted by the brief.",
+      "notes": "Mixed verb denken: vowel change plus weak ending (dachte, gedacht). \"gedenkt\" is a real form (of gedenken) that looks like the over-regular participle of denken, so it tests exactly the mixed-verb pattern.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Is \"denken\" (dachte, gedacht) one of the Mischverben taught in B1.2 Kap. 1?"
+      ]
+    },
+    {
+      "id": "2022G-a",
+      "version": 1,
+      "lesson": "2022G",
+      "part": null,
+      "fs": "gr_art",
+      "fs_note": "",
+      "response": "mc",
+      "material": null,
+      "paragraph": null,
+      "question": "Mein Nachbar arbeitet in einer Werbeagentur, er ist ___ von Beruf.",
+      "options": {
+        "a": "Grafiker",
+        "b": "ein Grafiker",
+        "c": "der Grafiker"
+      },
+      "tokens": null,
+      "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+      "answer": "a",
+      "wrong_options": {
+        "b": "\"von Beruf\" needs a noun without an article: \"ein Grafiker von Beruf\" is wrong.",
+        "c": "\"der Grafiker von Beruf\" is wrong: no article with \"… von Beruf\"."
+      },
+      "wrong_option_sources": {},
+      "global_evidence": "",
+      "lesson_words": [
+        "Werbeagentur",
+        "Grafiker"
+      ],
+      "time": 22,
+      "clarity_check": "One gap before \"von Beruf\"; the three options differ only in the article.",
+      "cheat_check": "A chatbot solves it from a photo, but a solid learner needs about 20 s; text-section risk accepted by the brief.",
+      "notes": "Options are noun phrases (1–2 words): a one-word gap cannot offer \"no article\" without a dash option, which would be less clear. Profession after \"sein … von Beruf\" = Nullartikel.",
+      "change_log": [],
+      "open_questions": [
+        "The options of this item are short phrases, not single words, under \"Choose the word that fits\". OK, or should the instruction say \"Choose what fits\"?"
+      ],
+      "course_team_questions": [
+        "Is \"Grafiker\" known by B1.2 Kap. 2 (advertising)? Swap for \"Fotograf\" if not."
+      ]
+    },
+    {
+      "id": "2033G-a",
+      "version": 1,
+      "lesson": "2033G",
+      "part": null,
+      "fs": "gr_zeit",
+      "fs_note": "",
+      "response": "mc",
+      "material": null,
+      "paragraph": null,
+      "question": "Nächste Woche ___ wir mit Freunden das chinesische Neujahr feiern.",
+      "options": {
+        "a": "haben",
+        "b": "wurden",
+        "c": "werden"
+      },
+      "tokens": null,
+      "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+      "answer": "c",
+      "wrong_options": {
+        "a": "\"haben … feiern\" (haben + infinitive) is ungrammatical.",
+        "b": "\"wurden … feiern\" (wurde + infinitive) is no German verb form."
+      },
+      "wrong_option_sources": {},
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 20,
+      "clarity_check": "One gap before the infinitive \"feiern\"; the learner picks the auxiliary.",
+      "cheat_check": "A chatbot solves it from a photo, but a solid learner needs about 20 s; text-section risk accepted by the brief.",
+      "notes": "Futur I for a plan (werden + infinitive). Differs from W2: 1082G tests supposition (wird … wohl), 1112G the functions of werden (passive wurde). \"würden\" is not offered because \"Im Februar würden wir … feiern\" is grammatical.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": []
+    },
+    {
+      "id": "2042G-a",
+      "version": 1,
+      "lesson": "2042G",
+      "part": null,
+      "fs": "gr_modal",
+      "fs_note": "",
+      "response": "mc",
+      "material": null,
+      "paragraph": null,
+      "question": "Wir ___ schon viel früher aufs Land ziehen sollen.",
+      "options": {
+        "a": "hätten",
+        "b": "würden",
+        "c": "wären"
+      },
+      "tokens": null,
+      "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+      "answer": "a",
+      "wrong_options": {
+        "b": "\"würden … ziehen sollen\" is no German verb form.",
+        "c": "\"wären … ziehen sollen\" is wrong: the past Konjunktiv II of a modal uses \"hätte\"."
+      },
+      "wrong_option_sources": {},
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 22,
+      "clarity_check": "One gap before \"ziehen sollen\"; the learner picks the auxiliary of a regret (\"should have\").",
+      "cheat_check": "A chatbot solves it from a photo, but a solid learner needs about 20 s; text-section risk accepted by the brief.",
+      "notes": "Konjunktiv II past of a modal: hätte + infinitive + modal infinitive. Options vary the construction (hätte / würde / wäre), not endings. \"würden … ziehen sollen\" is not a standard form (modals take no würde-form) and is senseless with the past reference \"schon viel früher\". \"haben\" is not offered because \"Wir haben … ziehen sollen\" is a grammatical Perfekt. Differs from W2 1022G (present: könnte).",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": []
+    },
+    {
+      "id": "2053G-a",
+      "version": 1,
+      "lesson": "2053G",
+      "part": null,
+      "fs": "gr_art",
+      "fs_note": "",
+      "response": "mc",
+      "material": null,
+      "paragraph": null,
+      "question": "Viele ___ Eltern kümmern sich weiter gemeinsam um ihre Kinder.",
+      "options": {
+        "a": "geschieden",
+        "b": "geschiedene",
+        "c": "scheiden"
+      },
+      "tokens": null,
+      "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+      "answer": "b",
+      "wrong_options": {
+        "a": "Before a noun the participle needs an ending: \"viele geschieden Eltern\" is wrong.",
+        "c": "\"scheiden\" is the infinitive; it cannot stand before a noun."
+      },
+      "wrong_option_sources": {},
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 20,
+      "clarity_check": "One gap between \"Viele\" and \"Eltern\"; the learner picks the form that describes the parents.",
+      "cheat_check": "A chatbot solves it from a photo, but a solid learner needs about 20 s; text-section risk accepted by the brief.",
+      "notes": "Partizip II as an adjective with ending. Family forms kept neutral and factual. Distinct from 3013G (Partizip I, Sprachbausteine).",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": []
+    },
+    {
+      "id": "2063G-a",
+      "version": 1,
+      "lesson": "2063G",
+      "part": null,
+      "fs": "gr_satz",
+      "fs_note": "",
+      "response": "mc",
+      "material": null,
+      "paragraph": null,
+      "question": "Ich bin froh, ___ du die neue Stelle bekommen hast.",
+      "options": {
+        "a": "zu",
+        "b": "um",
+        "c": "dass"
+      },
+      "tokens": null,
+      "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+      "answer": "c",
+      "wrong_options": {
+        "a": "The clause has its own subject (\"du\") and a conjugated verb, so it cannot be an infinitive clause with \"zu\".",
+        "b": "\"um\" starts an infinitive clause of purpose (\"um … zu\"); with a subject and \"hast\" it is ungrammatical."
+      },
+      "wrong_option_sources": {},
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 20,
+      "clarity_check": "One gap at the start of the second clause; the learner picks the word that connects it.",
+      "cheat_check": "A chatbot solves it from a photo, but a solid learner needs about 20 s; text-section risk accepted by the brief.",
+      "notes": "zu-infinitive vs dass-clause after an adjective of feeling (froh). Different subjects -> dass. \"weil\" and \"ob\" are not offered (weil would be grammatical). Distinct from W2 1103G (brauchen zu) and my 3023G (um/ohne/statt).",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": []
+    },
+    {
+      "id": "2072G-a",
+      "version": 1,
+      "lesson": "2072G",
+      "part": null,
+      "fs": "gr_zeit",
+      "fs_note": "",
+      "response": "mc",
+      "material": null,
+      "paragraph": null,
+      "question": "Nachdem wir den Film gesehen ___, gingen wir noch in ein Café.",
+      "options": {
+        "a": "hatten",
+        "b": "haben",
+        "c": "waren"
+      },
+      "tokens": null,
+      "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+      "answer": "a",
+      "wrong_options": {
+        "b": "Main clause in the Präteritum (\"gingen\") + nachdem needs the Plusquamperfekt; \"gesehen haben\" is the wrong tense.",
+        "c": "\"sehen\" forms its past with \"haben\", not \"sein\": \"gesehen waren\" is wrong."
+      },
+      "wrong_option_sources": {},
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 22,
+      "clarity_check": "One gap at the end of the nachdem-clause; the learner picks the auxiliary.",
+      "cheat_check": "A chatbot solves it from a photo, but a solid learner needs about 20 s; text-section risk accepted by the brief.",
+      "notes": "Plusquamperfekt vs Perfekt: the \"haben\" option is the Perfekt; nachdem + Präteritum main clause requires the Plusquamperfekt (standard grammar rule taught with this lesson). Distinct from 2093G (haben vs sein with a modal) and 2103G (double infinitive).",
+      "change_log": [],
+      "open_questions": [
+        "\"Nachdem wir den Film gesehen haben, gingen wir …\" is a tense error in standard German but is heard in speech. The brief accepts textbook rules as \"wrong\"; confirm."
+      ],
+      "course_team_questions": []
+    },
+    {
+      "id": "2083G-a",
+      "version": 1,
+      "lesson": "2083G",
+      "part": null,
+      "fs": "gr_zeit",
+      "fs_note": "",
+      "response": "mc",
+      "material": null,
+      "paragraph": null,
+      "question": "Die Karten für das Konzert ___ nur online zu kaufen.",
+      "options": {
+        "a": "werden",
+        "b": "lassen",
+        "c": "sind"
+      },
+      "tokens": null,
+      "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+      "answer": "c",
+      "wrong_options": {
+        "a": "\"werden … zu kaufen\" is ungrammatical (the passive is \"werden … gekauft\").",
+        "b": "\"lassen\" needs \"sich\" and no \"zu\": \"lassen … zu kaufen\" is ungrammatical."
+      },
+      "wrong_option_sources": {},
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 20,
+      "clarity_check": "One gap before \"nur online zu kaufen\"; the learner picks the verb that makes the sentence work.",
+      "cheat_check": "A chatbot solves it from a photo, but a solid learner needs about 20 s; text-section risk accepted by the brief.",
+      "notes": "Passiversatzform sein + zu + infinitive (\"can only be bought\"). Options vary the construction (sein + zu / werden passive / sich lassen). W2 1123G uses \"lässt sich\", so this item uses sein + zu.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Is sein + zu + Infinitiv one of the Passiversatzformen taught in B1.2 Kap. 8?"
+      ]
+    },
+    {
+      "id": "2093G-a",
+      "version": 1,
+      "lesson": "2093G",
+      "part": null,
+      "fs": "gr_zeit",
+      "fs_note": "",
+      "response": "mc",
+      "material": null,
+      "paragraph": null,
+      "question": "Leider ___ ich nur drei Monate in Kanada bleiben können.",
+      "options": {
+        "a": "bin",
+        "b": "habe",
+        "c": "war"
+      },
+      "tokens": null,
+      "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+      "answer": "b",
+      "wrong_options": {
+        "a": "The Perfekt with a modal verb always uses \"haben\", even with \"bleiben\": \"bin … bleiben können\" is wrong.",
+        "c": "\"war … bleiben können\" is wrong for the same reason (no \"sein\" with a modal)."
+      },
+      "wrong_option_sources": {},
+      "global_evidence": "",
+      "lesson_words": [
+        "Kanada"
+      ],
+      "time": 22,
+      "clarity_check": "One gap before \"bleiben können\"; the learner picks the auxiliary.",
+      "cheat_check": "A chatbot solves it from a photo, but a solid learner needs about 20 s; text-section risk accepted by the brief.",
+      "notes": "Perfekt with a modal (double infinitive): haben, even with a sein-verb. \"hatte\" and \"würde\" are not offered because both would be grammatical.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Does B1.2 Kap. 9 teach that the Perfekt with a modal uses \"haben\" also with sein-verbs (bin geblieben -> habe bleiben können)?"
+      ]
+    },
+    {
+      "id": "2103G-a",
+      "version": 1,
+      "lesson": "2103G",
+      "part": null,
+      "fs": "gr_zeit",
+      "fs_note": "",
+      "response": "mc",
+      "material": null,
+      "paragraph": null,
+      "question": "Vor dem Umzug hatte ich lange auf mein Visum warten ___.",
+      "options": {
+        "a": "müssen",
+        "b": "gemusst",
+        "c": "musste"
+      },
+      "tokens": null,
+      "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+      "answer": "a",
+      "wrong_options": {
+        "b": "With another infinitive the modal stays in the infinitive: \"hatte … warten gemusst\" is wrong.",
+        "c": "\"musste\" is a conjugated form; after \"hatte … warten\" it is ungrammatical."
+      },
+      "wrong_option_sources": {},
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 22,
+      "clarity_check": "One gap at the end; the learner picks the form of the modal verb.",
+      "cheat_check": "A chatbot solves it from a photo, but a solid learner needs about 20 s; text-section risk accepted by the brief.",
+      "notes": "Plusquamperfekt with a modal: hatte + infinitive + modal infinitive (not the participle). Distinct from 2093G (auxiliary choice) and 2072G (tense).",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": []
+    },
+    {
+      "id": "2112G-a",
+      "version": 1,
+      "lesson": "2112G",
+      "part": null,
+      "fs": "gr_satz",
+      "fs_note": "",
+      "response": "mc",
+      "material": null,
+      "paragraph": null,
+      "question": "Ist das die Nachbarin, ___ du deine Bohrmaschine geliehen hast?",
+      "options": {
+        "a": "die",
+        "b": "denen",
+        "c": "der"
+      },
+      "tokens": null,
+      "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+      "answer": "c",
+      "wrong_options": {
+        "a": "\"jemandem etwas leihen\": the neighbour is the dative object; \"die\" (accusative) is wrong because \"deine Bohrmaschine\" is already the accusative.",
+        "b": "\"denen\" is plural; it does not fit \"die Nachbarin\"."
+      },
+      "wrong_option_sources": {},
+      "global_evidence": "",
+      "lesson_words": [
+        "Bohrmaschine"
+      ],
+      "time": 22,
+      "clarity_check": "One gap after the comma; the learner picks the word that starts the second clause.",
+      "cheat_check": "A chatbot solves it from a photo, but a solid learner needs about 20 s; text-section risk accepted by the brief.",
+      "notes": "Relative pronoun in the dative (feminine). Options vary case and number of the relative pronoun.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Is \"Bohrmaschine\" taught in B1.2 Kap. 11 (DIY)?"
+      ]
+    },
+    {
+      "id": "2122G-a",
+      "version": 1,
+      "lesson": "2122G",
+      "part": null,
+      "fs": "gr_satz",
+      "fs_note": "",
+      "response": "mc",
+      "material": null,
+      "paragraph": null,
+      "question": "Weißt du, ___ man hier Glas und Papier getrennt sammelt?",
+      "options": {
+        "a": "wenn",
+        "b": "ob",
+        "c": "was"
+      },
+      "tokens": null,
+      "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+      "answer": "b",
+      "wrong_options": {
+        "a": "\"wenn\" is for conditions or time; an indirect yes/no question needs \"ob\".",
+        "c": "\"was\" would need a missing object in the clause; \"Glas und Papier\" is already there, so it is ungrammatical."
+      },
+      "wrong_option_sources": {},
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 20,
+      "clarity_check": "One gap after \"Weißt du,\"; the learner picks the word that starts the question clause.",
+      "cheat_check": "A chatbot solves it from a photo, but a solid learner needs about 20 s; text-section risk accepted by the brief.",
+      "notes": "Komplementsatz (object clause) as an indirect yes/no question. \"dass\" is not offered because \"Weißt du, dass …\" is also grammatical.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Do the Komplementsätze of B1.2 Kap. 12 include indirect yes/no questions with \"ob\"?"
+      ]
+    }
+  ]
+}

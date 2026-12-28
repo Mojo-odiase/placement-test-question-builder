@@ -1,0 +1,93 @@
+{
+ "section": 12,
+ "rounds": [
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "example-12A",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Card names Paulo and the action; three verb-first lines; solved email (≈66 words) ticks each point; other topic.",
+   "fixed_in_version": null,
+   "blind_answer": "Hallo Paulo, ich habe einen Englischkurs am Montagabend gemacht und viel gesprochen. Die Lehrerin war toll, aber der Raum war zu klein. Mach den Kochkurs, dann kannst du für mich kochen! Viele Grüße",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "example-12B",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Card names Ines and the action and length; two points ticked.",
+   "fixed_in_version": null,
+   "blind_answer": "Geh doch in das italienische Restaurant am Markt. Die Pizza ist dort sehr gut.",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2091X-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Three verb-first lines match Daniel's three questions; point checks give clear 2/1/0 lines (two-part points; 'two things' for point 3; under 40 words cap; copied = 0). Full email natural B1 (≈71 words); 3 example is all points done under 40 words (cap), 0 example copies the message; per-point examples score as stated.",
+   "fixed_in_version": null,
+   "blind_answer": "Hallo Daniel, ich habe zwei Jahre in Kanada gelebt und dort studiert. Am Anfang war die Sprache schwierig. Mein Tipp: Such dir schnell einen Tandempartner. Für die Bewerbung brauchst du dein Schulzeugnis und ein Sprachzertifikat. Viel Glück!",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1074X-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "How + why, and one disadvantage of online (alternative removed, rule 15). One-sentence-covers-both rule stated; 2/1/0 examples score as stated.",
+   "fixed_in_version": null,
+   "blind_answer": "Ich kaufe Schuhe lieber im Geschäft, weil ich sie anprobieren möchte. Online ist oft die Größe falsch.",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  }
+ ]
+}

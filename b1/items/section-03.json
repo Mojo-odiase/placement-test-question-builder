@@ -1,0 +1,431 @@
+{
+ "section": 3,
+ "format": "Sentence with one gap, 3 options",
+ "format_reason": "As suggested.",
+ "section_instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+ "rules": "You have 5 minutes. There are 10 sentences. Each sentence has one gap. Choose one answer for each gap.",
+ "parts": null,
+ "materials": [],
+ "examples": [
+  {
+   "id": "example-3",
+   "version": 1,
+   "lesson": null,
+   "part": null,
+   "fs": null,
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Der Zug kommt heute mit zwanzig Minuten ___ an.",
+   "options": {
+    "a": "Fahrkarte",
+    "b": "Verspätung",
+    "c": "Gleis"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "b",
+   "wrong_options": {
+    "a": "A ticket does not describe how late a train is.",
+    "c": "A platform does not describe how late a train is."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 20,
+   "clarity_check": "Solved example in the same layout as the items; the chosen answer is marked.",
+   "cheat_check": "Unscored.",
+   "notes": "",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [],
+   "example_label": "Example answer: choose your answers like this."
+  }
+ ],
+ "items": [
+  {
+   "id": "1031X-a",
+   "version": 1,
+   "lesson": "1031X",
+   "part": null,
+   "fs": "ws",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Es hat seit vier Monaten nicht geregnet. Die ___ ist für die Bauern ein großes Problem.",
+   "options": {
+    "a": "Überschwemmung",
+    "b": "Dürre",
+    "c": "Lawine"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "b",
+   "wrong_options": {
+    "a": "A flood means too much water; it contradicts \"no rain for four months\".",
+    "c": "An avalanche is snow coming down a mountain; it has nothing to do with no rain."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [
+    "Überschwemmung",
+    "Dürre",
+    "Lawine"
+   ],
+   "time": 27,
+   "clarity_check": "Two short sentences; the first gives the cause, the gap names the disaster. Same layout as the example.",
+   "cheat_check": "A translator or chatbot answers a one-sentence gap from a photo; the ~25 s per item clock keeps the gain small. Risk accepted by the brief (text section).",
+   "notes": "Tests naming a natural disaster from its cause (objective: Gründe für Naturkatastrophen nennen). All three options are disasters from the lesson topic.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Are 'Dürre', 'Überschwemmung' and 'Lawine' taught in B1.1 Kap. 3 (1031X Naturkatastrophen)?"
+   ]
+  },
+  {
+   "id": "2011X-a",
+   "version": 1,
+   "lesson": "2011X",
+   "part": null,
+   "fs": "ws",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Vor dem Film läuft im Kino oft ein ___ für ein neues Auto.",
+   "options": {
+    "a": "Werbespot",
+    "b": "Plakat",
+    "c": "Prospekt"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "a",
+   "wrong_options": {
+    "b": "A poster hangs on a wall; it does not \"run\" before a film.",
+    "c": "A brochure is printed paper you take with you; it does not \"run\" in a cinema."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 24,
+   "clarity_check": "One sentence, one gap; three kinds of advertising as options.",
+   "cheat_check": "A translator or chatbot answers a one-sentence gap from a photo; the ~25 s per item clock keeps the gain small. Risk accepted by the brief (text section).",
+   "notes": "Tests types of advertising (objective: verschiedene Arten von Werbung benennen) in context: \"läuft\" + Kino only fits a spot. Masculine/neuter options all fit \"ein\", so the article gives nothing away.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Are 'Werbespot', 'Plakat' and 'Prospekt' taught in B1.2 Kap. 1 (2011X Werbung beschreiben)?"
+   ]
+  },
+  {
+   "id": "3071R-a",
+   "version": 1,
+   "lesson": "3071R",
+   "part": null,
+   "fs": "ws",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Werbung ___ oft, was wir kaufen, auch wenn wir es nicht merken.",
+   "options": {
+    "a": "verbraucht",
+    "b": "bestellt",
+    "c": "beeinflusst"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "c",
+   "wrong_options": {
+    "a": "Advertising cannot use up the things we buy; senseless.",
+    "b": "Advertising does not order the things we buy; senseless."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 25,
+   "clarity_check": "One sentence, one gap; three verbs in the same form.",
+   "cheat_check": "A translator or chatbot answers a one-sentence gap from a photo; the ~25 s per item clock keeps the gain small. Risk accepted by the brief (text section).",
+   "notes": "Tests the key verb of the lesson text (influence of advertising on consumer behaviour). Distractors are consumer verbs from the same field.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Is 'beeinflussen' used in B1.3 Kap. 7 (3071R Einfluss der Werbung auf das Konsumverhalten)?"
+   ]
+  },
+  {
+   "id": "3113X-a",
+   "version": 1,
+   "lesson": "3113X",
+   "part": null,
+   "fs": "ws",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Weil er sich seit Wochen nicht rasiert hat, hat Tobias jetzt einen ___.",
+   "options": {
+    "a": "Bart",
+    "b": "Pony",
+    "c": "Zopf"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "a",
+   "wrong_options": {
+    "b": "A fringe (der Pony) is hair over the forehead; not shaving does not give you one.",
+    "c": "A braid is long plaited hair; not shaving does not give you one."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [
+    "Pony",
+    "Zopf"
+   ],
+   "time": 25,
+   "clarity_check": "One sentence, one gap; the cause (not shaving) is in the sentence.",
+   "cheat_check": "A translator or chatbot answers a one-sentence gap from a photo; the ~25 s per item clock keeps the gain small. Risk accepted by the brief (text section).",
+   "notes": "Neutral description of appearance (no judgement). All options are masculine and fit \"einen\". Name used: Tobias (W2 pool). Autocheck level flag on the name is a false alarm: the item has no material, so the name is not in a people list; it comes from the W2 pool and is used only here.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Are 'Pony' and 'Zopf' taught in B1.3 Kap. 11 (3113X Das Aussehen beschreiben)?"
+   ],
+   "people": [
+    "Tobias: man in the sentence"
+   ]
+  },
+  {
+   "id": "2064X-a",
+   "version": 1,
+   "lesson": "2064X",
+   "part": null,
+   "fs": "ws",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Bei Rosa und Diego war es Liebe auf den ersten ___.",
+   "options": {
+    "a": "Eindruck",
+    "b": "Blick",
+    "c": "Moment"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "b",
+   "wrong_options": {
+    "a": "\"der erste Eindruck\" is a different phrase; German does not say \"Liebe auf den ersten Eindruck\".",
+    "c": "German does not say \"Liebe auf den ersten Moment\"; the fixed phrase is \"auf den ersten Blick\"."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 22,
+   "clarity_check": "One short sentence, one gap; all options are masculine nouns that fit the article.",
+   "cheat_check": "A translator or chatbot answers a one-sentence gap from a photo; the ~25 s per item clock keeps the gain small. Risk accepted by the brief (text section).",
+   "notes": "The objective names \"Liebe auf den ersten Blick\" explicitly. Neutral, no judgement of relationships. Names used: Rosa, Diego (W2 pool). Autocheck level flag on the name is a false alarm: the item has no material, so the name is not in a people list; it comes from the W2 pool and is used only here.",
+   "change_log": [],
+   "open_questions": [
+    "The key rests on a fixed phrase named in the lesson objective; the wrong options are not ungrammatical but not German usage. OK for Wortschatz?"
+   ],
+   "course_team_questions": [
+    "Is 'Liebe auf den ersten Blick' taught as a phrase in B1.2 Kap. 6 (2064X Was ist Liebe?)?"
+   ],
+   "people": [
+    "Rosa: couple",
+    "Diego: couple"
+   ]
+  },
+  {
+   "id": "1083X-a",
+   "version": 1,
+   "lesson": "1083X",
+   "part": null,
+   "fs": "ws",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Ich habe die Zeitung ___, deshalb liegt sie jeden Morgen vor meiner Tür.",
+   "options": {
+    "a": "gelöscht",
+    "b": "gesendet",
+    "c": "abonniert"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "c",
+   "wrong_options": {
+    "a": "You delete a file or a message, not a paper newspaper that arrives every morning; senseless.",
+    "b": "Radio and TV broadcast (senden); a reader does not \"send\" the newspaper to their own door; senseless."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 25,
+   "clarity_check": "One sentence, one gap; the reason clause shows the meaning.",
+   "cheat_check": "A translator or chatbot answers a one-sentence gap from a photo; the ~25 s per item clock keeps the gain small. Risk accepted by the brief (text section).",
+   "notes": "Tests news-consumption vocabulary (print vs online and broadcast media: abonnieren / löschen / senden), objective \"wie ich Nachrichten konsumiere\".",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Is 'abonnieren' taught in B1.1 Kap. 8 (1083X Nachrichten lesen)?"
+   ]
+  },
+  {
+   "id": "3072G-a",
+   "version": 1,
+   "lesson": "3072G",
+   "part": null,
+   "fs": "ws",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Der Kundenservice ___ sich morgen bei Ihnen, um den Termin zu bestätigen.",
+   "options": {
+    "a": "ruft",
+    "b": "meldet",
+    "c": "schreibt"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "b",
+   "wrong_options": {
+    "a": "\"anrufen\" is not reflexive: \"ruft sich bei Ihnen\" is wrong (correct: \"ruft Sie an\").",
+    "c": "\"schreiben\" is not reflexive: \"schreibt sich bei Ihnen\" is wrong (correct: \"schreibt Ihnen\")."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 24,
+   "clarity_check": "One sentence, one gap; three ways of contacting someone as options.",
+   "cheat_check": "A translator or chatbot answers a one-sentence gap from a photo; the ~25 s per item clock keeps the gain small. Risk accepted by the brief (text section).",
+   "notes": "Tests 'sich melden' (get in touch) vs other contact verbs; the reflexive 'sich' is the lesson's melden / sich melden distinction. Consumer setting (customer service) fits Kap. 7. 'Kundenservice' = Kunde + Service, both B1.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Is 'sich bei jemandem melden' (= get in touch) taught in B1.3 Kap. 7 (3072G Bedeutungen von 'melden')?"
+   ]
+  },
+  {
+   "id": "3092G-a",
+   "version": 1,
+   "lesson": "3092G",
+   "part": null,
+   "fs": "ws",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Ab dem 1. März stehe ich Ihnen gern zur ___.",
+   "options": {
+    "a": "Verfügung",
+    "b": "Bewerbung",
+    "c": "Erfahrung"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "a",
+   "wrong_options": {
+    "b": "\"zur Bewerbung stehen\" is not a German phrase; senseless.",
+    "c": "\"zur Erfahrung stehen\" is not a German phrase; senseless."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 23,
+   "clarity_check": "One short sentence from a job application, one gap; three feminine nouns from the topic.",
+   "cheat_check": "A translator or chatbot answers a one-sentence gap from a photo; the ~25 s per item clock keeps the gain small. Risk accepted by the brief (text section).",
+   "notes": "Fixed word combination used at the end of a German application letter. Avoided 'Seite' (zur Seite stehen) and 'Auswahl', which would also be grammatical.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Is 'zur Verfügung stehen' taught in B1.3 Kap. 9 (3092G Feste Wortverbindungen)?"
+   ]
+  },
+  {
+   "id": "3112G-a",
+   "version": 1,
+   "lesson": "3112G",
+   "part": null,
+   "fs": "ws",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Hanna hat ihre Prüfung als Friseurin letzte Woche erfolgreich ___.",
+   "options": {
+    "a": "zurückgelegt",
+    "b": "aufgelegt",
+    "c": "abgelegt"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "c",
+   "wrong_options": {
+    "a": "\"zurücklegen\" is used for a distance or for putting something aside; not for an exam.",
+    "b": "\"auflegen\" is used for the phone or music; not for an exam."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [
+    "abgelegt"
+   ],
+   "time": 25,
+   "clarity_check": "One sentence, one gap; three prefix verbs of \"legen\" in the same form.",
+   "cheat_check": "A translator or chatbot answers a one-sentence gap from a photo; the ~25 s per item clock keeps the gain small. Risk accepted by the brief (text section).",
+   "notes": "Prefix verbs of legen, as brief-check §4 asks (not liegen/legen + case, which is W3's 3043G/3033G). Hairdresser exam fits the beauty chapter. Avoided 'festgelegt' ('erfolgreich festgelegt' could mean 'scheduled') and 'hingelegt' (colloquial 'perform'). Name used: Hanna (W2 pool). Autocheck level flag on the name is a false alarm: the item has no material, so the name is not in a people list; it comes from the W2 pool and is used only here.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Are 'ablegen', 'zurücklegen' and 'auflegen' among the prefix verbs taught in B1.3 Kap. 11 (3112G 'legen')?"
+   ],
+   "people": [
+    "Hanna: hairdresser trainee"
+   ]
+  },
+  {
+   "id": "3122G-a",
+   "version": 1,
+   "lesson": "3122G",
+   "part": null,
+   "fs": "ws",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Bevor wir auf den Markt gehen, muss ich noch Geld am Automaten ___.",
+   "options": {
+    "a": "aufheben",
+    "b": "abheben",
+    "c": "anheben"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "b",
+   "wrong_options": {
+    "a": "\"Geld aufheben\" means keeping money for later, or picking it up from the floor; not at a cash machine.",
+    "c": "\"anheben\" means lifting something a little or raising a price; senseless with money at a cash machine."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [
+    "anheben"
+   ],
+   "time": 23,
+   "clarity_check": "One sentence, one gap; three prefix verbs of \"heben\" in the same form.",
+   "cheat_check": "A translator or chatbot answers a one-sentence gap from a photo; the ~25 s per item clock keeps the gain small. Risk accepted by the brief (text section).",
+   "notes": "Use in context, not a definition: \"am Automaten\" decides the meaning.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Are 'abheben', 'aufheben' and 'anheben' among the prefix verbs taught in B1.3 Kap. 12 (3122G 'heben')?"
+   ]
+  }
+ ]
+}

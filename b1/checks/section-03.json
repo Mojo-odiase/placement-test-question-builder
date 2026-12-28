@@ -1,0 +1,247 @@
+{
+ "section": 3,
+ "rounds": [
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "example-3",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Solved example, same layout as items; only Verspätung fits 'mit zwanzig Minuten ___ ankommen'.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": null,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": null,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1031X-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Cause (no rain) leaves only Dürre; Überschwemmung contradicts it, Lawine is unrelated. Tests disaster vocabulary in context.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2011X-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "'läuft im Kino vor dem Film' only fits Werbespot; Plakat and Prospekt do not 'laufen'. Kinds of advertising, as the objective says.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3071R-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Only beeinflusst makes sense; verbraucht and bestellt are senseless with Werbung as subject.",
+   "fixed_in_version": null,
+   "blind_answer": "c",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3113X-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Not shaving gives a Bart only; Pony and Zopf are hair, not from not shaving. All masculine, article gives nothing away.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2064X-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Writer's question: exactly one answer is defensible. 'Liebe auf den ersten Blick' is the fixed phrase named in the objective; 'auf den ersten Eindruck/Moment' is not German usage (one says 'beim ersten Eindruck', 'im ersten Moment'), so no proficient reader would accept a or c. For a Wortschatz item on a fixed phrase, non-idiomatic distractors are standard (cf. telc Sprachbausteine) and rule 13 is met: they do not make a German sentence. Easy, but fine as a lesson check.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1083X-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Only abonniert explains the daily paper at the door; gelöscht and gesendet are senseless.",
+   "fixed_in_version": null,
+   "blind_answer": "c",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3072G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "'___ sich bei Ihnen' only works with meldet; ruft/schreibt are not reflexive. Tests sich melden (get in touch) in use, not by definition.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3092G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "'zur Verfügung stehen' is the only fixed combination; zur Bewerbung/Erfahrung stehen are not German. Application-letter context fits Kap. 9.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3112G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "'eine Prüfung ablegen' is the only fit; zurücklegen (distance) and auflegen (phone) are senseless with Prüfung. Prefix verbs of legen, as the objective says.",
+   "fixed_in_version": null,
+   "blind_answer": "c",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3122G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "'am Automaten' decides: Geld abheben. 'Geld aufheben' (keep/pick up) is not what one does at a cash machine; anheben is senseless. Prefix verbs of heben in context.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "section": 2,
+ "rounds": [
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "example-2",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Card names the neighbour and the action; two short points both ticked; shows two sentences are enough.",
+   "fixed_in_version": null,
+   "blind_answer": "Ja, ich komme gern, am Samstag habe ich Zeit. Ich bringe Kuchen mit.",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1014S-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Two qualities + reason for one; point checks clear (one quality only = not done). Full example natural, ½ (two qualities, no reason) and 0 (no quality) score as stated. 'Eigenschaften' is the lesson word (course question open).",
+   "fixed_in_version": null,
+   "blind_answer": "In meinem Beruf braucht man Geduld und Pünktlichkeit. Geduld ist wichtig, weil die Kunden oft viele Fragen haben.",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1044S-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Concrete own action now + one thing to do better; general statements excluded. Examples score as stated.",
+   "fixed_in_version": null,
+   "blind_answer": "Ich trenne den Müll und fahre mit dem Bus. Aber ich könnte weniger Plastik kaufen.",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2061X-a",
+   "version": 1,
+   "verdict": "fixed by checker",
+   "reason": "Point check 2 excluded \"Schade.\" alone but not \"Ich bin ein bisschen traurig.\" alone; added it so raters treat a sad feeling without its cause the same way. Examples otherwise score as stated.",
+   "fixed_in_version": 2,
+   "blind_answer": "Herzlichen Glückwunsch, ich freue mich für dich! Aber schade, dass wir uns dann nicht mehr so oft sehen.",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3034X-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Advice + why it helps; health/sleep removed. ½ example (advice without a stated reason) is the clear boundary: point check 2 needs an explicit why (dann, weil, denn, so).",
+   "fixed_in_version": null,
+   "blind_answer": "Du könntest morgens vor der Arbeit joggen. Dann bist du noch nicht so müde.",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1121X-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Any person, any country; raters don't check facts. ½ example (Einstein: reason but nothing he did) shows the point-1 boundary well. Full example (35 words) is at the upper end for a 30 s take but natural, not padded.",
+   "fixed_in_version": null,
+   "blind_answer": "Ich finde Marie Curie interessant. Sie hat als Frau den Nobelpreis bekommen. Das finde ich toll, weil sie sehr mutig war.",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3014S-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Game + one thing about how it is played; reason for a group. ½ example (Uno named, nothing on how it is played, group reason given) scores as stated.",
+   "fixed_in_version": null,
+   "blind_answer": "Wir könnten Activity spielen. Man spielt in zwei Teams und muss Wörter erklären. Das ist gut, weil alle mitmachen können.",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  }
+ ]
+}

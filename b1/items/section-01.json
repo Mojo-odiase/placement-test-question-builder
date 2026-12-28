@@ -1,0 +1,295 @@
+{
+ "section": 1,
+ "format": "A: spoken self-introduction card, two checklist points (1 point). B: spoken reply to a friend's voice message, two checklist points (2 points).",
+ "format_reason": "As suggested. Section instruction is the card instruction of part A; part B uses the standard voice-message instruction (FORMAT §3). Checklist wording changes: see the items' notes.",
+ "section_instruction": "Read the card. Then press record. Answer in German.",
+ "rules": "You have 3 minutes for two speaking tasks. Each task has one take. Grammar and pronunciation don't count here, only the content.",
+ "parts": {
+  "A": {
+   "format": "Card: introduce yourself and talk about your work. One take, about 45 seconds, recording stops at 60.",
+   "instruction": "Read the card. Then press record. Answer in German.",
+   "rules": "Speak for about 45 seconds. The recording stops after 60 seconds. You can record only once."
+  },
+  "B": {
+   "format": "Card, then a friend's voice message (up to 20 seconds, played up to two times). One take of up to 40 seconds.",
+   "instruction": "Read the card. Then listen to the message. Press record and answer in German.",
+   "rules": "The message plays up to two times. Then press record. The recording stops after 40 seconds. You can record only once."
+  }
+ },
+ "materials": [
+  {
+   "id": "S01-EX",
+   "kind": "audio",
+   "situation": null,
+   "plays": 2,
+   "duration": 10,
+   "content": "Camila: Hallo, hier ist Camila! Ich möchte nächstes Jahr ein Auto kaufen, aber Autos sind so teuer. Wie fährst du eigentlich zur Arbeit?",
+   "people": [
+    "Camila: friend, sends the example voice message"
+   ]
+  },
+  {
+   "id": "S01-M1",
+   "kind": "audio",
+   "situation": null,
+   "plays": 2,
+   "duration": 15,
+   "content": "Jonas: Hallo, hier ist Jonas! Ich suche gerade eine neue Wohnung. Ich finde, in der Großstadt ist einfach alles besser. Wer auf dem Land wohnt, verpasst doch alles! Und du? Wo möchtest du am liebsten wohnen?",
+   "people": [
+    "Jonas: friend, sends the voice message"
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "id": "example-1A",
+   "version": 1,
+   "lesson": null,
+   "part": "A",
+   "fs": null,
+   "fs_note": "",
+   "response": "spoken_reply",
+   "material": null,
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the card. Then press record. Answer in German.",
+   "answer": "Hallo, ich bin Ihre neue Nachbarin aus dem dritten Stock. Ich komme aus Usbekistan und wohne seit zwei Monaten hier. In meiner Freizeit spiele ich gern Volleyball, zweimal pro Woche im Sportverein.",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 50,
+   "card": {
+    "situation": "You meet your new neighbour for the first time.",
+    "action": "Introduce yourself to your neighbour in German.",
+    "german": null,
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Say where you come from, and how long you have lived here.",
+    "Describe one of your hobbies and say how often you do it."
+   ],
+   "point_checks": [
+    "Counts if the answer names a country or city of origin and how long the speaker has lived here.",
+    "Counts if the answer names a hobby and how often (e.g. zweimal pro Woche, jeden Sonntag)."
+   ],
+   "scoring_parts": [],
+   "speak_seconds": 60,
+   "words_target": null,
+   "rubric_examples": null,
+   "point_examples": null,
+   "clarity_check": "",
+   "cheat_check": "",
+   "notes": "Other topic than 3101X-a (neighbour, free time; no work). Shows: two short points, both done, about 20 seconds of speech is fine.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [],
+   "example_label": "Example answer: say your answer like this.",
+   "example_ticks": [
+    "✓ Ich komme aus Usbekistan und wohne seit zwei Monaten hier.",
+    "✓ Ich spiele gern Volleyball, zweimal pro Woche im Sportverein."
+   ]
+  },
+  {
+   "id": "example-1B",
+   "version": 1,
+   "lesson": null,
+   "part": "B",
+   "fs": null,
+   "fs_note": "",
+   "response": "spoken_reply",
+   "material": "S01-EX",
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the card. Then listen to the message. Press record and answer in German.",
+   "answer": "Hallo Camila, ich fahre meistens mit dem Fahrrad zur Arbeit, weil das schnell und billig ist. Welches Auto möchtest du denn kaufen?",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 60,
+   "card": {
+    "situation": "Your friend Camila sends you a voice message.",
+    "action": "Reply to Camila in German.",
+    "german": null,
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Say how you usually get to work, and why.",
+    "Ask Camila one question about the car."
+   ],
+   "point_checks": [
+    "Counts if the answer names a way of getting to work and a reason.",
+    "Counts if the answer asks Camila a question about the car she wants."
+   ],
+   "scoring_parts": [],
+   "speak_seconds": 40,
+   "words_target": null,
+   "rubric_examples": null,
+   "point_examples": null,
+   "clarity_check": "",
+   "cheat_check": "",
+   "notes": "Other topic (transport). The second point is a question, not a disagreement, so the example shows the format without giving the item's polite-disagreement phrases away. The model answer is shown as text after the example only (research §2: the no-German rule is for the scored card).",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [],
+   "example_label": "Example answer: say your answer like this.",
+   "example_ticks": [
+    "✓ ich fahre meistens mit dem Fahrrad zur Arbeit, weil das schnell und billig ist.",
+    "✓ Welches Auto möchtest du denn kaufen?"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "3101X-a",
+   "version": 1,
+   "lesson": "3101X",
+   "part": "A",
+   "fs": "ko_sich",
+   "fs_note": "",
+   "response": "spoken_reply",
+   "material": null,
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the card. Then press record. Answer in German.",
+   "answer": "Guten Tag! Ich arbeite seit vier Jahren als Verkäuferin in einem Elektronikgeschäft in Köln. Dort berate ich Kunden und arbeite an der Kasse. Eine Stärke von mir ist Geduld. Zum Beispiel erkläre ich älteren Kunden ein neues Handy auch dreimal, wenn sie es nicht gleich verstehen.",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 60,
+   "card": {
+    "situation": "You are at a job interview.",
+    "action": "Introduce yourself to the interviewer in German and talk about your work.",
+    "german": null,
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Describe your work: what you do, where, and for how long.",
+    "Name one of your strengths at work and give a short example."
+   ],
+   "point_checks": [
+    "Counts if the answer gives all three: what the work is (a job, field or tasks), where (a company, kind of workplace or city) and for how long (a duration or a start: seit drei Jahren, zwei Jahre lang, seit 2021). Past jobs, an Ausbildung or studies count as work. One sentence is enough (\"Ich arbeite seit drei Jahren als Koch in einem Hotel in Manila.\"). Missing one of the three = not done.",
+    "Counts if the answer names a strength (a quality or skill: geduldig, zuverlässig, ich kann gut organisieren …) AND gives an example: a situation, task or result that shows it (one sentence is enough). A strength without an example, or only a list of strengths, = not done."
+   ],
+   "scoring_parts": [
+    {
+     "point": 1,
+     "lesson": "3101X",
+     "fs": "ko_sich",
+     "points": 0.5
+    },
+    {
+     "point": 2,
+     "lesson": "3101X",
+     "fs": "ko_sich",
+     "points": 0.5
+    }
+   ],
+   "speak_seconds": 60,
+   "words_target": null,
+   "rubric_examples": {
+    "1": {
+     "answer": "Guten Tag! Ich arbeite seit vier Jahren als Verkäuferin in einem Elektronikgeschäft in Köln. Dort berate ich Kunden und arbeite an der Kasse. Eine Stärke von mir ist Geduld. Zum Beispiel erkläre ich älteren Kunden ein neues Handy auch dreimal, wenn sie es nicht gleich verstehen.",
+     "why": "Point 1: what (Verkäuferin), where (Elektronikgeschäft in Köln), how long (seit vier Jahren). Point 2: strength (Geduld) with a concrete example. Both = 1."
+    },
+    "0.5": {
+     "answer": "Hallo. Ich bin Koch von Beruf. Ich arbeite seit zwei Jahren in einem Restaurant in Hamburg. Ich bin sehr pünktlich und zuverlässig.",
+     "why": "Point 1 done (Koch, Restaurant in Hamburg, seit zwei Jahren). Point 2: strengths named but no example = not done. One point = ½."
+    },
+    "0": {
+     "answer": "Guten Tag. Ich komme aus Kolumbien und wohne jetzt in Berlin. Ich habe zwei Kinder und lerne Deutsch.",
+     "why": "Nothing about work and no strength. 0."
+    }
+   },
+   "point_examples": null,
+   "clarity_check": "The card names the setting (job interview), the person (the interviewer) and the action; two verb-first checklist lines say exactly what to include; the solved neighbour example shows the format.",
+   "cheat_check": "Live speech with a timer: a chatbot can draft a text, but reading it aloud in one take adds little over a B1 learner's own short answer, and the content is personal.",
+   "notes": "Checklist lines reworded from the draft (verb first, no \"what you do or did\" alternative; research §2). Model answer ≈ 50 words ≈ 40 s at B1 pace, so \"about 45 seconds\" with a 60 s stop fits (rule 18). Time 60 s = ≈ 10 s reading + ≈ 45 s speaking + start. Learners without a job: the note covers it; training and studies count.",
+   "change_log": [],
+   "open_questions": [
+    "Are the section rules and the solved example shown before the section clock starts? Sprechen 1 (162 s budget) and Sprechen 2 only fit if they are (research §2)."
+   ],
+   "course_team_questions": []
+  },
+  {
+   "id": "1104S-a",
+   "version": 1,
+   "lesson": "1104S",
+   "part": "B",
+   "fs": "ko_sich",
+   "fs_note": "",
+   "response": "spoken_reply",
+   "material": "S01-M1",
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the card. Then listen to the message. Press record and answer in German.",
+   "answer": "Hallo Jonas! Ich möchte am liebsten in einer kleinen Stadt am Meer wohnen, weil es dort ruhig ist und die Mieten nicht so hoch sind. Ich verstehe dich, aber das sehe ich anders: Auf dem Land verpasst man nicht alles. Es gibt viel Natur, und die Leute kennen sich.",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 85,
+   "card": {
+    "situation": "Your friend Jonas sends you a voice message.",
+    "action": "Reply to Jonas in German.",
+    "german": null,
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Say where you would like to live most, and why.",
+    "Politely disagree with Jonas's opinion."
+   ],
+   "point_checks": [
+    "Counts if the answer names a place or kind of place where the speaker would most like to live (a city, a country, in der Stadt, auf dem Land, am Meer …) AND gives at least one reason (weil, denn, deshalb, or a reason sentence). Staying where they live now counts if they say so.",
+    "Counts if the answer clearly does not share Jonas's opinion (in a big city everything is better; people in the country miss everything) and says so politely. Polite = at least one softener or acknowledgement: an opinion marker (ich finde, ich glaube, ich denke, meiner Meinung nach), \"Das sehe ich (ein bisschen) anders\", \"Da bin ich anderer Meinung\", \"Ich bin nicht ganz deiner Meinung\", \"Ich verstehe dich, aber …\", \"Du hast recht, dass …, aber …\". A speaker who also prefers the city can still disagree that everything is better there (\"Ich wohne auch gern in der Stadt, aber nicht alles ist besser: Die Mieten sind sehr hoch.\"). Agreeing with him, ignoring his opinion, or only a bare rejection without any softener (\"Nein, das ist falsch.\", \"Quatsch!\") = not done."
+   ],
+   "scoring_parts": [
+    {
+     "point": 1,
+     "lesson": "1104S",
+     "fs": "ko_sich",
+     "points": 1
+    },
+    {
+     "point": 2,
+     "lesson": "3031X",
+     "fs": "ko_reag",
+     "points": 1
+    }
+   ],
+   "speak_seconds": 40,
+   "words_target": null,
+   "rubric_examples": {
+    "2": {
+     "answer": "Hallo Jonas! Ich möchte am liebsten in einer kleinen Stadt am Meer wohnen, weil es dort ruhig ist und die Mieten nicht so hoch sind. Ich verstehe dich, aber das sehe ich anders: Auf dem Land verpasst man nicht alles. Es gibt viel Natur, und die Leute kennen sich.",
+     "why": "Point 1: place (kleine Stadt am Meer) + reason (ruhig, Mieten). Point 2: disagrees with \"everything is better in the city\" with a softener (Ich verstehe dich, aber das sehe ich anders). 2."
+    },
+    "1": {
+     "answer": "Hallo Jonas! Ich möchte am liebsten in Berlin wohnen, weil es dort viele Jobs gibt. Ja, du hast recht, in der Großstadt ist alles besser.",
+     "why": "Point 1 done (Berlin + weil …). Point 2: agrees with Jonas, no disagreement = 0. Total 1."
+    },
+    "0": {
+     "answer": "Hallo Jonas, schön, von dir zu hören. Ich rufe dich morgen an. Tschüss!",
+     "why": "No place with a reason and no reaction to his opinion. 0."
+    }
+   },
+   "point_examples": null,
+   "clarity_check": "The card names the person and the action before the play button; the first point says the question in plain English; the second point only works with the message, which plays twice; example-1B shows the same layout.",
+   "cheat_check": "Jonas's opinion is only in the audio and the answer is live speech in one 40 s take: a chatbot needs a transcript first, which costs most of the time; content is personal.",
+   "notes": "Merged item: point 1 = 1104S (ko_sich, 1 p), point 2 = 3031X (ko_reag, 1 p); item fs = first row's tag. Message = the draft (34 words ≈ 15 s, ≤ 20 s). Checklist point 2 follows the brief's wording (\"politely disagree with his opinion\") instead of the requirements draft (\"…: not everything is better in a big city\"): the draft put Jonas's opinion on screen in English, so the learner would not need the message; the brief keeps German and the opinion in the ear. Point 1 keeps the draft so the question is clear. Time 85 s = ≈ 10 s reading + 2 × 15 s message + ≈ 40 s answer + start. Model answer ≈ 50 words, a little under 40 s.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": []
+  }
+ ]
+}

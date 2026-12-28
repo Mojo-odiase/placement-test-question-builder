@@ -1,0 +1,343 @@
+{
+ "section": 12,
+ "format": "A: email of about 80 words to a friend, three checklist points (6 points). B: short written reply to a message, two checklist points (2 points).",
+ "format_reason": "As suggested. Draft checklist changes in the items' notes (2091X-a point 3, 1074X-a point 2).",
+ "section_instruction": "Read the message and the card. Write your answer in German.",
+ "rules": "You have 10 minutes for two writing tasks: first an email (about 80 words), then a short reply (two or three sentences). Grammar and spelling don't count here, only the content.",
+ "parts": {
+  "A": {
+   "format": "Email of about 80 words, three checklist points, 2 / 1 / 0 each.",
+   "instruction": "Read the message and the card. Write your answer in German.",
+   "rules": "Write about 80 words. Write something for every point on the card. Much shorter emails get fewer points."
+  },
+  "B": {
+   "format": "Short reply of two or three sentences, two checklist points, 1 each.",
+   "instruction": "Read the message and the card. Write your answer in German.",
+   "rules": "Write two or three sentences. Write something for every point on the card."
+  }
+ },
+ "materials": [],
+ "examples": [
+  {
+   "id": "example-12A",
+   "version": 1,
+   "lesson": null,
+   "part": "A",
+   "fs": null,
+   "fs_note": "",
+   "response": "written_reply",
+   "material": null,
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the message and the card. Write your answer in German.",
+   "answer": "Hallo Paulo,\nich habe letztes Jahr einen Kurs „Gitarre für Anfänger“ gemacht, immer am Dienstagabend. Wir haben einfache Lieder gelernt. Der Lehrer war sehr nett und geduldig, das hat mir gefallen. Nicht so gut war, dass der Kurs sehr voll war. Ich finde, du solltest den Kochkurs machen. Kochen ist praktisch, und am Ende isst man zusammen. So lernst du auch neue Leute kennen.\nViele Grüße",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 400,
+   "card": {
+    "situation": "Your friend Paulo writes you an email.",
+    "action": "Write an email to Paulo in German. Write about 80 words.",
+    "german": "Ich möchte im Herbst einen Kurs an der Volkshochschule machen, vielleicht Kochen oder Fotografieren. Du hast doch letztes Jahr dort einen Kurs gemacht. Wie war er? Was hat dir gefallen? Und welchen Kurs soll ich machen?",
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Describe your course: what you learned and when it took place.",
+    "Say what you liked, and what you did not like.",
+    "Suggest a course for Paulo and say why."
+   ],
+   "point_checks": [
+    "Counts if the email says what the course taught and when it was.",
+    "Counts if the email names one thing the writer liked and one thing they did not like.",
+    "Counts if the email suggests a course and gives a reason."
+   ],
+   "scoring_parts": [],
+   "speak_seconds": null,
+   "words_target": 80,
+   "rubric_examples": null,
+   "point_examples": null,
+   "clarity_check": "",
+   "cheat_check": "",
+   "notes": "Other topic (adult-education course) than the item (time abroad, applying to study). ≈ 75 words; shows that one or two sentences per point are enough.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [],
+   "example_label": "Example answer: write your answer like this.",
+   "example_ticks": [
+    "✓ einen Kurs „Gitarre für Anfänger“ gemacht, immer am Dienstagabend. Wir haben einfache Lieder gelernt.",
+    "✓ Der Lehrer war sehr nett … das hat mir gefallen. Nicht so gut war, dass der Kurs sehr voll war.",
+    "✓ du solltest den Kochkurs machen. Kochen ist praktisch …"
+   ],
+   "people": [
+    "Paulo: friend on the card"
+   ]
+  },
+  {
+   "id": "example-12B",
+   "version": 1,
+   "lesson": null,
+   "part": "B",
+   "fs": null,
+   "fs_note": "",
+   "response": "written_reply",
+   "material": null,
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the message and the card. Write your answer in German.",
+   "answer": "Geht doch ins Restaurant „Am See“ in der Altstadt! Dort gibt es sehr gute Fischgerichte, und man kann draußen sitzen.",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 120,
+   "card": {
+    "situation": "Your colleague Ines writes you a message.",
+    "action": "Write a reply to Ines in German. Two or three sentences.",
+    "german": "Ich gehe am Samstag mit meinen Eltern essen. Kennst du ein gutes Restaurant?",
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Recommend a restaurant.",
+    "Say what you like there."
+   ],
+   "point_checks": [
+    "Counts if the reply names a restaurant or a kind of restaurant.",
+    "Counts if the reply says one thing the writer likes there."
+   ],
+   "scoring_parts": [],
+   "speak_seconds": null,
+   "words_target": null,
+   "rubric_examples": null,
+   "point_examples": null,
+   "clarity_check": "",
+   "cheat_check": "",
+   "notes": "Other topic (eating out) than the item (buying shoes online).",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [],
+   "example_label": "Example answer: write your answer like this.",
+   "example_ticks": [
+    "✓ Geht doch ins Restaurant „Am See“ in der Altstadt!",
+    "✓ Dort gibt es sehr gute Fischgerichte, und man kann draußen sitzen."
+   ],
+   "people": [
+    "Ines: colleague on the card"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "2091X-a",
+   "version": 1,
+   "lesson": "2091X",
+   "part": "A",
+   "fs": "ko_schr",
+   "fs_note": "",
+   "response": "written_reply",
+   "material": null,
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the message and the card. Write your answer in German.",
+   "answer": "Lieber Daniel,\ntoll, dass du in Deutschland studieren willst! Ich habe zwei Jahre in Madrid gelebt und dort in einem Hotel gearbeitet. Am Anfang war es schwierig, eine Wohnung zu finden, und ich kannte niemanden. Mein Tipp: Such früh ein WG-Zimmer und geh zu Treffen für Studenten, da lernst du schnell Leute kennen. Für die Bewerbung brauchst du dein Schulzeugnis und ein Sprachzertifikat, meistens B2 oder C1. Viel Erfolg!\nLiebe Grüße",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 400,
+   "card": {
+    "situation": "Your friend Daniel writes you an email.",
+    "action": "Write an email to Daniel in German. Write about 80 words.",
+    "german": "Ich möchte nächstes Jahr in Deutschland studieren. Du hast doch schon im Ausland gelebt. Wie war das? Was war am Anfang schwierig? Und weißt du, was man für die Bewerbung braucht?",
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Describe your time abroad: where you were and what you did there.",
+    "Say what was difficult at the start, and give Daniel one tip.",
+    "Tell Daniel two things he needs for his application."
+   ],
+   "point_checks": [
+    "2 = names a place abroad (a country or city; Germany counts for a learner who lives there now) AND what the writer did there (worked, studied, a language course, au pair, lived with family …). 1 = only one of the two, or hard to understand. 0 = neither. One sentence can be enough, and two points may share a sentence (telc). Under 40 words in total: at most 1 for this point. Copied from Daniel's message = 0.",
+    "2 = names a difficulty at the start (language, flat, offices, friends, weather, food …) AND gives Daniel a tip (Du solltest …, Mein Tipp: …, imperative). 1 = only one of the two, or hard to understand. 0 = neither. One sentence can be enough, and two points may share a sentence (telc). Under 40 words in total: at most 1 for this point. Copied from Daniel's message = 0.",
+    "2 = names two different things needed for applying to study (school certificate, language certificate, CV, letter of motivation, visa, an application on the university website or uni-assist, a deadline …); facts are not checked. 1 = only one thing, or only something vague (\"viele Dokumente\"). 0 = nothing needed for the application. One sentence can be enough, and two points may share a sentence (telc). Under 40 words in total: at most 1 for this point. Copied from Daniel's message = 0."
+   ],
+   "scoring_parts": [
+    {
+     "point": 1,
+     "lesson": "2091X",
+     "fs": "ko_schr",
+     "points": 2
+    },
+    {
+     "point": 2,
+     "lesson": "2101X",
+     "fs": "ko_schr",
+     "points": 2
+    },
+    {
+     "point": 3,
+     "lesson": "3062X",
+     "fs": "ko_schr",
+     "points": 2
+    }
+   ],
+   "speak_seconds": null,
+   "words_target": 80,
+   "rubric_examples": {
+    "6": {
+     "answer": "Lieber Daniel,\ntoll, dass du in Deutschland studieren willst! Ich habe zwei Jahre in Madrid gelebt und dort in einem Hotel gearbeitet. Am Anfang war es schwierig, eine Wohnung zu finden, und ich kannte niemanden. Mein Tipp: Such früh ein WG-Zimmer und geh zu Treffen für Studenten, da lernst du schnell Leute kennen. Für die Bewerbung brauchst du dein Schulzeugnis und ein Sprachzertifikat, meistens B2 oder C1. Viel Erfolg!\nLiebe Grüße",
+     "why": "Point 1: Madrid + Hotel gearbeitet = 2. Point 2: difficulty (Wohnung, niemanden gekannt) + tip (WG-Zimmer, Treffen) = 2. Point 3: Schulzeugnis + Sprachzertifikat = 2. ≈ 80 words. 6."
+    },
+    "3": {
+     "answer": "Hallo Daniel, ich war ein Jahr als Au-pair in Kanada. Am Anfang war die Sprache schwer. Lern vorher viel! Für die Bewerbung brauchst du ein Zeugnis und ein Sprachzertifikat. Tschüss",
+     "why": "All three points done, but only ≈ 30 words (under 40): at most 1 per point. 1 + 1 + 1 = 3."
+    },
+    "0": {
+     "answer": "Hallo Daniel, du möchtest nächstes Jahr in Deutschland studieren. Wie war das? Was war am Anfang schwierig? Ich weiß es nicht. Viele Grüße",
+     "why": "Copies Daniel's message and adds nothing for any point. 0."
+    }
+   },
+   "point_examples": [
+    {
+     "2": {
+      "answer": "Ich habe ein Jahr in Dubai gelebt und dort in einem Restaurant gearbeitet.",
+      "why": "Place (Dubai) and what (Restaurant gearbeitet)."
+     },
+     "1": {
+      "answer": "Ich war schon mal in Dubai. Es war sehr schön.",
+      "why": "Place only; nothing about what the writer did."
+     },
+     "0": {
+      "answer": "Das Leben im Ausland ist interessant.",
+      "why": "No place, no activity."
+     }
+    },
+    {
+     "2": {
+      "answer": "Am Anfang war die Wohnungssuche schwierig. Mein Tipp: Such schon von zu Hause eine Wohnung im Internet.",
+      "why": "Difficulty (Wohnungssuche) and a tip."
+     },
+     "1": {
+      "answer": "Am Anfang hatte ich keine Freunde, das war schwer.",
+      "why": "Difficulty without a tip."
+     },
+     "0": {
+      "answer": "Mein Studium war toll.",
+      "why": "No difficulty, no tip."
+     }
+    },
+    {
+     "2": {
+      "answer": "Du brauchst ein Sprachzertifikat und dein Schulzeugnis.",
+      "why": "Two things needed."
+     },
+     "1": {
+      "answer": "Du brauchst ein Sprachzertifikat.",
+      "why": "Only one thing."
+     },
+     "0": {
+      "answer": "Ich weiß es nicht. Frag doch die Uni.",
+      "why": "Nothing needed for the application named."
+     }
+    }
+   ],
+   "clarity_check": "The card names Daniel and the action (\"Write an email to Daniel … about 80 words\"); three verb-first checklist lines match his three questions; example-12A shows a solved email with a tick per point.",
+   "cheat_check": "A chatbot can write this email, but personal content (own stay abroad) and retyping ≈ 80 words in about 7 minutes give little advantage over the learner's own email; the brief accepts the risk (Schreiben = medium).",
+   "notes": "Merged item: point 1 = 2091X, point 2 = 2101X, point 3 = 3062X (2 points each, 2/1/0). Points 1 and 2 as drafted (verb first; \"Tell him about\" → \"Describe\"). Point 3 changed from \"Tell him what he needs (for example documents, language certificate, deadline)\" to \"Tell Daniel two things he needs\": a number gives raters a clear 2/1 line, and the English examples in brackets would hand over the content. Time 400 s (research §2); with the card 520 s ≤ 540 s. Learners who live in Germany now can write about Germany as \"abroad\".",
+   "change_log": [],
+   "open_questions": [
+    "Names on Sprechen 2 and Schreiben cards (Daniel, Aylin, Paulo, Ines) sit in card.situation and card.german, not in a material's people list, so validate.py's test-wide name check does not see them. All are from the W1 pool; confirm that is enough, or should these messages also be materials?"
+   ],
+   "course_team_questions": [
+    "Is \"Sprachzertifikat\" (and \"Schulzeugnis\") taught in B1.3 Kap. 6 (3062X)?",
+    "Does 2091X (B1.2 Kap. 9) teach the vocabulary for kinds of stays abroad (Au-pair, Auslandssemester, Work and Travel)?"
+   ],
+   "people": [
+    "Daniel: friend on the card"
+   ]
+  },
+  {
+   "id": "1074X-a",
+   "version": 1,
+   "lesson": "1074X",
+   "part": "B",
+   "fs": "ko_schr",
+   "fs_note": "",
+   "response": "written_reply",
+   "material": null,
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the message and the card. Write your answer in German.",
+   "answer": "Ich kaufe Schuhe lieber im Geschäft, weil ich sie anprobieren will. Online bekommt man oft die falsche Größe, und das Zurückschicken kostet Zeit.",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 120,
+   "card": {
+    "situation": "Your friend Aylin writes you a message.",
+    "action": "Write a reply to Aylin in German. Two or three sentences.",
+    "german": "Ich brauche neue Arbeitsschuhe. Bestellst du so etwas online oder kaufst du lieber im Geschäft?",
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Say how you would buy the shoes, and why.",
+    "Say one disadvantage of buying online."
+   ],
+   "point_checks": [
+    "Counts if the reply says where or how the writer would buy them (online, in a shop, at a market …) AND gives a reason. Grammar and spelling don't count.",
+    "Counts if the reply names one disadvantage of buying online (can't try them on, wrong size, sending back is work, delivery takes time, shipping costs …). One sentence may cover both points (\"Im Geschäft, weil man online nichts anprobieren kann.\" = 2)."
+   ],
+   "scoring_parts": [
+    {
+     "point": 1,
+     "lesson": "1074X",
+     "fs": "ko_schr",
+     "points": 1
+    },
+    {
+     "point": 2,
+     "lesson": "1074X",
+     "fs": "ko_schr",
+     "points": 1
+    }
+   ],
+   "speak_seconds": null,
+   "words_target": null,
+   "rubric_examples": {
+    "2": {
+     "answer": "Ich kaufe Schuhe lieber im Geschäft, weil ich sie anprobieren will. Online bekommt man oft die falsche Größe, und das Zurückschicken kostet Zeit.",
+     "why": "How + why (im Geschäft, anprobieren) and a disadvantage of online (falsche Größe, Zurückschicken). 2."
+    },
+    "1": {
+     "answer": "Ich bestelle alles online, weil es schnell und billig ist.",
+     "why": "How + why done; no disadvantage of buying online. 1."
+    },
+    "0": {
+     "answer": "Ich brauche auch neue Schuhe. Welche Farbe magst du?",
+     "why": "Doesn't say how they would buy, no disadvantage. 0."
+    }
+   },
+   "point_examples": null,
+   "clarity_check": "The card names Aylin, the action and the length (\"Two or three sentences\"); two verb-first checklist lines; example-12B shows a solved two-sentence reply.",
+   "cheat_check": "Short personal reply: a chatbot gains little over two or three own sentences in two minutes.",
+   "notes": "Draft point 2 \"Say one advantage or one disadvantage\" changed to \"Say one disadvantage of buying online\" (rule 15: no alternatives; research §2). Point 1 \"how you would buy them\" → \"the shoes\" for clarity. Time 120 s.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Is \"Arbeitsschuhe\" fine for B1.1 Kap. 7, or should the message say \"neue Schuhe für die Arbeit\"?"
+   ],
+   "people": [
+    "Aylin: friend on the card"
+   ]
+  }
+ ]
+}

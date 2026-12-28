@@ -1,0 +1,291 @@
+{
+ "section": 4,
+ "rounds": [
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "example-4",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Solved example, same layout; only 'ohne Zucker' fits.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": null,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": null,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1012G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Past event + present tense leaves only Seitdem; Damals and Vorher clash with 'arbeite'. Options vary temporal adverbs, as the lesson says.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1022G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Unreal 'wenn ich … hätte' needs könnte; kann and konnte are indicative and wrong here. Options vary the mood/tense of the modal, which is the lesson (forming Konjunktiv II of modals), not a case ending: fits gr_modal.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1032G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "'um … herum' is the only two-part preposition; 'um … entlang' and 'um … aus' are not German. Distractors are second parts of other two-part prepositions.",
+   "fixed_in_version": null,
+   "blind_answer": "c",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1042G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "'etwas Neues' only; endings vary, but the lesson is the nominalised adjective, so rule 12's exception applies.",
+   "fixed_in_version": null,
+   "blind_answer": "c",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1052G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "stattfinden needs a place: drinnen; hinein/herein are directions. Tests wo vs wohin adverbs.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1063G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Plural 'die … möchten, melden' excludes Jemand; 'Dieselben' needs an earlier reference and is senseless here. Demonstrative vs indefinite pronouns, as the objective names.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1072G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "'weder … noch' only; oder and nicht do not pair with weder.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1082G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "'wird wohl kaputt sein' (Futur I as supposition) is the only grammatical choice; ist/hat cannot take the infinitive sein. Tests werden + infinitive.",
+   "fixed_in_version": null,
+   "blind_answer": "c",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1092G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "außerhalb + genitive: des Dorfes; '-es' on the noun rules out dem and das. Case is the lesson goal (gr_kasus).",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1103G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "'keinen Termin zu machen' needs brauchen; müssen and dürfen take no 'zu'. Varies the verb, tests brauchen … zu as the objective says.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1112G-a",
+   "version": 1,
+   "verdict": "fixed by checker",
+   "reason": "Key and distractors fine (wurde = passive past; würde is Konjunktiv II and senseless for an 18th-century fact; hat … von einer Familie gebaut is wrong). Wrong-option reason a was inaccurate: it said 'würde … gebaut' without werden is ungrammatical, but it is a real Konjunktiv II passive form; reason corrected to say it fails on meaning.",
+   "fixed_in_version": 2,
+   "blind_answer": "c",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1123G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "'lässt sich … feststellen' only; kann/wird cannot take reflexive sich with feststellen. Options vary the verb or construction (lassen / können / werden): fits gr_modal and rule 12.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  }
+ ]
+}

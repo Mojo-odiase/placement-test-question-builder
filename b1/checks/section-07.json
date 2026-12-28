@@ -1,0 +1,203 @@
+{
+ "section": 7,
+ "rounds": [
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "example-7",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Solved example on another topic; 'am Samstag' is the only fit.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": null,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": null,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3013G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Partizip I 'singenden Fans'; 'gesungenen Fans' is senseless, 'singen' cannot stand before a noun.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3023G-a",
+   "version": 1,
+   "verdict": "sent back",
+   "reason": "Gap rule: gaps (1) and (2) sit in consecutive sentences with no gap-free sentence between (all other gaps have one). Add a short sentence after gap (1)'s sentence, e.g. 'Die Stimmung war super.' (stay within 150 words). Item itself is fine: only 'ohne' makes sense.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": false,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3033G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Situative verb 'steht' (wo? im Keller, Es = das Rad); 'stellt'/'legt' need object and direction. Autocheck rule-2 flag is a false alarm for a grammar gap.",
+   "fixed_in_version": null,
+   "blind_answer": "c",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3043G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "stellen + auf + accusative: 'auf meinen Schreibtisch'. 'auf meinem Schreibtisch gestellt' is a typical learner error, not a feature of native speech (unlike Perfekt for Plusquamperfekt), so it is a fair wrong option; 'meiner' is the wrong gender. Writer's open question can be closed.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3053G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "schenken + dative person: 'Ich schenke ihm'; 'ihn' and 'er' are wrong.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3063G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Hearsay 'soll … gewesen sein' (reinforced by 'sagen seine Freunde'); 'will' is senseless with 'die Prüfung', 'darf' has no hearsay meaning.",
+   "fixed_in_version": null,
+   "blind_answer": "c",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3083G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "nachdenken über + correlate 'darüber'; 'davon' is the wrong preposition, 'worüber' is ungrammatical with the woher-clause.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3102G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "'miteinander sprechen'; 'aufeinander'/'auseinander gesprochen' are senseless.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  }
+ ]
+}

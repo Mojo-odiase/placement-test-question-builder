@@ -1,0 +1,343 @@
+{
+  "section": 6,
+  "format": "Six short texts (notice, email, ads, web texts), one 3-option question per text",
+  "format_reason": "As suggested (4–6 short texts, 3 options). Six texts of about 55–65 words, one question each, so every text belongs to one lesson and the total reading load stays near 360 words (brief-check W4 note).",
+  "section_instruction": "Read the text. Choose a, b or c.",
+  "rules": "You have 6 minutes. There are 6 short texts and 6 questions. Each text has one question.",
+  "parts": null,
+  "materials": [
+    {
+      "id": "S06-EX",
+      "kind": "text",
+      "situation": "Aushang in der Stadtbibliothek",
+      "content": "Liebe Leserinnen und Leser,\nvom 3. bis 7. Juni ist die Bibliothek wegen Bauarbeiten geschlossen. In dieser Zeit können Sie keine Bücher ausleihen. Sie können Ihre Bücher aber in den Kasten neben dem Eingang werfen. Ab dem 10. Juni sind wir wieder für Sie da.\nIhr Bibliotheksteam",
+      "people": []
+    },
+    {
+      "id": "S06-M1",
+      "kind": "text",
+      "situation": "E-Mail an die Personalabteilung",
+      "content": "Sehr geehrter Herr Schulte,\nvielen Dank für den Arbeitsvertrag. Mit dem Gehalt und dem Urlaub bin ich einverstanden. Im Vertrag steht aber, dass ich jeden Tag im Büro arbeite. Im Gespräch hatten wir vereinbart, dass ich zwei Tage pro Woche zu Hause arbeiten kann. Könnten Sie das bitte noch in den Vertrag schreiben? Dann schicke ich ihn gern unterschrieben zurück.\nMit freundlichen Grüßen\nRania Chraibi",
+      "people": [
+        "Rania Chraibi: writes the email, new employee",
+        "Herr Schulte: HR, receives the email"
+      ]
+    },
+    {
+      "id": "S06-M2",
+      "kind": "text",
+      "situation": "Aushang im Supermarkt",
+      "content": "Ich arbeite ab März für meine Firma in Wien und komme Ende August zurück. In dieser Zeit kann jemand in meiner Wohnung in der Altstadt wohnen. Sie hat zwei Zimmer, eine Küche und ein Bad. Alle Möbel bleiben da. Die Miete beträgt 650 € im Monat, mit Strom und Internet. Haben Sie Interesse? Dann rufen Sie mich an: 0157 3348 2190.\nKavya Rao",
+      "people": [
+        "Kavya Rao: offers her flat"
+      ]
+    },
+    {
+      "id": "S06-M3",
+      "kind": "text",
+      "situation": "Aus einer Zeitung in Bremen",
+      "content": "Das Café „Mokka“ in Bremen hatte lange vor allem ältere Gäste. Jetzt möchte die Chefin auch Studenten erreichen. Anzeigen in der Zeitung haben dabei wenig gebracht. Seit Oktober gibt es deshalb eine neue Aktion: Wer ein Foto vom Café in den sozialen Medien zeigt, bekommt den nächsten Kaffee gratis. Mit Studentenausweis kostet ein Stück Kuchen außerdem nur 2 Euro.",
+      "people": []
+    },
+    {
+      "id": "S06-M4",
+      "kind": "text",
+      "situation": "Tipps auf einem Jobportal",
+      "content": "Ihr Lebenslauf sollte höchstens zwei Seiten lang sein. Beginnen Sie mit Ihrer aktuellen Stelle und gehen Sie dann zurück. Ihre Sprachkenntnisse gehören immer dazu, auch wenn Sie eine Sprache nur ein bisschen sprechen. Hobbys schreiben Sie nur dazu, wenn sie zur Stelle passen, zum Beispiel Fußball im Verein für eine Stelle in einem Sportgeschäft. Am Ende stehen Ort, Datum und Unterschrift.",
+      "people": []
+    },
+    {
+      "id": "S06-M5",
+      "kind": "text",
+      "situation": "Informationen für Eltern auf der Internetseite einer Stadt",
+      "content": "Mit etwa sechs Jahren kommen Kinder in Deutschland in die Grundschule. In fast allen Bundesländern dauert sie vier Jahre. Danach gehen die Kinder auf eine andere Schule, zum Beispiel auf das Gymnasium oder die Realschule. Am Ende der Grundschule sagen die Lehrerinnen und Lehrer, welche Schule am besten passt. Meistens entscheiden aber die Eltern.",
+      "people": []
+    },
+    {
+      "id": "S06-M6",
+      "kind": "text",
+      "situation": "Aus einem Blog",
+      "content": "Im Sommer habe ich drei Monate ein Praktikum in einem Hotel in Lissabon gemacht. Lohn bekam ich vom Hotel nicht, nur ein kostenloses Mittagessen. Meine Eltern wollten mir Geld geben, aber das war nicht nötig: Meine Uni hat mir jeden Monat 450 Euro für die Miete gezahlt. Ich habe viel gelernt und würde es sofort wieder machen.\nLeonie Hoffmann",
+      "people": [
+        "Leonie Hoffmann: writes the blog post, did the internship"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "example-6",
+      "example_label": "Example answer: choose your answers like this.",
+      "version": 1,
+      "lesson": null,
+      "part": null,
+      "fs": null,
+      "fs_note": "",
+      "response": "mc",
+      "material": "S06-EX",
+      "paragraph": null,
+      "question": "Was kann man in der Woche der Bauarbeiten machen?",
+      "options": {
+        "a": "neue Bücher ausleihen",
+        "b": "Bücher zurückgeben",
+        "c": "in der Bibliothek lernen"
+      },
+      "tokens": null,
+      "instruction": "Read the text. Choose a, b or c.",
+      "answer": "b",
+      "wrong_options": {
+        "a": "No lending while the library is closed.",
+        "c": "The library is closed."
+      },
+      "wrong_option_sources": {
+        "a": "text",
+        "c": "text"
+      },
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 40,
+      "clarity_check": "Same layout as the items; answer b is shown as chosen.",
+      "cheat_check": "",
+      "notes": "Other topic (library notice). Shows the paraphrase pattern: „in den Kasten werfen“ → „zurückgeben“.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": []
+    }
+  ],
+  "items": [
+    {
+      "id": "1013X-a",
+      "version": 1,
+      "lesson": "1013X",
+      "part": null,
+      "fs": "le_glob",
+      "fs_note": "",
+      "response": "mc",
+      "material": "S06-M1",
+      "paragraph": null,
+      "question": "Was möchte Frau Chraibi?",
+      "options": {
+        "a": "ein höheres Gehalt und mehr Urlaub",
+        "b": "jeden Tag im Büro arbeiten",
+        "c": "eine Änderung im Vertrag, bevor sie unterschreibt"
+      },
+      "tokens": null,
+      "instruction": "Read the text. Choose a, b or c.",
+      "answer": "c",
+      "wrong_options": {
+        "a": "She says she agrees with the salary and the holidays („einverstanden“).",
+        "b": "That is what the contract says now and what she wants changed: the talk agreed two days at home."
+      },
+      "wrong_option_sources": {
+        "a": "text",
+        "b": "text"
+      },
+      "global_evidence": "The purpose of the whole email: she accepts salary and holidays (s. 2), points to a clause (s. 3), recalls a different agreement (s. 4), asks to add it (s. 5, „das“ refers back to s. 4) and will sign only then (s. 6). No sentence says „Änderung“ or „bevor sie unterschreibt“; the request in s. 5 is only understandable with s. 3–4, and the condition with s. 6.",
+      "lesson_words": [],
+      "time": 52,
+      "clarity_check": "One plain question on a short email; the options are what she might want, and only the whole email decides.",
+      "cheat_check": "A translator solves it, but reading the translation of a 60-word email and three options takes most of the ~50 s; the key paraphrases („Änderung“, „bevor sie unterschreibt“), so scanning for words does not help.",
+      "notes": "Contract negotiation (lesson 1013X): accepting some terms, renegotiating one before signing. Distractor b copies a text phrase on purpose (the clause she wants removed).",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Is „Arbeitsvertrag … unterschrieben zurückschicken“ and „vereinbaren“ taught in B1.1 Kap. 1 (1013X)?"
+      ]
+    },
+    {
+      "id": "1102X-a",
+      "version": 1,
+      "lesson": "1102X",
+      "part": null,
+      "fs": "le_glob",
+      "fs_note": "",
+      "response": "mc",
+      "material": "S06-M2",
+      "paragraph": null,
+      "question": "Was bietet Kavya Rao an?",
+      "options": {
+        "a": "eine Wohnung mit Möbeln für ein halbes Jahr",
+        "b": "eine Wohnung in Wien, solange sie dort arbeitet",
+        "c": "ein Zimmer in der Wohnung, in der sie selbst wohnt"
+      },
+      "tokens": null,
+      "instruction": "Read the text. Choose a, b or c.",
+      "answer": "a",
+      "wrong_options": {
+        "b": "Wien is where she goes to work; the flat she offers is in the Altstadt of her own town.",
+        "c": "She offers the whole flat (two rooms, kitchen, bath) while she is away, so she does not live there in that time."
+      },
+      "wrong_option_sources": {
+        "b": "text",
+        "c": "text"
+      },
+      "global_evidence": "What kind of offer this is comes from three places: s. 1 gives the time (from March to the end of August = six months, she comes back), s. 2 says someone can live in her flat during that time, s. 4 says all furniture stays. No single sentence names a furnished flat for half a year; „halbes Jahr“ and „mit Möbeln“ are never in the text.",
+      "lesson_words": [],
+      "time": 52,
+      "clarity_check": "„Was bietet … an?“ is the standard ad question; the three options are three kinds of rental offer.",
+      "cheat_check": "A translation must be read in full and the six months worked out from „ab März … Ende August“; the key shares no phrase with the text, so word search fails. Small gain in ~50 s.",
+      "notes": "Renting a flat (1102X): collecting information from a sublet notice (period, furniture, rent). Inference fully stated: March to end of August is six months, and she says she comes back.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Is the sublet situation (Zwischenmiete, „Möbel bleiben da“) part of B1.1 Kap. 10 (1102X)?"
+      ]
+    },
+    {
+      "id": "2023R-a",
+      "version": 1,
+      "lesson": "2023R",
+      "part": null,
+      "fs": "le_det",
+      "fs_note": "",
+      "response": "mc",
+      "material": "S06-M3",
+      "paragraph": null,
+      "question": "Wann muss ein Gast für ein Getränk nichts bezahlen?",
+      "options": {
+        "a": "wenn er seinen Studentenausweis zeigt",
+        "b": "wenn er ein Bild vom Café online teilt",
+        "c": "wenn er eine Anzeige aus der Zeitung mitbringt"
+      },
+      "tokens": null,
+      "instruction": "Read the text. Choose a, b or c.",
+      "answer": "b",
+      "wrong_options": {
+        "a": "The student card gives cheaper cake (2 euros), not a free drink.",
+        "c": "Newspaper ads are the old strategy that did not work; nothing is said about bringing an ad."
+      },
+      "wrong_option_sources": {
+        "a": "text",
+        "c": "text"
+      },
+      "global_evidence": "",
+      "lesson_words": [
+        "Bremen",
+        "Mokka"
+      ],
+      "time": 50,
+      "clarity_check": "One condition (when is a drink free?) with the condition inside the question; options are three conditions.",
+      "cheat_check": "Paraphrase on both sides (Getränk/Kaffee, nichts bezahlen/gratis, Bild online teilen/Foto in den sozialen Medien zeigen); a has „zeigt“ from the key sentence, so word matching misleads. Translator help costs most of the time.",
+      "notes": "Marketing strategy (2023R): target group (students), channel switch from newspaper ads to social media, incentive. One fact: the condition for the free coffee. lesson_words: proper names only (town, café name).",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": []
+    },
+    {
+      "id": "3091R-a",
+      "version": 1,
+      "lesson": "3091R",
+      "part": null,
+      "fs": "le_det",
+      "fs_note": "",
+      "response": "mc",
+      "material": "S06-M4",
+      "paragraph": null,
+      "question": "Was gehört nur manchmal in einen Lebenslauf?",
+      "options": {
+        "a": "die Sprachen, die man spricht",
+        "b": "die Arbeit, die man im Moment hat",
+        "c": "was man in der Freizeit gern macht"
+      },
+      "tokens": null,
+      "instruction": "Read the text. Choose a, b or c.",
+      "answer": "c",
+      "wrong_options": {
+        "a": "Language skills always belong in it („gehören immer dazu“), even basic ones.",
+        "b": "The CV starts with the current job, so it is always there."
+      },
+      "wrong_option_sources": {
+        "a": "text",
+        "b": "text"
+      },
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 50,
+      "clarity_check": "Plain question with its condition („nur manchmal“); the three options are three parts of a CV, all named in the text.",
+      "cheat_check": "Needs the contrast „immer“ vs. „nur …, wenn sie zur Stelle passen“; „nur ein bisschen“ in the language sentence is a trap for word matching. Hobbys → „Freizeit“ is a paraphrase.",
+      "notes": "CV writing (3091R): what goes into a CV and when. One fact: the condition for hobbies.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": []
+    },
+    {
+      "id": "3051R-a",
+      "version": 1,
+      "lesson": "3051R",
+      "part": null,
+      "fs": "le_det",
+      "fs_note": "",
+      "response": "mc",
+      "material": "S06-M5",
+      "paragraph": null,
+      "question": "Wer wählt normalerweise die Schule nach der Grundschule aus?",
+      "options": {
+        "a": "die Eltern",
+        "b": "die Lehrerinnen und Lehrer",
+        "c": "die Kinder selbst"
+      },
+      "tokens": null,
+      "instruction": "Read the text. Choose a, b or c.",
+      "answer": "a",
+      "wrong_options": {
+        "b": "The teachers only say which school fits (a recommendation); „aber“ in the last sentence says the parents decide.",
+        "c": "The children change school, but the text never says they decide."
+      },
+      "wrong_option_sources": {
+        "b": "text",
+        "c": "text"
+      },
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 48,
+      "clarity_check": "One plain who-question; „normalerweise“ carries the text's „meistens“.",
+      "cheat_check": "Answer words are short and in the text, but so are b and c; the item turns on recommend vs. decide („sagen, welche Schule passt“ vs. „entscheiden … aber“), which a quick scan misses.",
+      "notes": "German school system (3051R): transition after Grundschule. Fact check: in most Länder the teachers' recommendation is not binding and parents decide (✅ general knowledge of the system; binding in a minority of Länder, hence „meistens“/„normalerweise“). Options are short on purpose; all three are plausible without the text, because school-choice rules differ widely between the learners' countries.",
+      "change_log": [],
+      "open_questions": [
+        "Learners who know the German system could answer from world knowledge. Accepted: knowing this is the lesson's content, and b is equally plausible to outsiders."
+      ],
+      "course_team_questions": [
+        "Does 3051R cover the Übergang nach der Grundschule (Empfehlung der Lehrer, Entscheidung der Eltern)?"
+      ]
+    },
+    {
+      "id": "2092R-a",
+      "version": 1,
+      "lesson": "2092R",
+      "part": null,
+      "fs": "le_det",
+      "fs_note": "",
+      "response": "mc",
+      "material": "S06-M6",
+      "paragraph": null,
+      "question": "Woher hatte Leonie Hoffmann das Geld für ihr Zimmer?",
+      "options": {
+        "a": "vom Hotel, in dem sie gearbeitet hat",
+        "b": "von ihrer Hochschule",
+        "c": "von ihren Eltern"
+      },
+      "tokens": null,
+      "instruction": "Read the text. Choose a, b or c.",
+      "answer": "b",
+      "wrong_options": {
+        "a": "The hotel paid no wage, only free lunch.",
+        "c": "Her parents wanted to give money, but it was not necessary."
+      },
+      "wrong_option_sources": {
+        "a": "text",
+        "c": "text"
+      },
+      "global_evidence": "",
+      "lesson_words": [
+        "Lissabon"
+      ],
+      "time": 48,
+      "clarity_check": "One plain question (where the money for the room came from); three possible sources, all named in the text.",
+      "cheat_check": "Paraphrases: Zimmer/Miete, Hochschule/Uni; both wrong options sit next to the key in the text („wollten … aber nicht nötig“, „Lohn … nicht“). Little gain from a translator in the time.",
+      "notes": "Internship abroad (2092R): money and conditions of an unpaid internship. One fact: who paid the rent. lesson_words: proper name only (city).",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": []
+    }
+  ]
+}

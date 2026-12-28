@@ -1,0 +1,488 @@
+{
+ "section": 4,
+ "format": "Sentence with one gap, 3 options",
+ "format_reason": "As suggested (the gap option). All 12 items use the same format, so the section works the same way throughout; no word-order items.",
+ "section_instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+ "rules": "You have 5 minutes. There are 12 sentences. Each sentence has one gap. Choose one answer for each gap.",
+ "parts": null,
+ "materials": [],
+ "examples": [
+  {
+   "id": "example-4",
+   "version": 1,
+   "lesson": null,
+   "part": null,
+   "fs": null,
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Ich trinke meinen Kaffee immer ___ Zucker.",
+   "options": {
+    "a": "gegen",
+    "b": "ohne",
+    "c": "durch"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "b",
+   "wrong_options": {
+    "a": "\"gegen Zucker\" does not fit.",
+    "c": "\"durch Zucker\" does not fit."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 15,
+   "clarity_check": "Solved example in the same layout as the items; the chosen answer is marked.",
+   "cheat_check": "Unscored.",
+   "notes": "",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [],
+   "example_label": "Example answer: choose your answers like this."
+  }
+ ],
+ "items": [
+  {
+   "id": "1012G-a",
+   "version": 1,
+   "lesson": "1012G",
+   "part": null,
+   "fs": "gr_satz",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Ich habe 2019 meine Ausbildung abgeschlossen. ___ arbeite ich als Köchin.",
+   "options": {
+    "a": "Seitdem",
+    "b": "Damals",
+    "c": "Vorher"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "a",
+   "wrong_options": {
+    "b": "\"damals\" points to a time in the past, but \"arbeite\" is present tense; it does not fit.",
+    "c": "\"vorher\" means before 2019, but \"arbeite\" is present tense; senseless."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 22,
+   "clarity_check": "Two short sentences, one gap at the start of the second; three time words.",
+   "cheat_check": "A chatbot answers a one-sentence gap from a photo; at ~22 s per item there is little time to do it for many items. Risk accepted by the brief (text section).",
+   "notes": "Tests the meaning of temporal adverbs (time relation to the first sentence) and their position (adverb in position 1, verb second).",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Are 'seitdem', 'damals' and 'vorher' among the Temporaladverbien taught in B1.1 Kap. 1 (1012G)?"
+   ]
+  },
+  {
+   "id": "1022G-a",
+   "version": 1,
+   "lesson": "1022G",
+   "part": null,
+   "fs": "gr_modal",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Wenn ich mehr Zeit hätte, ___ ich abends einen Computerkurs besuchen.",
+   "options": {
+    "a": "kann",
+    "b": "könnte",
+    "c": "konnte"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "b",
+   "wrong_options": {
+    "a": "Indicative present after an unreal \"wenn ich … hätte\" clause; the main clause needs Konjunktiv II.",
+    "c": "Indicative past (\"was able to\") does not fit an unreal present condition."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 22,
+   "clarity_check": "One sentence, one gap; three forms of the same verb.",
+   "cheat_check": "A chatbot answers a one-sentence gap from a photo; at ~22 s per item there is little time to do it for many items. Risk accepted by the brief (text section).",
+   "notes": "The lesson is forming the Konjunktiv II of modals, so the options vary the form (Konjunktiv II vs indicative present and past), not a case ending (rule 12). Present-time Konjunktiv II only, as agreed in brief-check §4; W3's 2042G takes the past ('hätte … müssen'). Avoided other modals in Konjunktiv II ('sollte', 'müsste'), which could make sense.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Is the unreal 'wenn'-clause (wenn ich … hätte, könnte ich …) used with the Konjunktiv II of modals in B1.1 Kap. 2 (1022G)?"
+   ]
+  },
+  {
+   "id": "1032G-a",
+   "version": 1,
+   "lesson": "1032G",
+   "part": null,
+   "fs": "gr_kasus",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Um den ganzen See ___ hat die Stadt neue Bäume gepflanzt.",
+   "options": {
+    "a": "entlang",
+    "b": "aus",
+    "c": "herum"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "c",
+   "wrong_options": {
+    "a": "\"entlang\" goes with \"an … entlang\" or \"den See entlang\", not with \"um\".",
+    "b": "\"aus\" goes with \"von … aus\", not with \"um\"."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [
+    "herum"
+   ],
+   "time": 21,
+   "clarity_check": "One sentence, one gap; the first part of the two-part preposition is given.",
+   "cheat_check": "A chatbot answers a one-sentence gap from a photo; at ~22 s per item there is little time to do it for many items. Risk accepted by the brief (text section).",
+   "notes": "Two-part preposition um … herum; the wrong options are second parts of other two-part prepositions (an … entlang, von … aus). Environment setting.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Is 'um … herum' taught among the zweiteilige Präpositionen in B1.1 Kap. 3 (1032G)?"
+   ]
+  },
+  {
+   "id": "1042G-a",
+   "version": 1,
+   "lesson": "1042G",
+   "part": null,
+   "fs": "gr_art",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Für die Umwelt möchte ich dieses Jahr etwas ___ ausprobieren.",
+   "options": {
+    "a": "Neue",
+    "b": "Neuen",
+    "c": "Neues"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "c",
+   "wrong_options": {
+    "a": "After \"etwas\" the adjective used as a noun ends in -es: \"etwas Neue\" is wrong.",
+    "b": "After \"etwas\" the adjective used as a noun ends in -es: \"etwas Neuen\" is wrong."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 20,
+   "clarity_check": "One sentence, one gap; three forms of one word.",
+   "cheat_check": "A chatbot answers a one-sentence gap from a photo; at ~22 s per item there is little time to do it for many items. Risk accepted by the brief (text section).",
+   "notes": "The lesson is adjectives used as nouns, so the options vary the ending of the nominalised adjective; that is the lesson goal (rule 12 exception).",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": []
+  },
+  {
+   "id": "1052G-a",
+   "version": 1,
+   "lesson": "1052G",
+   "part": null,
+   "fs": "gr_kasus",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Bei Regen findet der Sprachkurs nicht im Park statt, sondern ___.",
+   "options": {
+    "a": "drinnen",
+    "b": "hinein",
+    "c": "herein"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "a",
+   "wrong_options": {
+    "b": "\"hinein\" says where to (a direction); \"stattfinden\" needs a place (where).",
+    "c": "\"herein\" says where to (a direction, towards the speaker); \"stattfinden\" needs a place (where)."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 21,
+   "clarity_check": "One sentence, one gap; three place words.",
+   "cheat_check": "A chatbot answers a one-sentence gap from a photo; at ~22 s per item there is little time to do it for many items. Risk accepted by the brief (text section).",
+   "notes": "Tests place (wo?) vs direction (wohin?) adverbs. Avoided hin/her pairs where everyday speech is loose ('rein' for both).",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Are 'drinnen', 'hinein' and 'herein' among the Lokaladverbien taught in B1.1 Kap. 5 (1052G)?"
+   ]
+  },
+  {
+   "id": "1063G-a",
+   "version": 1,
+   "lesson": "1063G",
+   "part": null,
+   "fs": "gr_art",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "___, die beim Fest der Kulturen helfen möchten, melden sich bitte bei Herrn Okafor.",
+   "options": {
+    "a": "Jemand",
+    "b": "Diejenigen",
+    "c": "Dieselben"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "b",
+   "wrong_options": {
+    "a": "\"Jemand\" is singular; it does not fit \"die … möchten\" and \"melden\" (plural).",
+    "c": "\"Dieselben\" means \"the same people\" as before; nobody was mentioned before, so it is senseless."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [
+    "Diejenigen"
+   ],
+   "time": 24,
+   "clarity_check": "One sentence, one gap at the start; three pronouns.",
+   "cheat_check": "A chatbot answers a one-sentence gap from a photo; at ~22 s per item there is little time to do it for many items. Risk accepted by the brief (text section).",
+   "notes": "Demonstrative pronoun with a relative clause (diejenigen, die …) vs another demonstrative (dieselben) and an indefinite pronoun (jemand), as the objective names. Multicultural setting (Fest der Kulturen). Name used: Okafor (W2 pool). Autocheck level flag on the name is a false alarm: the item has no material, so the name is not in a people list; it comes from the W2 pool and is used only here.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Are 'derjenige / diejenigen' and 'derselbe / dieselben' taught in B1.1 Kap. 6 (1063G)?"
+   ],
+   "people": [
+    "Herr Okafor: festival contact"
+   ]
+  },
+  {
+   "id": "1072G-a",
+   "version": 1,
+   "lesson": "1072G",
+   "part": null,
+   "fs": "gr_satz",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Die neue App funktioniert weder auf dem Handy ___ auf dem Laptop.",
+   "options": {
+    "a": "noch",
+    "b": "oder",
+    "c": "nicht"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "a",
+   "wrong_options": {
+    "b": "\"weder\" needs \"noch\"; \"weder … oder\" is wrong.",
+    "c": "\"weder\" needs \"noch\"; \"weder … nicht\" is wrong."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [
+    "App"
+   ],
+   "time": 20,
+   "clarity_check": "One sentence, one gap; three short words.",
+   "cheat_check": "A chatbot answers a one-sentence gap from a photo; at ~22 s per item there is little time to do it for many items. Risk accepted by the brief (text section).",
+   "notes": "Negation word pair weder … noch; internet setting (Kap. 7).",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Is 'weder … noch' taught in B1.1 Kap. 7 (1072G Mehr über die Negation)?"
+   ]
+  },
+  {
+   "id": "1082G-a",
+   "version": 1,
+   "lesson": "1082G",
+   "part": null,
+   "fs": "gr_zeit",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Leni antwortet seit Stunden nicht auf meine Nachrichten. Ihr Handy ___ wohl kaputt sein.",
+   "options": {
+    "a": "ist",
+    "b": "hat",
+    "c": "wird"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "c",
+   "wrong_options": {
+    "a": "\"ist … sein\" is wrong: \"ist\" cannot go with the infinitive \"sein\".",
+    "b": "\"hat … sein\" is wrong: \"hat\" cannot go with the infinitive \"sein\"."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 22,
+   "clarity_check": "Two short sentences, one gap; three short verbs.",
+   "cheat_check": "A chatbot answers a one-sentence gap from a photo; at ~22 s per item there is little time to do it for many items. Risk accepted by the brief (text section).",
+   "notes": "Futur I for a supposition (werden + wohl + infinitive), as agreed in brief-check §4 (1082G = supposition, 1112G = other functions of werden, W3's 2033G = future plans). Avoided modals ('muss … sein') and 'würde', which would also be grammatical. Name used: Leni (W2 pool). Autocheck level flag on the name is a false alarm: the item has no material, so the name is not in a people list; it comes from the W2 pool and is used only here.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [],
+   "people": [
+    "Leni: friend"
+   ]
+  },
+  {
+   "id": "1092G-a",
+   "version": 1,
+   "lesson": "1092G",
+   "part": null,
+   "fs": "gr_kasus",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Das Haus meiner Großeltern liegt etwas außerhalb ___ Dorfes.",
+   "options": {
+    "a": "dem",
+    "b": "des",
+    "c": "das"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "b",
+   "wrong_options": {
+    "a": "\"außerhalb\" takes the genitive; \"dem Dorfes\" is wrong (dative article, genitive noun).",
+    "c": "\"außerhalb\" takes the genitive; \"das Dorfes\" is wrong (nominative/accusative article)."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 20,
+   "clarity_check": "One sentence, one gap; three articles.",
+   "cheat_check": "A chatbot answers a one-sentence gap from a photo; at ~22 s per item there is little time to do it for many items. Risk accepted by the brief (text section).",
+   "notes": "Genitive after a preposition (außerhalb), objective 2. The noun ending '-es' rules out the colloquial dative ('außerhalb dem Dorf'). Varies the case, which is the lesson goal. Rural setting (Kap. 9).",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": []
+  },
+  {
+   "id": "1103G-a",
+   "version": 1,
+   "lesson": "1103G",
+   "part": null,
+   "fs": "gr_satz",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Im Bürgeramt ___ Sie keinen Termin zu machen, Sie können einfach kommen.",
+   "options": {
+    "a": "müssen",
+    "b": "brauchen",
+    "c": "dürfen"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "b",
+   "wrong_options": {
+    "a": "\"müssen\" takes the infinitive without \"zu\": \"müssen … zu machen\" is wrong.",
+    "c": "\"dürfen\" takes the infinitive without \"zu\"; \"dürfen keinen Termin zu machen\" is wrong."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 22,
+   "clarity_check": "One sentence, one gap; three verbs in the same form.",
+   "cheat_check": "A chatbot answers a one-sentence gap from a photo; at ~22 s per item there is little time to do it for many items. Risk accepted by the brief (text section).",
+   "notes": "'nicht/kein … brauchen … zu' vs modals without 'zu', as agreed in brief-check §4 (1103G = brauchen … zu / with or without zu; W3: 2063G zu vs dass, 3023G um/ohne/statt … zu). City-office setting (Kap. 10).",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Is 'Bürgeramt' used in B1.1 Kap. 10 (Großstadt)?"
+   ]
+  },
+  {
+   "id": "1112G-a",
+   "version": 2,
+   "lesson": "1112G",
+   "part": null,
+   "fs": "gr_zeit",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Das Schloss ___ im 18. Jahrhundert von einer reichen Familie gebaut.",
+   "options": {
+    "a": "würde",
+    "b": "hat",
+    "c": "wurde"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "c",
+   "wrong_options": {
+    "a": "\"würde … gebaut\" is the Konjunktiv II passive (something unreal or only possible); a real fact in the 18th century needs the past passive \"wurde … gebaut\".",
+    "b": "\"hat … gebaut\" would mean the castle built something; with \"von einer reichen Familie\" it is wrong."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 22,
+   "clarity_check": "One sentence, one gap; three short verbs.",
+   "cheat_check": "A chatbot answers a one-sentence gap from a photo; at ~22 s per item there is little time to do it for many items. Risk accepted by the brief (text section).",
+   "notes": "werden as passive auxiliary vs werden in Konjunktiv II (würde) and vs haben: the functions of werden (objective 2). Kept apart from 1082G (Futur for suppositions). History setting (Kap. 11). The digits '18.' are an ordinal, no level issue.",
+   "change_log": [
+    "v2: wrong-option reason a corrected: \"würde … gebaut\" is a real (Konjunktiv II passive) form; it fails on meaning, not form (checker round 1)"
+   ],
+   "open_questions": [],
+   "course_team_questions": [
+    "Is the passive with 'wurde' among the functions of 'werden' taught in B1.1 Kap. 11 (1112G)?"
+   ]
+  },
+  {
+   "id": "1123G-a",
+   "version": 1,
+   "lesson": "1123G",
+   "part": null,
+   "fs": "gr_modal",
+   "fs_note": "",
+   "response": "mc",
+   "material": null,
+   "paragraph": null,
+   "question": "Das Geburtsjahr der Malerin ___ sich heute nicht mehr genau feststellen.",
+   "options": {
+    "a": "lässt",
+    "b": "kann",
+    "c": "wird"
+   },
+   "tokens": null,
+   "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
+   "answer": "a",
+   "wrong_options": {
+    "b": "\"feststellen\" is not reflexive: \"kann sich … feststellen\" is wrong (correct: \"kann man … feststellen\").",
+    "c": "\"feststellen\" is not reflexive: \"wird sich … feststellen\" is wrong."
+   },
+   "wrong_option_sources": {},
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 23,
+   "clarity_check": "One sentence, one gap; three verbs in the same form.",
+   "cheat_check": "A chatbot answers a one-sentence gap from a photo; at ~22 s per item there is little time to do it for many items. Risk accepted by the brief (text section).",
+   "notes": "'sich lassen + infinitive' (= kann … werden), an advanced use of lassen. Options vary the verb or construction (lassen / können / werden), as the brief's rule 12 example says. Biography setting (Kap. 12).",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Is 'sich … lassen' (= can be done) taught in B1.1 Kap. 12 (1123G Fortgeschrittene Verwendung von 'lassen')?"
+   ]
+  }
+ ]
+}

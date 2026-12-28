@@ -85,6 +85,7 @@ If a section needs other wording, keep it to the same pattern and explain in `fo
   "wrong_options": {"a": "…why wrong…", "c": "…"},
   "wrong_option_sources": {"a": "text", "c": "text"},   // reading/listening: "text" or "none"; at most one "none" (rule 3)
   "global_evidence": "",           // global items: which parts of the text together give the answer, and why no single sentence does
+  "people": [],                    // items WITHOUT a material (gap sentences, cards): every named person, "Name: role" (rule 11)
   "lesson_words": [],              // words the item needs that are outside the Goethe B1 list (lesson vocabulary)
   "time": 45,                      // seconds a solid B1 learner needs, incl. its share of reading/listening
   "clarity_check": "…",

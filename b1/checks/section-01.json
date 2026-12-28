@@ -1,0 +1,93 @@
+{
+ "section": 1,
+ "rounds": [
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "example-1A",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Card names action and person; two verb-first lines; solved answer ticks both points; other topic than 3101X-a.",
+   "fixed_in_version": null,
+   "blind_answer": "Ich komme aus Marokko und wohne seit drei Jahren hier. Ich gehe gern schwimmen, jeden Samstag.",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "example-1B",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Same layout as 1104S-a; second point is a question, so it does not give away the disagreement phrases.",
+   "fixed_in_version": null,
+   "blind_answer": "Ich fahre mit dem Bus, weil ich kein Auto habe. Was für ein Auto möchtest du?",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": true,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "3101X-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Point checks are applicable: point 1 needs what + where + how long (one sentence ok), point 2 strength + example. Full example natural B1 (≈46 words, fits ≈45 s); ½ example (strengths without example) and 0 example (no work) score as stated.",
+   "fixed_in_version": null,
+   "blind_answer": "Ich arbeite seit fünf Jahren als Ingenieurin bei einer Firma in Manila. Ich kann gut organisieren: Ich plane jede Woche die Termine für mein Team.",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "1104S-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Card names Jonas and the action before the play button; opinion only in the audio, so point 2 needs listening. Politeness line (softener or acknowledgement) is concrete enough for two raters; 2/1/0 examples score as stated; 49-word model fits the 40 s take.",
+   "fixed_in_version": null,
+   "blind_answer": "Am liebsten möchte ich in einer kleinen Stadt wohnen, weil es dort ruhig ist. Ich sehe das ein bisschen anders: Auf dem Land verpasst man nicht alles, es gibt viel Natur.",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": null,
+    "needs_material": true,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  }
+ ]
+}

@@ -269,6 +269,14 @@ def check_section(n, secs, rows, out, names_seen):
                 if len(ps) == 3:
                     if not 200 <= nw <= 260: E(f'{mid}: article {nw} words (200–260)')
                 elif not 50 <= nw <= 70: E(f'{mid}: forum post {nw} words (50–70); an article needs 3 paragraphs separated by a blank line')
+    for it in exs + items:   # names in sentences and cards of items without a material (FORMAT §4 `people`)
+        if it.get('people') is not None and not isinstance(it.get('people'), list): E(f"{it.get('id')}: people must be a list")
+        for pr_ in it.get('people') or []:
+            nm = re.split(r'[:,(]', pr_)[0].strip()
+            for part in nm.replace('Frau ', '').replace('Herr ', '').split():
+                key = part.lower()
+                if key in names_seen and names_seen[key] != (n, it.get('id'), nm): E(f"{it.get('id')}: name {part!r} already used for {names_seen[key][2]!r} in {names_seen[key][1]} (rule 11)")
+                names_seen.setdefault(key, (n, it.get('id'), nm))
     if n == 10 and h1_audio > 240: E(f'Hören 1 audio with repeats {h1_audio}s > 240s')
     # time budget: ≤ 90 % of the section (or part) clock
     for pt, tsum in times.items():
@@ -297,7 +305,8 @@ def main():
             p = os.path.join(items_dir(), f'section-{n:02}.json')
             if not os.path.exists(p): continue
             try:
-                for m in json.load(open(p, encoding='utf-8')).get('materials', []):
+                dd = json.load(open(p, encoding='utf-8'))
+                for m in dd.get('materials', []) + dd.get('examples', []) + dd.get('items', []):
                     for pr_ in m.get('people') or []:
                         nm = re.split(r'[:,(]', pr_)[0].strip()
                         for part in nm.replace('Frau ', '').replace('Herr ', '').split(): names.setdefault(part.lower(), (n, m['id'], nm))

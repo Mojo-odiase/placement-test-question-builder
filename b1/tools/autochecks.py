@@ -155,7 +155,7 @@ def load(n):
     return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else None
 
 def names_of(d):
-    return {x.lower() for m in d.get('materials', []) for pr in m.get('people') or [] for x in toks(re.split(r'[:,(]', pr)[0])}
+    return {x.lower() for m in d.get('materials', []) + d.get('examples', []) + d.get('items', []) for pr in m.get('people') or [] for x in toks(re.split(r'[:,(]', pr)[0])}
 
 def run(sel):
     lines, flagged = [], []

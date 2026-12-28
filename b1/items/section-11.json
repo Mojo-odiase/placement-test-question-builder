@@ -1,0 +1,378 @@
+{
+  "section": 11,
+  "format": "A: 3 listener statements (20–30 s, 2 plays), one global question each, 3 options. B: listen and type 3 sentences (8–12 words, 2 plays)",
+  "format_reason": "Statements option of the suggestion: one radio piece cannot carry three unrelated lessons (brief-check §2). Section instruction = part A's; part B has its own standard instruction. Part B drafts kept.",
+  "section_instruction": "Read the question. Then listen. Choose a, b or c.",
+  "rules": "Part A and part B each have their own clock.",
+  "parts": {
+    "A": {
+      "format": "3 listener statements of 20–30 seconds, 1 question each (global), 3 options, 2 plays.",
+      "instruction": "Read the question. Then listen. Choose a, b or c.",
+      "rules": "You have 5 minutes. You hear 3 people on the radio. There is 1 question for each person. You hear each person 2 times."
+    },
+    "B": {
+      "format": "Listen and type: 3 sentences of 8–12 words, 2 plays each.",
+      "instruction": "Listen. Type the sentence.",
+      "rules": "You have 3 minutes. You hear 3 sentences. You hear each sentence 2 times. Type each sentence. Small mistakes cost only part of the point."
+    }
+  },
+  "materials": [
+    {
+      "id": "S11-MA-EX",
+      "kind": "audio",
+      "situation": "Frau Trabelsi spricht im Radio.",
+      "plays": 2,
+      "duration": 13,
+      "content": "Frau Trabelsi: Ich koche sehr gern, aber unter der Woche habe ich wenig Zeit. Deshalb koche ich am Sonntag für drei Tage. Das spart Zeit und Geld.",
+      "people": [
+        "Frau Trabelsi: radio listener (example)"
+      ]
+    },
+    {
+      "id": "S11-MB-EX",
+      "kind": "audio",
+      "situation": "Ein Mann erzählt von seinem Wochenende.",
+      "plays": 2,
+      "duration": 4,
+      "content": "Sprecher: Am Wochenende fahre ich mit meinen Freunden an den See.",
+      "people": []
+    },
+    {
+      "id": "S11-M1",
+      "kind": "audio",
+      "situation": "Herr Usmonov spricht im Radio.",
+      "plays": 2,
+      "duration": 26,
+      "content": "Herr Usmonov: Ich bin neunzehnhundertachtzig hierhergekommen. Damals gab es noch die große Fabrik, fast alle Nachbarn haben dort gearbeitet. Nachdem die Fabrik zugemacht hatte, zogen viele Familien weg. Ich bin geblieben und habe einen Kiosk aufgemacht. Später, als die Universität gebaut wurde, kamen junge Leute. Heute gibt es hier Cafés, kleine Firmen und viele Studenten.",
+      "people": [
+        "Herr Usmonov: radio listener, talks about his town"
+      ]
+    },
+    {
+      "id": "S11-M2",
+      "kind": "audio",
+      "situation": "Frau Nair spricht im Radio.",
+      "plays": 2,
+      "duration": 25,
+      "content": "Frau Nair: Viele Leute denken, Stars haben ein perfektes Leben. Sie wohnen in großen Häusern und verdienen viel Geld, das stimmt ja auch. Aber ich habe gelesen, dass viele Schauspieler kaum Freizeit haben. Und überall warten Fotografen, sogar beim Einkaufen. Ich persönlich bin ganz froh, dass mich auf der Straße niemand kennt.",
+      "people": [
+        "Frau Nair: radio listener, talks about famous people"
+      ]
+    },
+    {
+      "id": "S11-M3",
+      "kind": "audio",
+      "situation": "Ramon spricht im Radio.",
+      "plays": 2,
+      "duration": 26,
+      "content": "Ramon: In meinem Büro reden alle über dieselbe Serie. Am Anfang hat mich das genervt, ich wollte sie gar nicht sehen. Dann habe ich doch eine Folge angeschaut. Ehrlich gesagt ist die Serie nicht besonders gut. Aber jetzt kann ich in der Mittagspause mitreden, auch mit den neuen Kollegen. Das finde ich eigentlich ganz schön.",
+      "people": [
+        "Ramon: radio listener, talks about a popular series"
+      ]
+    },
+    {
+      "id": "S11-M4",
+      "kind": "audio",
+      "situation": "Eine Frau spricht über das Leben auf dem Land.",
+      "plays": 2,
+      "duration": 4,
+      "content": "Sprecherin: Immer mehr junge Leute ziehen vom Land in die Stadt.",
+      "people": []
+    },
+    {
+      "id": "S11-M5",
+      "kind": "audio",
+      "situation": "Ein Mann spricht über Schönheit.",
+      "plays": 2,
+      "duration": 4,
+      "content": "Sprecher: Für mich ist ein Mensch schön, wenn er ehrlich ist.",
+      "people": []
+    },
+    {
+      "id": "S11-M6",
+      "kind": "audio",
+      "situation": "Eine Frau spricht über ihre Sprache.",
+      "plays": 2,
+      "duration": 4,
+      "content": "Sprecherin: Meine Muttersprache ist ein wichtiger Teil meiner Identität.",
+      "people": []
+    }
+  ],
+  "examples": [
+    {
+      "id": "example-11A",
+      "version": 1,
+      "lesson": null,
+      "part": "A",
+      "fs": null,
+      "fs_note": "",
+      "response": "mc",
+      "material": "S11-MA-EX",
+      "paragraph": null,
+      "question": "Was meint Frau Trabelsi?",
+      "options": {
+        "a": "Am Sonntag zu kochen hilft ihr.",
+        "b": "Sie isst unter der Woche im Restaurant.",
+        "c": "Kochen macht ihr keinen Spaß."
+      },
+      "tokens": null,
+      "instruction": "Read the question. Then listen. Choose a, b or c.",
+      "answer": "a",
+      "wrong_options": {
+        "b": "Not said; she cooks on Sunday for the week.",
+        "c": "She says she likes cooking."
+      },
+      "wrong_option_sources": null,
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 60,
+      "clarity_check": "",
+      "cheat_check": "",
+      "notes": "Other topic (cooking). Shows 'Was meint die Person?' with an answer that sums up the whole statement.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [],
+      "example_label": "Example answer: choose your answers like this."
+    },
+    {
+      "id": "example-11B",
+      "version": 1,
+      "lesson": null,
+      "part": "B",
+      "fs": null,
+      "fs_note": "",
+      "response": "listen_type",
+      "material": "S11-MB-EX",
+      "paragraph": null,
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Listen. Type the sentence.",
+      "answer": [
+        "Am Wochenende fahre ich mit meinen Freunden an den See."
+      ],
+      "wrong_options": null,
+      "wrong_option_sources": null,
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 40,
+      "clarity_check": "",
+      "cheat_check": "",
+      "notes": "Other topic (free time). Shows one sentence typed as heard.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [],
+      "example_label": "Example answer: type your answers like this."
+    }
+  ],
+  "items": [
+    {
+      "id": "1114X-a",
+      "version": 1,
+      "lesson": "1114X",
+      "part": "A",
+      "fs": "ho_glob",
+      "fs_note": "",
+      "response": "mc",
+      "material": "S11-M1",
+      "paragraph": null,
+      "question": "Was erzählt Herr Usmonov?",
+      "options": {
+        "a": "wie er seinen Kiosk aufgemacht hat",
+        "b": "wie sich sein Ort verändert hat",
+        "c": "wie die Universität gebaut wurde"
+      },
+      "tokens": null,
+      "instruction": "Read the question. Then listen. Choose a, b or c.",
+      "answer": "b",
+      "wrong_options": {
+        "a": "The kiosk is one short step in his story; he says nothing about how he opened it.",
+        "c": "The university is one step in the story; he does not describe the building."
+      },
+      "wrong_option_sources": {
+        "a": "text",
+        "c": "text"
+      },
+      "global_evidence": "No sentence says the place changed. The change comes only from the order of events: 1980 the factory → after it closed, families left → when the university was built, young people came → today cafés, firms, students (damals / nachdem / später, als / heute).",
+      "lesson_words": [],
+      "time": 80,
+      "clarity_check": "Same layout as example 11A: one question, three short options, then the play button (2 plays).",
+      "cheat_check": "The opinion is only in the audio and options give no clue. A transcription app plus chatbot is possible within 5 minutes, but the gain over listening twice is small; risk accepted (brief: Hören is 'hard' to cheat).",
+      "notes": "Statement 1 of 3 (one statement per lesson, brief-check §2). Chronological narration with nachdem + Plusquamperfekt, als, damals/später/heute. Autochecks: 'neunzehnhundertachtzig' is a year in words (false alarm).",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Is 'Kiosk' known at B1.1 Kap. 11, or should it be 'einen kleinen Laden'?"
+      ]
+    },
+    {
+      "id": "3041R-a",
+      "version": 1,
+      "lesson": "3041R",
+      "part": "A",
+      "fs": "ho_glob",
+      "fs_note": "",
+      "response": "mc",
+      "material": "S11-M2",
+      "paragraph": null,
+      "question": "Was meint Frau Nair?",
+      "options": {
+        "a": "Stars verdienen zu viel Geld.",
+        "b": "Sie wäre gern selbst berühmt.",
+        "c": "Berühmt sein hat auch große Nachteile."
+      },
+      "tokens": null,
+      "instruction": "Read the question. Then listen. Choose a, b or c.",
+      "answer": "c",
+      "wrong_options": {
+        "a": "She says stars earn a lot, and that this is true; she does not say it is too much.",
+        "b": "She is glad that nobody knows her."
+      },
+      "wrong_option_sources": {
+        "a": "text",
+        "b": "text"
+      },
+      "global_evidence": "Her view comes from the contrast across the statement: what many people think (perfect life, big houses, money) vs. what she has read (little free time, photographers everywhere), ending with her relief at not being known. No sentence states 'fame has drawbacks'.",
+      "lesson_words": [],
+      "time": 80,
+      "clarity_check": "Same layout as example 11A: one question, three short options, then the play button (2 plays).",
+      "cheat_check": "The opinion is only in the audio and options give no clue. A transcription app plus chatbot is possible within 5 minutes, but the gain over listening twice is small; risk accepted (brief: Hören is 'hard' to cheat).",
+      "notes": "Neutral on celebrities: no judgement of any lifestyle, only the speaker's own view.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Is 'Fotograf' / 'Star' vocabulary of B1.3 Kap. 4 (3041R)?"
+      ]
+    },
+    {
+      "id": "2031R-a",
+      "version": 1,
+      "lesson": "2031R",
+      "part": "A",
+      "fs": "ho_glob",
+      "fs_note": "",
+      "response": "mc",
+      "material": "S11-M3",
+      "paragraph": null,
+      "question": "Was meint Ramon?",
+      "options": {
+        "a": "Ihm gefallen eher die Gespräche als die Serie.",
+        "b": "Die Kollegen reden zu viel über Serien.",
+        "c": "Er findet die Serie richtig gut."
+      },
+      "tokens": null,
+      "instruction": "Read the question. Then listen. Choose a, b or c.",
+      "answer": "a",
+      "wrong_options": {
+        "b": "That annoyed him only at the start; now he likes joining the talk.",
+        "c": "He says the series is not very good."
+      },
+      "wrong_option_sources": {
+        "b": "text",
+        "c": "text"
+      },
+      "global_evidence": "The opinion needs the turn in the statement: annoyed at first → watched one episode → the series is not very good → but now he can join the talk at lunch and likes that. Neither half alone gives the key.",
+      "lesson_words": [],
+      "time": 80,
+      "clarity_check": "Same layout as example 11A: one question, three short options, then the play button (2 plays).",
+      "cheat_check": "The opinion is only in the audio and options give no clue. A transcription app plus chatbot is possible within 5 minutes, but the gain over listening twice is small; risk accepted (brief: Hören is 'hard' to cheat).",
+      "notes": "Mainstream phenomenon (everyone watches the same series), neutral.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Are 'genervt' and 'mitreden' known by B1.2 Kap. 3 (2031R)?"
+      ]
+    },
+    {
+      "id": "1091X-a",
+      "version": 1,
+      "lesson": "1091X",
+      "part": "B",
+      "fs": "ho_det",
+      "fs_note": "",
+      "response": "listen_type",
+      "material": "S11-M4",
+      "paragraph": null,
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Listen. Type the sentence.",
+      "answer": [
+        "Immer mehr junge Leute ziehen vom Land in die Stadt."
+      ],
+      "wrong_options": null,
+      "wrong_option_sources": null,
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 45,
+      "clarity_check": "Same as example 11B: play, then type what you heard into one box.",
+      "cheat_check": "A speech-to-text app would solve it; there is no defence on screen. Risk accepted: the platform's text-vs-listening consistency check covers this.",
+      "notes": "Draft sentence kept (9 words). Rural exodus.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": []
+    },
+    {
+      "id": "3111X-a",
+      "version": 1,
+      "lesson": "3111X",
+      "part": "B",
+      "fs": "ho_det",
+      "fs_note": "",
+      "response": "listen_type",
+      "material": "S11-M5",
+      "paragraph": null,
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Listen. Type the sentence.",
+      "answer": [
+        "Für mich ist ein Mensch schön, wenn er ehrlich ist."
+      ],
+      "wrong_options": null,
+      "wrong_option_sources": null,
+      "global_evidence": "",
+      "lesson_words": [],
+      "time": 45,
+      "clarity_check": "Same as example 11B: play, then type what you heard into one box.",
+      "cheat_check": "A speech-to-text app would solve it; there is no defence on screen. Risk accepted: the platform's text-vs-listening consistency check covers this.",
+      "notes": "Draft sentence kept (10 words). Beauty as a personal criterion, neutral.",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": []
+    },
+    {
+      "id": "1051X-a",
+      "version": 1,
+      "lesson": "1051X",
+      "part": "B",
+      "fs": "ho_det",
+      "fs_note": "",
+      "response": "listen_type",
+      "material": "S11-M6",
+      "paragraph": null,
+      "question": null,
+      "options": null,
+      "tokens": null,
+      "instruction": "Listen. Type the sentence.",
+      "answer": [
+        "Meine Muttersprache ist ein wichtiger Teil meiner Identität."
+      ],
+      "wrong_options": null,
+      "wrong_option_sources": null,
+      "global_evidence": "",
+      "lesson_words": [
+        "Identität"
+      ],
+      "time": 45,
+      "clarity_check": "Same as example 11B: play, then type what you heard into one box.",
+      "cheat_check": "A speech-to-text app would solve it; there is no defence on screen. Risk accepted: the platform's text-vs-listening consistency check covers this.",
+      "notes": "Draft sentence kept (8 words).",
+      "change_log": [],
+      "open_questions": [],
+      "course_team_questions": [
+        "Is 'Identität' taught in B1.1 Kap. 5 (1051X)?"
+      ]
+    }
+  ]
+}

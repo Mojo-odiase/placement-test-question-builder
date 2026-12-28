@@ -1,0 +1,504 @@
+{
+ "section": 2,
+ "format": "Six situation cards: read a German line, say your answer, two checklist points",
+ "format_reason": "As suggested. Draft changes: 3034X new line (no sleep or health content), 3014S point 1 narrowed to one thing about how the game is played; reasons in the items' notes.",
+ "section_instruction": "Read the card. Then press record. Answer in German.",
+ "rules": "You have 5 minutes for 6 cards. For each card you have 15 seconds to read. Then press record. You can record once, up to 30 seconds. Grammar and pronunciation don't count here, only the content.",
+ "parts": null,
+ "materials": [],
+ "examples": [
+  {
+   "id": "example-2",
+   "version": 1,
+   "lesson": null,
+   "part": null,
+   "fs": null,
+   "fs_note": "",
+   "response": "spoken_reply",
+   "material": null,
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the card. Then press record. Answer in German.",
+   "answer": "Ja, gern! Am Samstag habe ich frei. Soll ich einen Salat mitbringen?",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 40,
+   "card": {
+    "situation": "Your neighbour invites you to a party in the courtyard.",
+    "action": "Answer your neighbour in German.",
+    "german": "Am Samstag machen wir ein Fest im Hof. Kommst du auch?",
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Say whether you can come, and why.",
+    "Offer to bring something."
+   ],
+   "point_checks": [
+    "Counts if the answer says yes or no and gives a reason.",
+    "Counts if the answer offers to bring a thing (food, drinks, chairs …)."
+   ],
+   "scoring_parts": [],
+   "speak_seconds": 30,
+   "words_target": null,
+   "rubric_examples": null,
+   "point_examples": null,
+   "clarity_check": "",
+   "cheat_check": "",
+   "notes": "Other topic (neighbours, party) than the six cards. Shows that two short sentences are enough.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [],
+   "example_label": "Example answer: say your answer like this.",
+   "example_ticks": [
+    "✓ Ja, gern! Am Samstag habe ich frei.",
+    "✓ Soll ich einen Salat mitbringen?"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "1014S-a",
+   "version": 1,
+   "lesson": "1014S",
+   "part": null,
+   "fs": "ko_sich",
+   "fs_note": "",
+   "response": "spoken_reply",
+   "material": null,
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the card. Then press record. Answer in German.",
+   "answer": "In meinem Beruf als Busfahrer muss man pünktlich und freundlich sein. Pünktlichkeit ist sehr wichtig, weil die Leute sonst zu spät zur Arbeit kommen.",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [
+    "Eigenschaften"
+   ],
+   "time": 40,
+   "card": {
+    "situation": "You are at a job interview. The interviewer asks you a question.",
+    "action": "Answer the interviewer in German.",
+    "german": "Welche Eigenschaften braucht man in Ihrem Beruf?",
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Name two qualities that are important in your job.",
+    "Explain why one of them is important."
+   ],
+   "point_checks": [
+    "Counts if the answer names two different personal qualities or abilities for the job (pünktlich, zuverlässig, geduldig, freundlich, ordentlich, flexibel, kreativ, im Team arbeiten können, gut zuhören können …). One quality only = not done.",
+    "Counts if the answer gives a reason or consequence for one of the qualities (weil, denn, sonst, deshalb, or a sentence that shows why it matters in the job). A reason that is not about a quality = not done."
+   ],
+   "scoring_parts": [
+    {
+     "point": 1,
+     "lesson": "1014S",
+     "fs": "ko_sich",
+     "points": 0.5
+    },
+    {
+     "point": 2,
+     "lesson": "1014S",
+     "fs": "ko_sich",
+     "points": 0.5
+    }
+   ],
+   "speak_seconds": 30,
+   "words_target": null,
+   "rubric_examples": {
+    "1": {
+     "answer": "In meinem Beruf als Busfahrer muss man pünktlich und freundlich sein. Pünktlichkeit ist sehr wichtig, weil die Leute sonst zu spät zur Arbeit kommen.",
+     "why": "Two qualities (pünktlich, freundlich) and a reason for one (weil … zu spät). Both = 1."
+    },
+    "0.5": {
+     "answer": "Man muss zuverlässig und flexibel sein. Ich arbeite gern im Team.",
+     "why": "Two qualities, but no reason why one is important. One point = ½."
+    },
+    "0": {
+     "answer": "Ich bin Busfahrer. Ich arbeite seit fünf Jahren bei der Stadt.",
+     "why": "No quality and no reason. 0."
+    }
+   },
+   "point_examples": null,
+   "clarity_check": "The card gives the setting, the person and the German line; two verb-first checklist lines say what to include; the example card shows the same layout with a solved answer.",
+   "cheat_check": "Spoken, one take of 30 s after 15 s reading: a translator or chatbot would need the line typed or photographed and the answer read aloud within that time; the content is personal, so a generated answer scores no better.",
+   "notes": "As drafted; point 2 now starts with \"Explain why\" (Goethe \"Begründen Sie\"). Any job, a past job or a wish job counts (card note).",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "\"Eigenschaft\" is not in the Goethe B1 list; it is the lesson's key word (1014S \"Eigenschaften für den Beruf\"). Confirm it is taught in B1.1 Kap. 1."
+   ]
+  },
+  {
+   "id": "1044S-a",
+   "version": 1,
+   "lesson": "1044S",
+   "part": null,
+   "fs": "ko_sich",
+   "fs_note": "",
+   "response": "spoken_reply",
+   "material": null,
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the card. Then press record. Answer in German.",
+   "answer": "Ich fahre fast immer mit dem Fahrrad zur Arbeit, und ich trenne den Müll. Aber ich könnte weniger Fleisch essen, das wäre auch gut für das Klima.",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 40,
+   "card": {
+    "situation": "You are having lunch with a colleague. She asks you a question.",
+    "action": "Answer your colleague in German.",
+    "german": "Was machst du eigentlich für die Umwelt?",
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Say one thing you already do for the environment.",
+    "Say one thing you could do better."
+   ],
+   "point_checks": [
+    "Counts if the answer names a concrete action the speaker already does (Müll trennen, mit dem Fahrrad fahren, weniger Plastik kaufen, Licht ausmachen …). General statements (\"Die Umwelt ist wichtig.\") = not done.",
+    "Counts if the answer names a concrete action the speaker could do better or more (ich könnte, ich sollte, ich möchte mehr …, ich fahre noch zu oft Auto …). A demand on others only (\"Die Politik muss …\") = not done."
+   ],
+   "scoring_parts": [
+    {
+     "point": 1,
+     "lesson": "1044S",
+     "fs": "ko_sich",
+     "points": 0.5
+    },
+    {
+     "point": 2,
+     "lesson": "1044S",
+     "fs": "ko_sich",
+     "points": 0.5
+    }
+   ],
+   "speak_seconds": 30,
+   "words_target": null,
+   "rubric_examples": {
+    "1": {
+     "answer": "Ich fahre fast immer mit dem Fahrrad zur Arbeit, und ich trenne den Müll. Aber ich könnte weniger Fleisch essen, das wäre auch gut für das Klima.",
+     "why": "Already does: Fahrrad, Müll trennen. Could do better: weniger Fleisch. Both = 1."
+    },
+    "0.5": {
+     "answer": "Ich trenne zu Hause immer den Müll. Das finde ich wichtig.",
+     "why": "One action already done; nothing to do better. ½."
+    },
+    "0": {
+     "answer": "Die Umwelt ist ein großes Problem. Alle Menschen müssen etwas tun.",
+     "why": "Only general statements, no own action. 0."
+    }
+   },
+   "point_examples": null,
+   "clarity_check": "The card gives the setting, the person and the German line; two verb-first checklist lines say what to include; the example card shows the same layout with a solved answer.",
+   "cheat_check": "Spoken, one take of 30 s after 15 s reading: a translator or chatbot would need the line typed or photographed and the answer read aloud within that time; the content is personal, so a generated answer scores no better.",
+   "notes": "As drafted.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": []
+  },
+  {
+   "id": "2061X-a",
+   "version": 2,
+   "lesson": "2061X",
+   "part": null,
+   "fs": "ko_reag",
+   "fs_note": "",
+   "response": "spoken_reply",
+   "material": null,
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the card. Then press record. Answer in German.",
+   "answer": "Wow, herzlichen Glückwunsch! Ich freue mich so für dich. Aber es ist schade, dass du dann so weit weg wohnst. Ich werde dich vermissen.",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 40,
+   "card": {
+    "situation": "Your friend tells you some news.",
+    "action": "Reply to your friend in German.",
+    "german": "Ich habe die Stelle in Hamburg bekommen! Nächsten Monat ziehe ich um.",
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Say that you are happy for your friend.",
+    "Say what makes you a little sad about it."
+   ],
+   "point_checks": [
+    "Counts if the answer clearly shows joy for the friend (Herzlichen Glückwunsch!, Ich freue mich für dich!, Das ist ja toll!, Wie schön! …).",
+    "Counts if the answer shows a sad or negative feeling AND what causes it: the move, the distance, seeing each other less (Schade, dass du dann so weit weg wohnst., Ich werde dich vermissen.). \"Schade.\" or \"Ich bin ein bisschen traurig.\" alone, without what = not done."
+   ],
+   "scoring_parts": [
+    {
+     "point": 1,
+     "lesson": "2061X",
+     "fs": "ko_reag",
+     "points": 0.5
+    },
+    {
+     "point": 2,
+     "lesson": "2061X",
+     "fs": "ko_reag",
+     "points": 0.5
+    }
+   ],
+   "speak_seconds": 30,
+   "words_target": null,
+   "rubric_examples": {
+    "1": {
+     "answer": "Wow, herzlichen Glückwunsch! Ich freue mich so für dich. Aber es ist schade, dass du dann so weit weg wohnst. Ich werde dich vermissen.",
+     "why": "Joy (Glückwunsch, ich freue mich für dich) and sadness with its cause (weit weg, vermissen). Both = 1."
+    },
+    "0.5": {
+     "answer": "Toll, Glückwunsch! Das freut mich wirklich. Wann beginnt die neue Arbeit?",
+     "why": "Joy done; no sad feeling. ½."
+    },
+    "0": {
+     "answer": "Hamburg ist eine große Stadt im Norden. Dort regnet es oft.",
+     "why": "No feeling expressed. 0."
+    }
+   },
+   "point_examples": null,
+   "clarity_check": "The card gives the setting, the person and the German line; two verb-first checklist lines say what to include; the example card shows the same layout with a solved answer.",
+   "cheat_check": "Spoken, one take of 30 s after 15 s reading: a translator or chatbot would need the line typed or photographed and the answer read aloud within that time; the content is personal, so a generated answer scores no better.",
+   "notes": "As drafted; \"for her\" changed to \"for your friend\" so the card doesn't need a gender or a name.",
+   "change_log": [
+    "v2: point check 2 also names \"Ich bin ein bisschen traurig.\" alone as not done, so raters treat a feeling without its cause the same way as \"Schade.\" (checker round 1)"
+   ],
+   "open_questions": [],
+   "course_team_questions": []
+  },
+  {
+   "id": "3034X-a",
+   "version": 1,
+   "lesson": "3034X",
+   "part": null,
+   "fs": "ko_reag",
+   "fs_note": "",
+   "response": "spoken_reply",
+   "material": null,
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the card. Then press record. Answer in German.",
+   "answer": "Du könntest morgens vor der Arbeit eine halbe Stunde laufen gehen. Dann bist du noch nicht müde, und am Abend hast du frei.",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 40,
+   "card": {
+    "situation": "Your colleague tells you about a problem.",
+    "action": "Reply to your colleague in German.",
+    "german": "Ich möchte mehr Sport machen, aber nach der Arbeit bin ich immer zu müde.",
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Give your colleague one piece of advice.",
+    "Explain why it could help."
+   ],
+   "point_checks": [
+    "Counts if the answer gives the colleague a concrete suggestion (Du solltest …, Du könntest …, An deiner Stelle würde ich …, Wie wäre es mit …?, Versuch doch mal …, or an imperative).",
+    "Counts if the answer says why the suggestion could help (dann …, weil …, denn …, so …)."
+   ],
+   "scoring_parts": [
+    {
+     "point": 1,
+     "lesson": "3034X",
+     "fs": "ko_reag",
+     "points": 0.5
+    },
+    {
+     "point": 2,
+     "lesson": "3034X",
+     "fs": "ko_reag",
+     "points": 0.5
+    }
+   ],
+   "speak_seconds": 30,
+   "words_target": null,
+   "rubric_examples": {
+    "1": {
+     "answer": "Du könntest morgens vor der Arbeit eine halbe Stunde laufen gehen. Dann bist du noch nicht müde, und am Abend hast du frei.",
+     "why": "Advice (Du könntest … laufen gehen) and why it helps (dann noch nicht müde). Both = 1."
+    },
+    "0.5": {
+     "answer": "An deiner Stelle würde ich am Wochenende schwimmen gehen.",
+     "why": "Advice without a reason. ½."
+    },
+    "0": {
+     "answer": "Ich mache auch zu wenig Sport. Ich bin auch immer müde.",
+     "why": "No advice, no reason. 0."
+    }
+   },
+   "point_examples": null,
+   "clarity_check": "The card gives the setting, the person and the German line; two verb-first checklist lines say what to include; the example card shows the same layout with a solved answer.",
+   "cheat_check": "Spoken, one take of 30 s after 15 s reading: a translator or chatbot would need the line typed or photographed and the answer read aloud within that time; the content is personal, so a generated answer scores no better.",
+   "notes": "Draft line changed from sleep problems and stress to \"more sport, but too tired after work\": sleep advice invites health and doctor answers (no medical content); the new line keeps advice-giving and fits theme 7 (Freizeit, Sport).",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": []
+  },
+  {
+   "id": "1121X-a",
+   "version": 1,
+   "lesson": "1121X",
+   "part": null,
+   "fs": "ko_sich",
+   "fs_note": "",
+   "response": "spoken_reply",
+   "material": null,
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the card. Then press record. Answer in German.",
+   "answer": "Ich finde Ibn Battuta interessant. Er ist vor siebenhundert Jahren fast dreißig Jahre lang durch die Welt gereist und hat ein Buch über seine Reisen geschrieben. Das finde ich toll, weil ich auch gern reise.",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 40,
+   "card": {
+    "situation": "A radio reporter asks people in the street a question. You can talk about a person from any country.",
+    "action": "Answer the reporter in German.",
+    "german": "Welche Person aus der Geschichte finden Sie interessant?",
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Name a person from history and say what this person did.",
+    "Explain why you find this person interesting."
+   ],
+   "point_checks": [
+    "Counts if the answer names a person (from any country and any field) AND one concrete thing the person did (an action or achievement: hat … gebaut, geschrieben, entdeckt, gegründet, ist … gereist …). Raters don't check facts. Only a name, or only a description (\"er war klug\") = not done.",
+    "Counts if the answer gives a personal reason for finding the person interesting (weil …, denn …, ich finde ihn toll, weil …)."
+   ],
+   "scoring_parts": [
+    {
+     "point": 1,
+     "lesson": "1121X",
+     "fs": "ko_sich",
+     "points": 0.5
+    },
+    {
+     "point": 2,
+     "lesson": "1121X",
+     "fs": "ko_sich",
+     "points": 0.5
+    }
+   ],
+   "speak_seconds": 30,
+   "words_target": null,
+   "rubric_examples": {
+    "1": {
+     "answer": "Ich finde Ibn Battuta interessant. Er ist vor siebenhundert Jahren fast dreißig Jahre lang durch die Welt gereist und hat ein Buch über seine Reisen geschrieben. Das finde ich toll, weil ich auch gern reise.",
+     "why": "Person + what he did (gereist, Buch geschrieben) and a personal reason (weil ich auch gern reise). Both = 1."
+    },
+    "0.5": {
+     "answer": "Ich finde Albert Einstein interessant, weil er sehr klug war und eine eigene Meinung hatte.",
+     "why": "Person + reason, but nothing he did. ½."
+    },
+    "0": {
+     "answer": "Geschichte war in der Schule mein Lieblingsfach.",
+     "why": "No person, no reason. 0."
+    }
+   },
+   "point_examples": null,
+   "clarity_check": "The card gives the setting, the person and the German line; two verb-first checklist lines say what to include; the example card shows the same layout with a solved answer. The situation line says any country counts, so no German history knowledge is needed.",
+   "cheat_check": "Spoken, one take of 30 s after 15 s reading: a translator or chatbot would need the line typed or photographed and the answer read aloud within that time; the content is personal, so a generated answer scores no better.",
+   "notes": "As drafted; the bracket \"(Any person from any country counts.)\" moved into the situation line. Model answers use real historical people (not test characters), so rule 11 is not affected. Model ≈ 35 words, a little long for 30 s at B1; the half example shows that much less is fine.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": []
+  },
+  {
+   "id": "3014S-a",
+   "version": 1,
+   "lesson": "3014S",
+   "part": null,
+   "fs": "ko_sich",
+   "fs_note": "",
+   "response": "spoken_reply",
+   "material": null,
+   "paragraph": null,
+   "question": null,
+   "options": null,
+   "tokens": null,
+   "instruction": "Read the card. Then press record. Answer in German.",
+   "answer": "Wir könnten ein Quiz spielen. Wir machen zwei Teams, und jedes Team beantwortet Fragen. Das ist gut für eine Gruppe, weil man im Team zusammen überlegt.",
+   "wrong_options": null,
+   "wrong_option_sources": null,
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 40,
+   "card": {
+    "situation": "Your team is planning a games evening. A colleague asks you a question.",
+    "action": "Answer your colleague in German.",
+    "german": "Am Freitag machen wir einen Spieleabend. Welches Spiel sollen wir spielen?",
+    "note": "Your answer doesn't have to be true."
+   },
+   "checklist": [
+    "Suggest a game and say one thing about how it is played.",
+    "Explain why it is good for a group."
+   ],
+   "point_checks": [
+    "Counts if the answer names a game (any game, also a sport or a game from the speaker's country) AND says one thing about how it is played (with cards, in teams, who wins, what you must do).",
+    "Counts if the answer gives a reason why the game suits a group (alle können mitmachen, man lacht viel, man arbeitet im Team, die Regeln sind einfach …)."
+   ],
+   "scoring_parts": [
+    {
+     "point": 1,
+     "lesson": "3014S",
+     "fs": "ko_sich",
+     "points": 0.5
+    },
+    {
+     "point": 2,
+     "lesson": "3014S",
+     "fs": "ko_sich",
+     "points": 0.5
+    }
+   ],
+   "speak_seconds": 30,
+   "words_target": null,
+   "rubric_examples": {
+    "1": {
+     "answer": "Wir könnten ein Quiz spielen. Wir machen zwei Teams, und jedes Team beantwortet Fragen. Das ist gut für eine Gruppe, weil man im Team zusammen überlegt.",
+     "why": "Game + how it is played (zwei Teams, Fragen beantworten) and why it suits a group. Both = 1."
+    },
+    "0.5": {
+     "answer": "Lass uns Uno spielen! Das macht mit vielen Leuten Spaß, weil man viel lacht.",
+     "why": "Game named, but nothing about how it is played; reason for a group done. ½."
+    },
+    "0": {
+     "answer": "Am Freitag habe ich leider keine Zeit.",
+     "why": "No game, no reason. 0."
+    }
+   },
+   "point_examples": null,
+   "clarity_check": "The card gives the setting, the person and the German line; two verb-first checklist lines say what to include; the example card shows the same layout with a solved answer.",
+   "cheat_check": "Spoken, one take of 30 s after 15 s reading: a translator or chatbot would need the line typed or photographed and the answer read aloud within that time; the content is personal, so a generated answer scores no better.",
+   "notes": "Draft point 1 \"say briefly how it works\" narrowed to \"say one thing about how it is played\": a full explanation does not fit 30 s, and \"one thing\" lets two raters agree. Point 2 starts with \"Explain why\".",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Is \"Spieleabend\" taught in B1.3 Kap. 1 (3014S)?"
+   ]
+  }
+ ]
+}

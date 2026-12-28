@@ -1,0 +1,291 @@
+{
+ "section": 5,
+ "rounds": [
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "example-5",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Solved example; only the comparative 'wärmer' fits '___ als gestern'. Also shows a two-word option ('am wärmsten').",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": null,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": null,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2012G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Only the participle 'gedacht' completes 'Habt ihr … an … ___'; 'gedenkt' (weak-pattern trap) and 'dachte' are ungrammatical. Tests the mixed-verb pattern.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2022G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Nullartikel: 'er ist Grafiker von Beruf'. 'ein/der Grafiker von Beruf' are not standard and not normal native speech. Phrase options are justified (no-article option needs the noun). Owner note: under 'Choose the word that fits' the key is the only one-word option, a mild cue; consider 'Choose what fits: a, b or c.' for the section.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2033G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "werden + infinitive for a plan; 'haben … feiern' and 'wurden … feiern' are ungrammatical.",
+   "fixed_in_version": null,
+   "blind_answer": "c",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2042G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "hätten … ziehen sollen (regret); 'würden … sollen' and 'wären … sollen' are not usable here.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2053G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Participle adjective needs the ending: 'geschiedene Eltern'; 'geschieden'/'scheiden' cannot stand before the noun.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2063G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Different subject (du) forces 'dass'; 'zu'/'um' are ungrammatical with a subject and finite verb.",
+   "fixed_in_version": null,
+   "blind_answer": "c",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2072G-a",
+   "version": 1,
+   "verdict": "sent back",
+   "reason": "Rule 13: 'Nachdem wir den Film gesehen haben, gingen wir …' is a Zeitenfolge slip but common in native speech and even writing (Perfekt replacing Plusquamperfekt), so 'haben' is defensible. Replace 'haben' with a clearly wrong form, e.g. 'hätten'.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": false,
+    "needs_material": null,
+    "a1_rules": false,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2083G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "sein + zu (Passiversatz): 'sind nur online zu kaufen'; 'werden … zu kaufen' and 'lassen … zu kaufen' are ungrammatical.",
+   "fixed_in_version": null,
+   "blind_answer": "c",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2093G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Perfekt with modal uses haben: 'habe … bleiben können'; 'bin'/'war' are wrong.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2103G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Ersatzinfinitiv: 'hatte … warten müssen'; 'gemusst' and 'musste' are wrong after 'hatte … warten'.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2112G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "jemandem etwas leihen: dative feminine 'der'; 'die' (accusative already taken) and 'denen' (plural) are wrong.",
+   "fixed_in_version": null,
+   "blind_answer": "c",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 1,
+   "stage": "blind check",
+   "item": "2122G-a",
+   "version": 1,
+   "verdict": "pass",
+   "reason": "Indirect yes/no question needs 'ob'; 'wenn' for 'ob' is not standard, 'was' leaves no gap in the clause.",
+   "fixed_in_version": null,
+   "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  }
+ ]
+}
