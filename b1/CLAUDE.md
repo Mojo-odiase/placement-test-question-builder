@@ -19,3 +19,7 @@ This folder produces the item set for the Lingoda B1 check: 86 scored items (93 
 - `b1/sources/goethe-b1-wortliste.*`: Goethe-Zertifikat B1 Wortliste (✅ goethe.de). Used by the level check.
 - **Not available:** the B1 point plan and the Lingoda B1 course material (chapter vocabulary and grammar). Judge level from the lesson objective, chapter order (B1.1 → B1.2 → B1.3, Kap. 1–12 each) and the word list. Anything only the course can confirm goes into `course_team_questions`.
 - Use the model tests for lengths, instruction patterns and distractor styles. Never copy their items.
+
+## Decisions from the owner
+
+- **Section clock (28 Dec 2026):** the section rules and the solved example are shown before the section clock starts. Item times (≤ 90 % of the clock) cover the items only.

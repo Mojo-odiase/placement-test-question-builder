@@ -212,11 +212,9 @@
    "point_examples": null,
    "clarity_check": "The card names the setting (job interview), the person (the interviewer) and the action; two verb-first checklist lines say exactly what to include; the solved neighbour example shows the format.",
    "cheat_check": "Live speech with a timer: a chatbot can draft a text, but reading it aloud in one take adds little over a B1 learner's own short answer, and the content is personal.",
-   "notes": "Checklist lines reworded from the draft (verb first, no \"what you do or did\" alternative; research §2). Model answer ≈ 50 words ≈ 40 s at B1 pace, so \"about 45 seconds\" with a 60 s stop fits (rule 18). Time 60 s = ≈ 10 s reading + ≈ 45 s speaking + start. Learners without a job: the note covers it; training and studies count.",
+   "notes": "Checklist lines reworded from the draft (verb first, no \"what you do or did\" alternative; research §2). Model answer ≈ 50 words ≈ 40 s at B1 pace, so \"about 45 seconds\" with a 60 s stop fits (rule 18). Time 60 s = ≈ 10 s reading + ≈ 45 s speaking + start. Learners without a job: the note covers it; training and studies count. Owner answer (28 Dec 2026): the section rules and the solved example are shown before the section clock starts, so item times cover the items only.",
    "change_log": [],
-   "open_questions": [
-    "Are the section rules and the solved example shown before the section clock starts? Sprechen 1 (162 s budget) and Sprechen 2 only fit if they are (research §2)."
-   ],
+   "open_questions": [],
    "course_team_questions": []
   },
   {
