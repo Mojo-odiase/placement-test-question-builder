@@ -258,13 +258,11 @@
    "time": 50,
    "clarity_check": "One plain question with its condition (since the swimming-pool message); three possible changes of habit.",
    "cheat_check": "All three options are sensible fake-news habits, each named in the post; only the post decides. „prüft“ paraphrases „auf einer offiziellen Seite gefunden“.",
-   "notes": "Fake news (1081R): checking a message before sharing it. One fact: his new rule (last sentence); the two other habits are rejected in the post.",
+   "notes": "Fake news (1081R): checking a message before sharing it. One fact: his new rule (last sentence); the two other habits are rejected in the post. Owner answer (28 Dec 2026): keep 15 examples; the forum questions get no example of their own.",
    "change_log": [
     "v2: post rewritten: two other sensible habits (ask the sender, read a newspaper) are named and rejected in the post; wrong options are now these moderate habits (after check round 1)"
    ],
-   "open_questions": [
-    "Lesen 2 has two task types (headings, forum) but the requirements allow one example (example-9, headings). Add a second example for the forum questions (16 examples), or is the forum format familiar enough?"
-   ],
+   "open_questions": [],
    "course_team_questions": []
   },
   {

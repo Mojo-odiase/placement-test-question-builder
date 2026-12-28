@@ -23,3 +23,4 @@ This folder produces the item set for the Lingoda B1 check: 86 scored items (93 
 ## Decisions from the owner
 
 - **Section clock (28 Dec 2026):** the section rules and the solved example are shown before the section clock starts. Item times (≤ 90 % of the clock) cover the items only.
+- **Examples (28 Dec 2026):** keep 15 examples. Lesen 2 has one example (headings); the forum questions get none of their own.
