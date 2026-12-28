@@ -24,3 +24,5 @@ This folder produces the item set for the Lingoda B1 check: 86 scored items (93 
 
 - **Section clock (28 Dec 2026):** the section rules and the solved example are shown before the section clock starts. Item times (≤ 90 % of the clock) cover the items only.
 - **Examples (28 Dec 2026):** keep 15 examples. Lesen 2 has one example (headings); the forum questions get none of their own.
+- **2022G and 3043G (28 Dec 2026):** a Nullartikel item whose key is the only article-less option is too obvious; a wrong option heard in everyday speech ("auf meinem Schreibtisch gestellt") is not acceptable. Wrong options must be wrong in every register.
+- **3094X (28 Dec 2026, delegated to the lead):** keep the interviewers' side of the recording.

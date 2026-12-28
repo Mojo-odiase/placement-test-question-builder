@@ -79,7 +79,7 @@
   },
   {
    "id": "2022G-a",
-   "version": 3,
+   "version": 4,
    "lesson": "2022G",
    "part": null,
    "fs": "gr_art",
@@ -87,37 +87,37 @@
    "response": "mc",
    "material": null,
    "paragraph": null,
-   "question": "Für den neuen Werbespot suchen wir jemanden, der fließend ___ spricht.",
+   "question": "Für die neue Werbekampagne brauchen wir noch ___.",
    "options": {
-    "a": "Spanisch",
-    "b": "ein Spanisch",
-    "c": "das Spanisch"
+    "a": "Geld",
+    "b": "Logo",
+    "c": "Plakat"
    },
    "tokens": null,
    "instruction": "Read the sentence. Choose the word that fits: a, b or c.",
    "answer": "a",
    "wrong_options": {
-    "b": "A language as a skill (\"Spanisch sprechen\") takes no article: \"der ein Spanisch spricht\" is wrong.",
-    "c": "\"der das Spanisch spricht\" is wrong: no article with a language you speak (only with a modifier, e.g. \"das Spanisch aus Mexiko\")."
+    "b": "\"Logo\" is a countable noun in the singular: it needs an article (\"ein Logo\"); \"brauchen wir noch Logo\" is wrong.",
+    "c": "\"Plakat\" is a countable noun in the singular: it needs an article (\"ein Plakat\"); \"brauchen wir noch Plakat\" is wrong."
    },
    "wrong_option_sources": {},
    "global_evidence": "",
    "lesson_words": [
-    "Werbespot"
+    "Werbekampagne",
+    "Logo"
    ],
    "time": 22,
-   "clarity_check": "One gap before \"spricht\"; all three options are two words and differ only in the word before \"Spanisch\".",
+   "clarity_check": "One gap at the end; three nouns that all fit the topic, so only the article rule decides.",
    "cheat_check": "A chatbot solves it from a photo, but a solid learner needs about 20 s; text-section risk accepted by the brief.",
-   "notes": "Nullartikel with a language after \"sprechen\". v3: \"fließend\" moved into the sentence (re-check round 2: as an option it was a memorised-phrase cue). Residual cue: the key is the only one-word option. Every Nullartikel item with article options has this; accepted because all three options are the same noun and the learner must still know that no article is used. Raised as an open question.",
+   "notes": "Nullartikel: an uncountable noun (Geld) takes no article; a singular countable noun (Logo, Plakat) cannot stand without one. All options are single nouns that all make sense for a campaign, so the learner must know when German drops the article and when it does not. The plural forms (Logos, Plakate) differ from the singular, so no option reads as an article-less plural.",
    "change_log": [
     "v2: new sentence (language instead of profession) so all three options have two words; removes the length cue of the one-word key (after check round 1)",
-    "v3: \"fließend\" moved from option a into the sentence; options now Spanisch / ein Spanisch / das Spanisch (after re-check round 2)."
+    "v3: \"fließend\" moved from option a into the sentence; options now Spanisch / ein Spanisch / das Spanisch (after re-check round 2).",
+    "v4: new item: three nouns of the same class (Geld / Logo / Plakat), only the uncountable one works without an article; replaces the \"fließend Spanisch\" version (owner feedback 28 Dec 2026)"
    ],
-   "open_questions": [
-    "2022G: in a Nullartikel item the key is always the option without an article, so it is shorter than the others. Accept this cue, or test Nullartikel differently (e.g. word order or a typed gap)?"
-   ],
+   "open_questions": [],
    "course_team_questions": [
-    "Does B1.2 Kap. 2 teach the Nullartikel with languages (\"Spanisch sprechen\")?"
+    "Does B1.2 Kap. 2 teach the Nullartikel with uncountable nouns (Geld, Zeit) vs singular countable nouns?"
    ]
   },
   {

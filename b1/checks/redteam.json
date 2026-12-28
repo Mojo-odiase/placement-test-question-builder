@@ -809,6 +809,24 @@
       "why": "Options 20 / 90 / 60 are all round numbers from the recording; no odd one out, key needs the audio.",
       "fix": "",
       "fixed_in_version": null
+    },
+    {
+      "round": 3,
+      "item": "2022G-a",
+      "version": 4,
+      "level": "risk accepted",
+      "why": "Photo + chatbot answers in ~15-20 s vs 22 s item time; a translator flags 'noch Logo' only if the learner thinks to test each option. No length, class or article cue among the options. Brief accepts on-screen grammar risk; no item-level fix helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 3,
+      "item": "3043G-a",
+      "version": 2,
+      "level": "risk accepted",
+      "why": "One photo of the email lets a chatbot fill all 8 gaps at once (~40-60 s of the 4-min section). v2 adds no new cue: the three participles are real forms, the key is not marked by length or class. Brief keeps the format; no item-level fix helps.",
+      "fix": "",
+      "fixed_in_version": null
     }
   ]
 }

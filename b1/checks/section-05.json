@@ -352,6 +352,28 @@
     "cheat_ok": true,
     "accepted_complete": null
    }
+  },
+  {
+   "round": 4,
+   "stage": "re-check",
+   "item": "2022G-a",
+   "version": 4,
+   "verdict": "pass",
+   "reason": "Meets the owner's standard: all three options are bare nouns of the same length range and class, so the key is not the only article-less, shorter or odd-class option. 'brauchen wir noch Logo/Plakat' is wrong in every register: the full sentence with 'wir' rules out headline/note style, colloquial 'logo' (= klar) leaves 'brauchen' without an object, and the plurals are Logos/Plakate. Meaning alone points to Logo/Plakat (campaign items), so only the mass-noun rule gives Geld. Mild residual: Geld is the semantic odd one out; not a reliable cue.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
   }
  ]
 }

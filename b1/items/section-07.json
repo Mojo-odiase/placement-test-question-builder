@@ -10,7 +10,7 @@
       "id": "S07-M1",
       "kind": "text",
       "situation": "Priya schreibt ihrer Freundin Jana.",
-      "content": "Liebe Jana,\n\ndanke für deine Nachricht! Am Samstag war ich mit Kollegen beim Fußball. Wir standen neben den (1) Fans der anderen Mannschaft. Die Stimmung war super. Am Sonntag bin ich dann selbst zehn Kilometer gelaufen, (2) einmal stehen zu bleiben. Ich fahre jetzt mit dem Rad zur Arbeit. Es (3) dann im Keller vom Büro.\n\nNach einem Konzert habe ich eine bekannte Sängerin getroffen! Das Foto mit ihr habe ich gleich auf (4) Schreibtisch gestellt. Mein Bruder hat bald Geburtstag. Ich schenke (5) eine Karte für ihr nächstes Konzert. Er möchte in Leipzig studieren. Die Prüfung dort (6) letztes Jahr sehr schwer gewesen sein, sagen seine Freunde.\n\nIch kaufe jetzt nur noch faire Kleidung. Hast du schon einmal (7) nachgedacht, woher deine T-Shirts kommen?\n\nGestern hatte ich ein Vorstellungsgespräch. Die Chefin und ich haben fast eine Stunde (8) gesprochen.\n\nViele Grüße\nPriya",
+      "content": "Liebe Jana,\n\ndanke für deine Nachricht! Am Samstag war ich mit Kollegen beim Fußball. Wir standen neben den (1) Fans der anderen Mannschaft. Die Stimmung war super. Am Sonntag bin ich dann selbst zehn Kilometer gelaufen, (2) einmal stehen zu bleiben. Ich fahre jetzt mit dem Rad zur Arbeit. Es (3) dann im Keller vom Büro.\n\nNach einem Konzert habe ich im Café eine bekannte Sängerin getroffen! Sie hat sich sogar kurz zu uns an den Tisch (4). Mein Bruder hat bald Geburtstag. Ich schenke (5) eine Karte für ihr nächstes Konzert. Er möchte in Leipzig studieren. Die Prüfung dort (6) letztes Jahr sehr schwer gewesen sein, sagen seine Freunde.\n\nIch kaufe jetzt nur noch faire Kleidung. Hast du schon einmal (7) nachgedacht, woher deine T-Shirts kommen?\n\nGestern hatte ich ein Vorstellungsgespräch. Die Chefin und ich haben fast eine Stunde (8) gesprochen.\n\nViele Grüße\nPriya",
       "people": [
         "Priya: writes the email",
         "Jana: Priya's friend, receives the email"
@@ -170,14 +170,14 @@
       "time": 25,
       "clarity_check": "Gap (3) is the verb of a short sentence about where the bike is.",
       "cheat_check": "A chatbot can fill all gaps from a photo of the email; the 4-minute clock (about 25 s per gap including reading) leaves little time, and the brief accepts the risk for text sections.",
-      "notes": "Verb with situative complement (wo? + dative: \"im Keller\"; \"Es\" = das Rad) vs directive verbs (stellen, legen). Options vary the verb; 3043G varies the case after a directive verb, so the two gaps test different things. Autocheck rule-2 flag is a false alarm: \"stehen\" appears in gap (2)'s clause (\"stehen zu bleiben\", another meaning); this is a grammar gap, not a reading item, and the wrong options \"stellt\"/\"legt\" are just as plausible to a word matcher.",
+      "notes": "Verb with situative complement (wo? + dative: \"im Keller\"; \"Es\" = das Rad) vs directive verbs (stellen, legen). Options vary the verb; 3043G (gap 4) tests the directive pair setzen/sitzen in the Perfekt, so the two gaps use different verbs and contexts. Autocheck rule-2 flag is a false alarm: \"stehen\" appears in gap (2)'s clause (\"stehen zu bleiben\", another meaning); this is a grammar gap, not a reading item, and the wrong options \"stellt\"/\"legt\" are just as plausible to a word matcher.",
       "change_log": [],
       "open_questions": [],
       "course_team_questions": []
     },
     {
       "id": "3043G-a",
-      "version": 1,
+      "version": 2,
       "lesson": "3043G",
       "part": null,
       "fs": "gr_kasus",
@@ -187,16 +187,16 @@
       "paragraph": null,
       "question": "(4)",
       "options": {
-        "a": "meinen",
-        "b": "meinem",
-        "c": "meiner"
+        "a": "gesetzt",
+        "b": "gesessen",
+        "c": "gelegen"
       },
       "tokens": null,
       "instruction": "Read the email. Choose a, b or c for each gap.",
       "answer": "a",
       "wrong_options": {
-        "b": "\"stellen\" + auf answers \"wohin?\" and needs the accusative: \"auf meinem Schreibtisch gestellt\" is wrong.",
-        "c": "\"meiner\" is feminine or genitive; \"Schreibtisch\" is masculine."
+        "b": "\"sitzen\" answers \"wo?\" and is not reflexive: \"hat sich … an den Tisch gesessen\" is wrong.",
+        "c": "\"liegen\" answers \"wo?\" and is not reflexive: \"hat sich … an den Tisch gelegen\" is wrong."
       },
       "wrong_option_sources": {},
       "global_evidence": "",
@@ -204,13 +204,13 @@
         "Leipzig"
       ],
       "time": 25,
-      "clarity_check": "Gap (4) sits between \"auf\" and \"Schreibtisch\"; the options differ only in the ending.",
+      "clarity_check": "Gap (4) ends the sentence \"Sie hat sich … an den Tisch (4).\"; the options are three participles.",
       "cheat_check": "A chatbot can fill all gaps from a photo of the email; the 4-minute clock (about 25 s per gap including reading) leaves little time, and the brief accepts the risk for text sections.",
-      "notes": "Directive complement: stellen + auf + accusative (wohin?).",
-      "change_log": [],
-      "open_questions": [
-        "\"auf meinem Schreibtisch gestellt\" is wrong in standard German but heard in speech; the item relies on the textbook rule. Confirm."
+      "notes": "Directive complement: sich setzen + an + accusative (wohin?: \"an den Tisch\"). Wrong options are the situative verbs sitzen and liegen, which are wrong in every register with \"sich\" and the accusative. Distinct from gap (3) / 3033G (situative stehen vs stellen/legen in the present): here the verb pair is setzen/sitzen in the Perfekt.",
+      "change_log": [
+        "v2: gap (4) now tests the verb: \"Sie hat sich … an den Tisch (4)\" with gesetzt / gesessen / gelegen; the dative option \"auf meinem Schreibtisch gestellt\" (heard in speech) is gone (owner feedback 28 Dec 2026)"
       ],
+      "open_questions": [],
       "course_team_questions": []
     },
     {
