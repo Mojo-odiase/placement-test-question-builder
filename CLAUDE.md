@@ -18,3 +18,7 @@ This repo produces the item set for the Lingoda A1 check: 83 scored items plus 1
 
 - `sources/*.txt`: text of the Goethe Start Deutsch 1 Modellsatz and the telc A1 Übungstest 1 (PDFs alongside). Use them for text lengths, instruction patterns and distractor styles. Never copy their items.
 - The Lingoda A1.1 sample questions and the Lingoda chapter contents are **not** available. Judge level from the lesson objective, the chapter order (A1.1 Kap. 1–12, then A1.2 Kap. 1–12) and the Goethe A1 word list (`sources/goethe-a1-wortliste.txt` if present).
+
+## B1 check
+
+The B1 check lives in `b1/` with its own brief, requirements, format, tools and outputs. For B1 work read `b1/CLAUDE.md` first; the A1 rules above don't apply there except through the B1 brief.
