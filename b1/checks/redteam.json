@@ -1,0 +1,814 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "item": "3101X-a",
+      "version": 1,
+      "level": "holds",
+      "why": "Card is on screen and a chatbot could draft a self-introduction in ~20-30 s, but the content is the learner's own work, it is 1 point, and a solid learner can say it unaided; one live take of 60 s; section slack after both tasks is ~30-40 s.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1104S-a",
+      "version": 1,
+      "level": "holds",
+      "why": "Jonas's opinion is only in the audio, no German on screen; a chatbot needs a transcript first (play + ~30 s), then a 40-s live take: does not fit the 3-min clock after part A. Point 1 is personal.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1014S-a",
+      "version": 1,
+      "level": "holds",
+      "why": "Photo of card + chatbot ~20-30 s per card vs 15 s reading; 6 cards x ~40 s leave ~60 s slack, so at most ~2 cards could be cheated. Content is the learner's own job.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1044S-a",
+      "version": 1,
+      "level": "holds",
+      "why": "As 1014S: clock slack covers ~2 cheated cards at most; content is the learner's own habits.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2061X-a",
+      "version": 2,
+      "level": "holds",
+      "why": "Reaction to news; a chatbot answer is generic but a B1 learner says the same in one take; clock slack ~60 s for the section.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3034X-a",
+      "version": 1,
+      "level": "holds",
+      "why": "Advice is generic, so a chatbot answer would score; but photo + chatbot + reading aloud (~25-30 s extra) fits for only ~2 of 6 cards and it is 1 point.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1121X-a",
+      "version": 1,
+      "level": "holds",
+      "why": "World-knowledge content (a person from history) is easy for a chatbot, but the learner may name anyone and facts aren't checked, so own knowledge is enough; same clock limit as the other cards.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3014S-a",
+      "version": 1,
+      "level": "holds",
+      "why": "Generic content (a game), but any game from the learner's life counts; same clock limit (~2 cards cheatable at most).",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1031X-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Text on screen: one photo of the sentence and options, chatbot answers in ~15-25 s, about the item's own time; 10 items fit the 5-min clock at the fast end. Real forms, no odd one out or length cue. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2011X-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Text on screen: one photo of the sentence and options, chatbot answers in ~15-25 s, about the item's own time; 10 items fit the 5-min clock at the fast end. Real forms, no odd one out or length cue. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3071R-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Text on screen: one photo of the sentence and options, chatbot answers in ~15-25 s, about the item's own time; 10 items fit the 5-min clock at the fast end. Real forms, no odd one out or length cue. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3113X-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Text on screen: one photo of the sentence and options, chatbot answers in ~15-25 s, about the item's own time; 10 items fit the 5-min clock at the fast end. Real forms, no odd one out or length cue. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2064X-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Text on screen: one photo of the sentence and options, chatbot answers in ~15-25 s, about the item's own time; 10 items fit the 5-min clock at the fast end. Real forms, no odd one out or length cue. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1083X-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Text on screen: one photo of the sentence and options, chatbot answers in ~15-25 s, about the item's own time; 10 items fit the 5-min clock at the fast end. Real forms, no odd one out or length cue. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3072G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Text on screen: one photo of the sentence and options, chatbot answers in ~15-25 s, about the item's own time; 10 items fit the 5-min clock at the fast end. Real forms, no odd one out or length cue. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3092G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Text on screen: one photo of the sentence and options, chatbot answers in ~15-25 s, about the item's own time; 10 items fit the 5-min clock at the fast end. Real forms, no odd one out or length cue. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3112G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Text on screen: one photo of the sentence and options, chatbot answers in ~15-25 s, about the item's own time; 10 items fit the 5-min clock at the fast end. Real forms, no odd one out or length cue. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3122G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Text on screen: one photo of the sentence and options, chatbot answers in ~15-25 s, about the item's own time; 10 items fit the 5-min clock at the fast end. Real forms, no odd one out or length cue. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1012G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1022G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1032G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1042G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1052G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1063G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1072G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1082G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1092G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1103G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1112G-a",
+      "version": 2,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1123G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2012G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2022G-a",
+      "version": 3,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2033G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2042G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2053G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2063G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2072G-a",
+      "version": 2,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2083G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2093G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2103G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2112G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2122G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "On-screen grammar: photo + chatbot ~15-25 s vs item time ~20-22 s; most of the 12 items fit the 5-min clock. All three options are real forms, no length or odd-one-out cue seen. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1013X-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Short text on screen: photo of text + question, chatbot answer ~25-35 s, well inside the item time (~50 s) and the 6-min clock. Brief keeps reading on screen; no item-level change reduces this. Screen-only, b (work every day in the office) is an unlikely wish, so a guesser narrows to a/c.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1102X-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Short text on screen: photo of text + question, chatbot answer ~25-35 s, well inside the item time (~50 s) and the 6-min clock. Brief keeps reading on screen; no item-level change reduces this. Options give nothing without the text.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2023R-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Short text on screen: photo of text + question, chatbot answer ~25-35 s, well inside the item time (~50 s) and the 6-min clock. Brief keeps reading on screen; no item-level change reduces this. Social-media promotion (b) is a common idea, but a and c are equally plausible offers.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3091R-a",
+      "version": 2,
+      "level": "risk accepted",
+      "why": "Short text on screen: photo of text + question, chatbot answer ~25-35 s, well inside the item time (~50 s) and the 6-min clock. Brief keeps reading on screen; no item-level change reduces this. v2 key (certificates only after the invitation) runs against common practice, so world knowledge no longer helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3051R-a",
+      "version": 2,
+      "level": "risk accepted",
+      "why": "Short text on screen: photo of text + question, chatbot answer ~25-35 s, well inside the item time (~50 s) and the 6-min clock. Brief keeps reading on screen; no item-level change reduces this. v2 asks a local date only the text gives.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2092R-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Short text on screen: photo of text + question, chatbot answer ~25-35 s, well inside the item time (~50 s) and the 6-min clock. Brief keeps reading on screen; no item-level change reduces this. Options give nothing without the text.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3013G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "One or two photos of the email let a chatbot fill all 8 gaps in one query (~40-60 s for the whole 4-min section), the largest cheat gain in the test. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3023G-a",
+      "version": 2,
+      "level": "risk accepted",
+      "why": "One or two photos of the email let a chatbot fill all 8 gaps in one query (~40-60 s for the whole 4-min section), the largest cheat gain in the test. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3033G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "One or two photos of the email let a chatbot fill all 8 gaps in one query (~40-60 s for the whole 4-min section), the largest cheat gain in the test. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3043G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "One or two photos of the email let a chatbot fill all 8 gaps in one query (~40-60 s for the whole 4-min section), the largest cheat gain in the test. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3053G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "One or two photos of the email let a chatbot fill all 8 gaps in one query (~40-60 s for the whole 4-min section), the largest cheat gain in the test. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3063G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "One or two photos of the email let a chatbot fill all 8 gaps in one query (~40-60 s for the whole 4-min section), the largest cheat gain in the test. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3083G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "One or two photos of the email let a chatbot fill all 8 gaps in one query (~40-60 s for the whole 4-min section), the largest cheat gain in the test. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3102G-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "One or two photos of the email let a chatbot fill all 8 gaps in one query (~40-60 s for the whole 4-min section), the largest cheat gain in the test. Brief keeps the format; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3024X-a",
+      "version": 1,
+      "level": "holds",
+      "why": "Line is audio only. Screen-only: all three reactions fit some plausible line on the topic, so a photo gives a chatbot nothing. A live-translation app on the 4-5 s line adds ~10-20 s per item, partly inside 30 s; gain small. Screen-only guess is the reason (a), which is wrong.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3084X-a",
+      "version": 1,
+      "level": "holds",
+      "why": "Line is audio only. Screen-only: all three reactions fit some plausible line on the topic, so a photo gives a chatbot nothing. A live-translation app on the 4-5 s line adds ~10-20 s per item, partly inside 30 s; gain small.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2082X-a",
+      "version": 1,
+      "level": "holds",
+      "why": "Line is audio only. Screen-only: all three reactions fit some plausible line on the topic, so a photo gives a chatbot nothing. A live-translation app on the 4-5 s line adds ~10-20 s per item, partly inside 30 s; gain small. a and b are both reasons; the line decides theatre vs cinema.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2123X-a",
+      "version": 1,
+      "level": "holds",
+      "why": "Line is audio only. Screen-only: all three reactions fit some plausible line on the topic, so a photo gives a chatbot nothing. A live-translation app on the 4-5 s line adds ~10-20 s per item, partly inside 30 s; gain small. b and c mirror each other.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3103X-a",
+      "version": 2,
+      "level": "holds",
+      "why": "Line is audio only. Screen-only: all three reactions fit some plausible line on the topic, so a photo gives a chatbot nothing. A live-translation app on the 4-5 s line adds ~10-20 s per item, partly inside 30 s; gain small. v2: b (named day) and c (documents) now answer other plausible interview-closing lines.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2102X-a",
+      "version": 2,
+      "level": "holds",
+      "why": "Line is audio only. Screen-only: all three reactions fit some plausible line on the topic, so a photo gives a chatbot nothing. A live-translation app on the 4-5 s line adds ~10-20 s per item, partly inside 30 s; gain small. v2 neutral situation line no longer points to b.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2043X-a",
+      "version": 1,
+      "level": "fix needed",
+      "why": "Answerable from the screen: a rebuts a common claim (sharing a flat is only for young people), c rebuts a claim nobody makes (students don't like WGs) and b agrees with an odd one (students should live alone). A chatbot or a test-wise learner picks a without the line.",
+      "fix": "Replace c with a polite disagreement with another common claim about Wohnen that does not fit this line: c) 'Da bin ich anderer Meinung. Auf dem Land kann man auch gut wohnen.' Line, a and b unchanged; key stays a.",
+      "fixed_in_version": 2
+    },
+    {
+      "round": 1,
+      "item": "3124X-a",
+      "version": 2,
+      "level": "holds",
+      "why": "Line is audio only. Screen-only: all three reactions fit some plausible line on the topic, so a photo gives a chatbot nothing. A live-translation app on the 4-5 s line adds ~10-20 s per item, partly inside 30 s; gain small. v2 b reverses the roles; screen gives nothing.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1034R-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Article and posts on screen: ~4 photos and queries (~2-2.5 min) answer all 6 items inside the 8-min clock. Brief keeps reading on screen. Screen-only, a ('Ab jetzt keine Autos mehr') is an overclaim a guesser drops.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2121R-a",
+      "version": 2,
+      "level": "risk accepted",
+      "why": "Article and posts on screen: ~4 photos and queries (~2-2.5 min) answer all 6 items inside the 8-min clock. Brief keeps reading on screen. 'nur für Jugendliche' is an overclaim a guesser drops; text section, rewrite would not reduce chatbot use.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3082R-a",
+      "version": 3,
+      "level": "risk accepted",
+      "why": "Article and posts on screen: ~4 photos and queries (~2-2.5 min) answer all 6 items inside the 8-min clock. Brief keeps reading on screen. 'nur für Milch und Bananen' is an overclaim a guesser drops; text section.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1081R-a",
+      "version": 2,
+      "level": "risk accepted",
+      "why": "Article and posts on screen: ~4 photos and queries (~2-2.5 min) answer all 6 items inside the 8-min clock. Brief keeps reading on screen. v2 wrong options are sensible habits refuted in the post.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2081R-a",
+      "version": 2,
+      "level": "risk accepted",
+      "why": "Article and posts on screen: ~4 photos and queries (~2-2.5 min) answer all 6 items inside the 8-min clock. Brief keeps reading on screen. Amounts all from the post; '6 Euro' is close to real streaming fees, slight world-knowledge pull.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1073R-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Article and posts on screen: ~4 photos and queries (~2-2.5 min) answer all 6 items inside the 8-min clock. Brief keeps reading on screen. Screen-only, paying to write messages (b) is the usual freemium model; text section, accepted.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1023X-a",
+      "version": 2,
+      "level": "fix needed",
+      "why": "Answerable from the screen via 3094X, which is read before the same play: its options 'wie die drei mit schwierigen Kunden umgehen / wie viel Erfahrung die drei haben / wie viel Gehalt die drei möchten' describe three people judged on experience and pay wishes = applicants, so c (Vorstellungsgespräche) follows without the audio.",
+      "fix": "Edit 3094X (see its row) so its options no longer describe applicants; 1023X itself unchanged.",
+      "fixed_in_version": 3
+    },
+    {
+      "round": 1,
+      "item": "3094X-a",
+      "version": 2,
+      "level": "fix needed",
+      "why": "Item itself is a good detail item, but its options ('die drei' + experience + the pay they want) give away 1023X's key c from the screen.",
+      "fix": "Stem 'Was ist für Fatima bei den Gesprächen am wichtigsten?'; options a) der Umgang mit schwierigen Kunden b) viel Erfahrung im Beruf c) die Höhe des Gehalts. Each option then echoes a different 1023X option (customers / interviews / salaries), so the screen points nowhere. Key stays a.",
+      "fixed_in_version": 3
+    },
+    {
+      "round": 1,
+      "item": "2051X-a",
+      "version": 2,
+      "level": "holds",
+      "why": "Audio only, 2 plays, both questions read first. Options give nothing without the recording (checked against the other question on the same recording). Live transcription during the play is the only route; the learner still has to read and match within the replay; gain small. v2: a and b equally general; 2113X's floor/beds/walls point to c (flat), which is wrong.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2113X-a",
+      "version": 2,
+      "level": "holds",
+      "why": "Audio only, 2 plays, both questions read first. Options give nothing without the recording (checked against the other question on the same recording). Live transcription during the play is the only route; the learner still has to read and match within the replay; gain small. World knowledge would pick the floor (a), which is wrong; 'Maler' no longer on screen.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3021X-a",
+      "version": 1,
+      "level": "holds",
+      "why": "Audio only, 2 plays, both questions read first. Options give nothing without the recording (checked against the other question on the same recording). Live transcription during the play is the only route; the learner still has to read and match within the replay; gain small. Times in digits, recording in words.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3061X-a",
+      "version": 1,
+      "level": "holds",
+      "why": "Audio only, 2 plays, both questions read first. Options give nothing without the recording (checked against the other question on the same recording). Live transcription during the play is the only route; the learner still has to read and match within the replay; gain small.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1061X-a",
+      "version": 2,
+      "level": "fix needed",
+      "why": "Odd one out: 63 is the only non-round number next to 20 and 90, so a test-wise guesser picks c without the audio (the v1 'mehr als' cue was replaced by this one).",
+      "fix": "In S10-M4 change 'dreiundsechzig' to 'sechzig' and option c to 'aus 60 Ländern', so all three options are round numbers from the recording. Key stays c.",
+      "fixed_in_version": 3
+    },
+    {
+      "round": 1,
+      "item": "2071X-a",
+      "version": 1,
+      "level": "holds",
+      "why": "Audio only, 2 plays, both questions read first. Options give nothing without the recording (checked against the other question on the same recording). Live transcription during the play is the only route; the learner still has to read and match within the replay; gain small. Rafael's 'spannend' is only in the audio.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1114X-a",
+      "version": 2,
+      "level": "holds",
+      "why": "Audio only, 2 plays. v2: a (leaving the place) and b are equally general, c is narrower; a guesser cannot pick by generality. Live transcription is the only route; gain small in 80 s.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3041R-a",
+      "version": 2,
+      "level": "holds",
+      "why": "Audio only, 2 plays. c is the most balanced-sounding option, but a and b are opinions of the same size and come from the recording; a guesser gains a little over chance, not the key. No clean fix without a second defensible answer.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2031R-a",
+      "version": 1,
+      "level": "holds",
+      "why": "Audio only, 2 plays. a needs the turn in the statement; b and c are from the recording and as plausible on screen.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1091X-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "A phone dictation app held to the speaker transcribes the 4-s sentence in one play; retyping 9 words takes ~20 s, inside the 45-s item time and the 3-min clock. Only proctoring or the platform can stop this; no item-level change helps.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "3111X-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "As 1091X: dictation app + retyping 10 words ~20-25 s, fits the item time. No item-level fix.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1051X-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "As 1091X: dictation app + retyping 8 words ~20 s, fits the item time. No item-level fix.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "2091X-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Photo of message + card, chatbot draft ~30-45 s, retyping ~80 words 3-5 min: fits the ~7 min for the email, likely 6/6. Points 1-2 are personal but 'doesn't have to be true' lets a chatbot invent them; point 3 (application documents) is world knowledge fixed by the 3062X requirement. Brief keeps Schreiben (medium); no item-level change without dropping the requirement.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 1,
+      "item": "1074X-a",
+      "version": 1,
+      "level": "risk accepted",
+      "why": "Chatbot reply ~30 s + retyping 2-3 sentences ~45 s: fits 120 s, would score 2/2. Point 1 is personal; point 2 (a disadvantage of buying online) is generic but is the lesson goal. A personal variant ('a problem you had buying online') would still be invented by a chatbot, so no real gain.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 2,
+      "item": "2043X-a",
+      "version": 2,
+      "level": "risk accepted",
+      "why": "v2 c is a polite disagreement with a common housing claim, so the screen leaves a vs c; only a weak convergence cue remains (a shares the theme with b, the act with c) and a chatbot can't decide without the line.",
+      "fix": "Optional: b 'Du hast recht, in einer WG ist es oft zu laut.' removes the shared theme.",
+      "fixed_in_version": null
+    },
+    {
+      "round": 2,
+      "item": "3094X-a",
+      "version": 3,
+      "level": "holds",
+      "why": "Options no longer describe applicants; each echoes a different 1023X option, and the key needs the 'vor allem' line in the audio.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 2,
+      "item": "1023X-a",
+      "version": 3,
+      "level": "risk accepted",
+      "why": "The 3094X give-away is gone; a chatbot may still lean to c because experience and pay sound like hiring criteria, but it can't be sure without the audio.",
+      "fix": "",
+      "fixed_in_version": null
+    },
+    {
+      "round": 2,
+      "item": "1061X-a",
+      "version": 3,
+      "level": "holds",
+      "why": "Options 20 / 90 / 60 are all round numbers from the recording; no odd one out, key needs the audio.",
+      "fix": "",
+      "fixed_in_version": null
+    }
+  ]
+}

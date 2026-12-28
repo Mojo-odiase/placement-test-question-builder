@@ -61,7 +61,7 @@
       "situation": "Lisa und Rafael telefonieren.",
       "plays": 2,
       "duration": 29,
-      "content": "Lisa: Rafael, kommst du am Freitag mit zum Filmfest im Rathaus?\nRafael: Was gibt es denn da?\nLisa: Filme aus zwanzig Ländern. In unserem Viertel wohnen ja Menschen aus über sechzig Ländern. Ich will einen Film aus Marokko sehen.\nRafael: Hm, ich sehe lieber spannende Krimis.\nLisa: Der Film soll toll sein. Man lacht die ganze Zeit, und er dauert nur neunzig Minuten.\nRafael: Na gut, ich komme mit.",
+      "content": "Lisa: Rafael, kommst du am Freitag mit zum Filmfest im Rathaus?\nRafael: Was gibt es denn da?\nLisa: Filme aus zwanzig Ländern. In unserem Viertel wohnen ja Menschen aus sechzig Ländern. Ich will einen Film aus Marokko sehen.\nRafael: Hm, ich sehe lieber spannende Krimis.\nLisa: Der Film soll toll sein. Man lacht die ganze Zeit, und er dauert nur neunzig Minuten.\nRafael: Na gut, ich komme mit.",
       "people": [
         "Lisa: invites a friend",
         "Rafael: her friend"
@@ -110,7 +110,7 @@
   "items": [
     {
       "id": "1023X-a",
-      "version": 1,
+      "version": 3,
       "lesson": "1023X",
       "part": null,
       "fs": "ho_glob",
@@ -120,22 +120,22 @@
       "paragraph": null,
       "question": "Worum geht es in der Besprechung?",
       "options": {
-        "a": "um Beschwerden von Kunden",
-        "b": "um die Gehälter im Team",
-        "c": "um die Planung von Vorstellungsgesprächen"
+        "a": "um Beschwerden von unzufriedenen Kunden",
+        "b": "um die Gehälter im Kundenservice",
+        "c": "um die Vorbereitung der Vorstellungsgespräche"
       },
       "tokens": null,
       "instruction": "Read the question. Then listen. Choose a, b or c.",
       "answer": "c",
       "wrong_options": {
         "a": "Unhappy customers come up only as an interview topic; nobody complains.",
-        "b": "Pay is mentioned only as a question for the applicants, not the team's pay."
+        "b": "Pay is mentioned only as a question for the applicants; the team's pay is not discussed."
       },
       "wrong_option_sources": {
         "a": "text",
         "b": "text"
       },
-      "global_evidence": "No sentence says the meeting plans interviews. The learner must put together: the new post and twelve applications, the interview day (Dienstag), who comes (Lukas), what to ask (pay at the end, customers first), and Lukas writing the questions.",
+      "global_evidence": "No sentence says the meeting prepares interviews. The learner must put together: the new post and twelve applications, the day (Dienstag), who comes (Lukas), what to ask (pay at the end, customers first), and Lukas writing questions. All three options are equally general topics touched on in the recording.",
       "lesson_words": [
         "unzufrieden (unzufriedenen)"
       ],
@@ -143,7 +143,10 @@
       "clarity_check": "Same layout as the example: question and three short options on screen, then the play button (2 plays).",
       "cheat_check": "The answer is only in the audio; options alone give no clue. A live transcription plus chatbot would need both plays and more than the item's time.",
       "notes": "Recording 1 of 4 (team meeting); global question first. Items in this file are in recording order (1023X, 3094X, 2051X, 2113X, 3021X, 3061X, 1061X, 2071X), not in requirements order.",
-      "change_log": [],
+      "change_log": [
+        "v2: options made equally general and equally long (customers' complaints, pay in customer service, preparing interviews); 3094X stem no longer says 'Bewerber' (after check round 1)",
+        "v3: item unchanged; the give-away came from 3094X's options, now neutral (after red team round 1 / re-check round 2)"
+      ],
       "open_questions": [],
       "course_team_questions": [
         "Is 'Vorstellungsgespräch' known by B1.1 Kap. 2, or only from B1.3 Kap. 9?"
@@ -151,7 +154,7 @@
     },
     {
       "id": "3094X-a",
-      "version": 1,
+      "version": 3,
       "lesson": "3094X",
       "part": null,
       "fs": "ho_det",
@@ -159,11 +162,11 @@
       "response": "mc",
       "material": "S10-M1",
       "paragraph": null,
-      "question": "Was ist Fatima bei den Bewerbern am wichtigsten?",
+      "question": "Was ist für Fatima am wichtigsten?",
       "options": {
-        "a": "wie sie mit schwierigen Kunden umgehen",
-        "b": "wie viel Berufserfahrung sie haben",
-        "c": "wie viel Gehalt sie möchten"
+        "a": "der Umgang mit schwierigen Kunden",
+        "b": "viel Erfahrung im Beruf",
+        "c": "die Höhe des Gehalts"
       },
       "tokens": null,
       "instruction": "Read the question. Then listen. Choose a, b or c.",
@@ -178,21 +181,26 @@
       },
       "global_evidence": "",
       "lesson_words": [
-        "unzufrieden (unzufriedenen)"
+        "Umgang"
       ],
       "time": 38,
       "clarity_check": "Same layout as the example: question and three short options on screen, then the play button (2 plays).",
       "cheat_check": "The answer is only in the audio; options alone give no clue. A live transcription plus chatbot would need both plays and more than the item's time.",
-      "notes": "Detail: one fact ('Mich interessiert vor allem …'). The two wrong options are mentioned first, the key comes last with a clear marker (Goethe pattern). Interview question from the interviewer's side; fits 'typische Vorstellungsgesprächsfragen vorhersagen'.",
-      "change_log": [],
+      "notes": "Detail: one fact ('Mich interessiert vor allem …'). Wrong options are mentioned first, the key last with a clear marker. Options no longer describe applicants; each echoes a different 1023X option (customers / experience / pay), so the screen of recording 1 points to no 1023X key.",
+      "change_log": [
+        "v2: stem without 'bei den Bewerbern' (it gave away 1023X); options parallel with 'die drei' (after check round 1)",
+        "v3: options without 'die drei' and pay wishes (they showed applicants and gave away 1023X c): Umgang mit schwierigen Kunden / Erfahrung im Beruf / Höhe des Gehalts (after red team round 1 / re-check round 2)"
+      ],
       "open_questions": [
         "3094X is about preparing for an interview as a candidate; here the learner hears which question the interviewers care about most. OK, or should the recording be a candidate's preparation?"
       ],
-      "course_team_questions": []
+      "course_team_questions": [
+        "Is 'der Umgang mit' known by B1.3 Kap. 9 (3094X)?"
+      ]
     },
     {
       "id": "2051X-a",
-      "version": 1,
+      "version": 2,
       "lesson": "2051X",
       "part": null,
       "fs": "ho_glob",
@@ -202,15 +210,15 @@
       "paragraph": null,
       "question": "Worum geht es in der Nachricht?",
       "options": {
-        "a": "um Probleme mit einem Maler",
+        "a": "um eine schwierige Entscheidung bei Gulnoras Arbeit",
         "b": "um eine große Veränderung in Gulnoras Familie",
-        "c": "um Gulnoras Umzug in eine neue Wohnung"
+        "c": "um Gulnoras Umzug in eine größere Wohnung"
       },
       "tokens": null,
       "instruction": "Read the question. Then listen. Choose a, b or c.",
       "answer": "b",
       "wrong_options": {
-        "a": "A painter is mentioned for the walls; there is no problem with him.",
+        "a": "The hard decision is about the family, not her job; her study ('Arbeitszimmer') becomes the boys' room.",
         "c": "Samir gives up his flat; Gulnora stays ('hier', 'mein Arbeitszimmer')."
       },
       "wrong_option_sources": {
@@ -222,8 +230,10 @@
       "time": 38,
       "clarity_check": "Same layout as the example: question and three short options on screen, then the play button (2 plays).",
       "cheat_check": "The answer is only in the audio; options alone give no clue. A live transcription plus chatbot would need both plays and more than the item's time.",
-      "notes": "Recording 2 (voicemail): patchwork family, neutral. Autochecks: 'Gulnoras', 'Samirs' are names (false alarm). Possible test-wise bias towards the general option b; a and c are both from the recording. The renovation details carry 2113X.",
-      "change_log": [],
+      "notes": "Recording 2 (voicemail): patchwork family, neutral. All three options are general and parallel ('um eine … in/bei Gulnoras …'); no option names the renovation jobs, so nothing gives away 2113X. Autochecks: 'Gulnoras', 'Samirs' are names (false alarm).",
+      "change_log": [
+        "v2: a replaced by an equally general wrong option (a hard decision at work), c reworded; 'Maler' no longer on screen (gave away 2113X) (after check round 1)"
+      ],
       "open_questions": [],
       "course_team_questions": [
         "Is a patchwork family (two families moving together) a topic of B1.2 Kap. 5 (2051X)?"
@@ -231,7 +241,7 @@
     },
     {
       "id": "2113X-a",
-      "version": 1,
+      "version": 2,
       "lesson": "2113X",
       "part": null,
       "fs": "ho_det",
@@ -264,7 +274,9 @@
       "clarity_check": "Same layout as the example: question and three short options on screen, then the play button (2 plays).",
       "cheat_check": "The answer is only in the audio; options alone give no clue. A live transcription plus chatbot would need both plays and more than the item's time.",
       "notes": "DIY vs. service: what they do themselves (selbst) vs. what a painter (Maler) does. 'Fachmann' paraphrases 'Maler'; the two DIY jobs come first. Autochecks: 'Samirs' is a name (false alarm). The floor (the job a guesser would give to a professional) is done by the family, so world knowledge does not help.",
-      "change_log": [],
+      "change_log": [
+        "v2: item unchanged; the give-away came from 2051X option a ('Maler'), now removed (after check round 1)"
+      ],
       "open_questions": [],
       "course_team_questions": [
         "Are 'Maler' and 'Fachmann' known by B1.2 Kap. 11 (2113X)?"
@@ -350,7 +362,7 @@
     },
     {
       "id": "1061X-a",
-      "version": 1,
+      "version": 3,
       "lesson": "1061X",
       "part": null,
       "fs": "ho_det",
@@ -362,7 +374,7 @@
       "options": {
         "a": "aus 20 Ländern",
         "b": "aus 90 Ländern",
-        "c": "aus mehr als 60 Ländern"
+        "c": "aus 60 Ländern"
       },
       "tokens": null,
       "instruction": "Read the question. Then listen. Choose a, b or c.",
@@ -380,8 +392,11 @@
       "time": 38,
       "clarity_check": "Same layout as the example: question and three short options on screen, then the play button (2 plays).",
       "cheat_check": "The answer is only in the audio; options alone give no clue. A live transcription plus chatbot would need both plays and more than the item's time.",
-      "notes": "Recording 4 (phone call, intercultural film festival). Diversity of a city district: 'Nachbarn' paraphrases 'Menschen in unserem Viertel' (rule 1). Autochecks: 'Marokko' is a place name (false alarm). Numbers in words in the audio, digits in the options (rule 4); the films' number comes first. The key is not the largest number, so guessing 'a diverse district = the most countries' fails.",
-      "change_log": [],
+      "notes": "Recording 4 (phone call, intercultural film festival). Diversity of a city district: 'Nachbarn' paraphrases 'Menschen in unserem Viertel' (rule 1). Round numbers in words in the audio (zwanzig, sechzig, neunzig), digits in the options (rule 4); all three options are round numbers from the recording, and the key is neither the largest nor the first number heard. Autochecks: 'Marokko' is a place name (false alarm).",
+      "change_log": [
+        "v2: recording says an exact number ('dreiundsechzig'); options now parallel plain numbers (no 'mehr als') (after check round 1)",
+        "v3: recording says 'sechzig'; options 20 / 90 / 60, all round numbers from the recording (63 was the odd one out) (after red team round 1)"
+      ],
       "open_questions": [],
       "course_team_questions": [
         "Is 'Viertel' (city district) taught by B1.1 Kap. 6 (1061X)?"

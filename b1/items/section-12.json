@@ -251,9 +251,7 @@
    "cheat_check": "A chatbot can write this email, but personal content (own stay abroad) and retyping ≈ 80 words in about 7 minutes give little advantage over the learner's own email; the brief accepts the risk (Schreiben = medium).",
    "notes": "Merged item: point 1 = 2091X, point 2 = 2101X, point 3 = 3062X (2 points each, 2/1/0). Points 1 and 2 as drafted (verb first; \"Tell him about\" → \"Describe\"). Point 3 changed from \"Tell him what he needs (for example documents, language certificate, deadline)\" to \"Tell Daniel two things he needs\": a number gives raters a clear 2/1 line, and the English examples in brackets would hand over the content. Time 400 s (research §2); with the card 520 s ≤ 540 s. Learners who live in Germany now can write about Germany as \"abroad\".",
    "change_log": [],
-   "open_questions": [
-    "Names on Sprechen 2 and Schreiben cards (Daniel, Aylin, Paulo, Ines) sit in card.situation and card.german, not in a material's people list, so validate.py's test-wide name check does not see them. All are from the W1 pool; confirm that is enough, or should these messages also be materials?"
-   ],
+   "open_questions": [],
    "course_team_questions": [
     "Is \"Sprachzertifikat\" (and \"Schulzeugnis\") taught in B1.3 Kap. 6 (3062X)?",
     "Does 2091X (B1.2 Kap. 9) teach the vocabulary for kinds of stays abroad (Au-pair, Auslandssemester, Work and Travel)?"

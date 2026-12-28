@@ -63,7 +63,7 @@
     {
       "id": "S08-M6",
       "kind": "audio",
-      "situation": "Eine Kollegin erzählt von ihren Plänen.",
+      "situation": "Eine Kollegin spricht in der Pause mit Ihnen.",
       "plays": 2,
       "duration": 5,
       "content": "Kollegin: Es könnte sein, dass ich nächstes Jahr in Spanien arbeite.",
@@ -272,7 +272,7 @@
     },
     {
       "id": "3103X-a",
-      "version": 1,
+      "version": 2,
       "lesson": "3103X",
       "part": null,
       "fs": "ko_reag",
@@ -283,15 +283,15 @@
       "question": "Was antworten Sie?",
       "options": {
         "a": "Danke. Darf ich fragen, an welchem Tag genau?",
-        "b": "Danke. Darf ich fragen, warum Sie sich nicht melden?",
-        "c": "Danke. Ist der Montag für Sie wirklich sicher?"
+        "b": "Gut, dann warte ich am Donnerstag auf Ihren Anruf.",
+        "c": "Gern. Bis wann brauchen Sie meine Zeugnisse?"
       },
       "tokens": null,
       "instruction": "Read the three answers. Then listen. Choose the best answer.",
       "answer": "a",
       "wrong_options": {
-        "b": "Misunderstands the line: the interviewer says they will get in touch.",
-        "c": "No day was named; the interviewer only said 'irgendwann nächste Woche'."
+        "b": "Names a day; the interviewer only said 'irgendwann nächste Woche'.",
+        "c": "The interviewer did not ask for documents."
       },
       "wrong_option_sources": null,
       "global_evidence": "",
@@ -299,8 +299,10 @@
       "time": 30,
       "clarity_check": "Same layout and action as the example: three written answers, one play button, one choice.",
       "cheat_check": "The line is audio only; all three answers fit some line on the topic, so a photo of the screen gives a chatbot nothing to work with. A live transcription app would help, but within ~30 s and two plays the gain is small (brief: Redemittel in the ear).",
-      "notes": "The line is vague ('irgendwann'); the key reacts with a polite, targeted question (vague vs. specific language, interview setting).",
-      "change_log": [],
+      "notes": "The line is vague ('irgendwann'); the key reacts with a polite, targeted question. b fits a closing line with a named day ('Wir rufen Sie am Donnerstag an'), c a request for documents: all three are natural interview-closing replies, only the line decides. Two questions and one statement, so the key is not the odd one out.",
+      "change_log": [
+        "v2: b and c rewritten as natural replies to other interview-closing lines (named day, request for documents) (after check round 1)"
+      ],
       "open_questions": [],
       "course_team_questions": [
         "Does 3103X teach 'irgendwann' as a vague expression and polite targeted questions ('Darf ich fragen, …?')?"
@@ -308,7 +310,7 @@
     },
     {
       "id": "2102X-a",
-      "version": 1,
+      "version": 2,
       "lesson": "2102X",
       "part": null,
       "fs": "ko_erkl",
@@ -336,7 +338,9 @@
       "clarity_check": "Same layout and action as the example: three written answers, one play button, one choice.",
       "cheat_check": "The line is audio only; all three answers fit some line on the topic, so a photo of the screen gives a chatbot nothing to work with. A live transcription app would help, but within ~30 s and two plays the gain is small (brief: Redemittel in the ear).",
       "notes": "The line expresses a possibility ('Es könnte sein, dass …'); the key keeps it a possibility ('Das wäre schön', 'ob es klappt').",
-      "change_log": [],
+      "change_log": [
+        "v2: situation line of S08-M6 neutralised ('erzählt von ihren Plänen' gave away the future/possibility reading, so b was answerable from the screen) (checker round 1)"
+      ],
       "open_questions": [],
       "course_team_questions": [
         "Are 'Es könnte sein, dass …' and 'klappen' used in B1.2 Kap. 10 (2102X)?"
@@ -344,7 +348,7 @@
     },
     {
       "id": "2043X-a",
-      "version": 1,
+      "version": 2,
       "lesson": "2043X",
       "part": null,
       "fs": "ko_reag",
@@ -356,14 +360,14 @@
       "options": {
         "a": "Das sehe ich anders. Auch viele Ältere wohnen gern zusammen.",
         "b": "Du hast recht, Studenten sollten lieber allein wohnen.",
-        "c": "Da bin ich anderer Meinung. Auch Studenten wohnen gern in WGs."
+        "c": "Da bin ich anderer Meinung. Auch auf dem Land wohnt man gut."
       },
       "tokens": null,
       "instruction": "Read the three answers. Then listen. Choose the best answer.",
       "answer": "a",
       "wrong_options": {
         "b": "Agrees with something the colleague did not say: he thinks a WG is for students.",
-        "c": "Disagrees, but with something the colleague did not say: he agrees that students like WGs."
+        "c": "Disagrees with a claim nobody made here: the colleague talks about WGs and students, not about living in the country."
       },
       "wrong_option_sources": null,
       "global_evidence": "",
@@ -371,8 +375,10 @@
       "time": 30,
       "clarity_check": "Same layout and action as the example: three written answers, one play button, one choice.",
       "cheat_check": "The line is audio only; all three answers fit some line on the topic, so a photo of the screen gives a chatbot nothing to work with. A live transcription app would help, but within ~30 s and two plays the gain is small (brief: Redemittel in the ear).",
-      "notes": "Discussion turn: the key states its own opinion and disagrees politely. Topic neutral (shared flats at any age).",
-      "change_log": [],
+      "notes": "Discussion turn: the key states its own opinion and disagrees politely. b agrees, c disagrees with a common claim about housing (city vs. country) that fits another line; only the line (WG = only for students) decides. Topic neutral.",
+      "change_log": [
+        "v2: c replaced by a polite disagreement with another common housing claim ('Auch auf dem Land wohnt man gut', red team wording shortened to 12 words), so a no longer stands out (after red team round 1)"
+      ],
       "open_questions": [],
       "course_team_questions": [
         "Is 'WG' (Wohngemeinschaft) taught by B1.2 Kap. 4 (2043X)?"
@@ -380,7 +386,7 @@
     },
     {
       "id": "3124X-a",
-      "version": 1,
+      "version": 2,
       "lesson": "3124X",
       "part": null,
       "fs": "ko_reag",
@@ -391,7 +397,7 @@
       "question": "Was antworten Sie?",
       "options": {
         "a": "Oh nein, das tut mir wirklich leid für dich.",
-        "b": "Danke, das ist wirklich nett von dir!",
+        "b": "Danke, dass du mir so viel geholfen hast!",
         "c": "Gern geschehen! Ich freue mich sehr für dich."
       },
       "tokens": null,
@@ -399,7 +405,7 @@
       "answer": "c",
       "wrong_options": {
         "a": "Hears 'nicht bestanden' and reacts with regret; the friend passed (thanks to your help).",
-        "b": "Thanks the friend, but the friend is thanking you: you helped her."
+        "b": "Swaps the roles: the friend says you helped her, not the other way round."
       },
       "wrong_option_sources": null,
       "global_evidence": "",
@@ -407,8 +413,10 @@
       "time": 30,
       "clarity_check": "Same layout and action as the example: three written answers, one play button, one choice.",
       "cheat_check": "The line is audio only; all three answers fit some line on the topic, so a photo of the screen gives a chatbot nothing to work with. A live transcription app would help, but within ~30 s and two plays the gain is small (brief: Redemittel in the ear).",
-      "notes": "The friend thanks you indirectly ('Ohne deine Hilfe hätte ich … nicht …'). Key: accept thanks and show joy. a shows regret (as if she had failed), b thanks her back: both emotions of the lesson appear as distractors, so no option is the odd one out.",
-      "change_log": [],
+      "notes": "The friend thanks you indirectly ('Ohne deine Hilfe hätte ich … nicht …'). Key: accept thanks and show joy. a shows regret (as if she had failed), b thanks her for help she never gave (fits a line like 'Ich habe dir gern geholfen'). Both emotions of the lesson appear as distractors.",
+      "change_log": [
+        "v2: b now swaps the roles ('Danke, dass du mir so viel geholfen hast!'), so it is clearly wrong for this line (after check round 1)"
+      ],
       "open_questions": [],
       "course_team_questions": [
         "Does 3124X include reacting to thanks ('Gern geschehen', 'Ich freue mich für dich') and 'ohne … hätte … nicht' for understanding?"

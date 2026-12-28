@@ -10,7 +10,7 @@
       "id": "S07-M1",
       "kind": "text",
       "situation": "Priya schreibt ihrer Freundin Jana.",
-      "content": "Liebe Jana,\n\ndanke für deine Nachricht! Am Samstag war ich mit Kollegen beim Fußball. Wir standen neben den (1) Fans der anderen Mannschaft. Am Sonntag bin ich dann selbst zehn Kilometer gelaufen, (2) einmal stehen zu bleiben. Ich fahre jetzt mit dem Rad zur Arbeit. Es (3) dann im Keller vom Büro.\n\nNach einem Konzert habe ich eine bekannte Sängerin getroffen! Das Foto mit ihr habe ich gleich auf (4) Schreibtisch gestellt. Mein Bruder hat bald Geburtstag. Ich schenke (5) eine Karte für ihr nächstes Konzert. Er möchte in Leipzig studieren. Die Prüfung dort (6) letztes Jahr sehr schwer gewesen sein, sagen seine Freunde.\n\nIch kaufe jetzt nur noch faire Kleidung. Hast du schon einmal (7) nachgedacht, woher deine T-Shirts kommen?\n\nGestern hatte ich ein Vorstellungsgespräch. Die Chefin und ich haben fast eine Stunde (8) gesprochen.\n\nViele Grüße\nPriya",
+      "content": "Liebe Jana,\n\ndanke für deine Nachricht! Am Samstag war ich mit Kollegen beim Fußball. Wir standen neben den (1) Fans der anderen Mannschaft. Die Stimmung war super. Am Sonntag bin ich dann selbst zehn Kilometer gelaufen, (2) einmal stehen zu bleiben. Ich fahre jetzt mit dem Rad zur Arbeit. Es (3) dann im Keller vom Büro.\n\nNach einem Konzert habe ich eine bekannte Sängerin getroffen! Das Foto mit ihr habe ich gleich auf (4) Schreibtisch gestellt. Mein Bruder hat bald Geburtstag. Ich schenke (5) eine Karte für ihr nächstes Konzert. Er möchte in Leipzig studieren. Die Prüfung dort (6) letztes Jahr sehr schwer gewesen sein, sagen seine Freunde.\n\nIch kaufe jetzt nur noch faire Kleidung. Hast du schon einmal (7) nachgedacht, woher deine T-Shirts kommen?\n\nGestern hatte ich ein Vorstellungsgespräch. Die Chefin und ich haben fast eine Stunde (8) gesprochen.\n\nViele Grüße\nPriya",
       "people": [
         "Priya: writes the email",
         "Jana: Priya's friend, receives the email"
@@ -103,7 +103,7 @@
     },
     {
       "id": "3023G-a",
-      "version": 1,
+      "version": 2,
       "lesson": "3023G",
       "part": null,
       "fs": "gr_satz",
@@ -133,7 +133,9 @@
       "clarity_check": "Gap (2) starts the clause \"… einmal stehen zu bleiben\"; one word links it to the run.",
       "cheat_check": "A chatbot can fill all gaps from a photo of the email; the 4-minute clock (about 25 s per gap including reading) leaves little time, and the brief accepts the risk for text sections.",
       "notes": "ohne … zu: \"without stopping once\". \"eine Pause zu machen\" was avoided because \"statt eine Pause zu machen\" would also make sense.",
-      "change_log": [],
+      "change_log": [
+        "v2: added \"Die Stimmung war super.\" so gaps (1) and (2) are one sentence apart (after check round 1)"
+      ],
       "open_questions": [],
       "course_team_questions": []
     },

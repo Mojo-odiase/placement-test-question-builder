@@ -1,0 +1,247 @@
+{
+  "section": 9,
+  "rounds": [
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "example-9",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "Solved example shows the unfamiliar heading format with one short paragraph; other topic.",
+      "fixed_in_version": null,
+      "blind_answer": "b",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": null,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": null,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "1034R-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "Global holds: s5 (city measures the air) fits b and c, c is refuted by s2 (station already measured last year), a by s4 (one square, one Sunday); key needs s4 + s5-6. Wrong headings are not another paragraph's point. Options alone don't decide.",
+      "fixed_in_version": null,
+      "blind_answer": "b (options only: no decision)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "2121R-a",
+      "version": 1,
+      "verdict": "sent back",
+      "reason": "Global fails: s2 alone ('Aus leeren Kaffeedosen entstehen dort Lampen, aus alten T-Shirts Einkaufstaschen') gives 'Aus Müll wird etwas Neues', echoing its 'Aus ...' structure, and also rules out a and b. Make a wrong heading fit s2 but be refuted elsewhere (e.g. only for young people vs. 'für alle', or a fee vs. 'kostenlos').",
+      "fixed_in_version": 2,
+      "blind_answer": "c (options only: c favoured as the general upcycling heading)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": false,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "3082R-a",
+      "version": 1,
+      "verdict": "sent back",
+      "reason": "Global fails: s3 alone (scan with the Handy, see the farm and where the bananas come from) gives the key and holds its only matched word 'Handy'; b and c are excluded without further reading. Add a wrong heading that also fits s3 but is refuted elsewhere (e.g. only milk and bananas vs. 200 products, all by the end of the year).",
+      "fixed_in_version": 2,
+      "blind_answer": "a (options only: no decision)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": false,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "1081R-a",
+      "version": 1,
+      "verdict": "sent back",
+      "reason": "needs_material: from the options alone c is the obvious fake-news moral, while a (shares nothing at all) and b (stops reading news on the phone) are overreactions. Use wrong options that are moderate, sensible habit changes and are refuted by the post.",
+      "fixed_in_version": 2,
+      "blind_answer": "c (options only: c, the 'sensible' habit)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": false,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": false,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "2081R-a",
+      "version": 1,
+      "verdict": "sent back",
+      "reason": "needs_material: options alone give a. b is ruled out by 'jetzt' + 'wie früher', c (per series) is implausible for a subscription, and a matches the well-known 5-euro extra-member fee. Give b and c plausible amounts or periods that come from the post.",
+      "fixed_in_version": 2,
+      "blind_answer": "a (options only: a, from world knowledge and elimination)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": false,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": false,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "1073R-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "One fact; all three functions named in the post with their cost; 'Geld kosten' paraphrases 'nur mit einem Abo'. World knowledge only makes a (free profile) unlikely; b vs c (paid photo access exists too) needs the post.",
+      "fixed_in_version": null,
+      "blind_answer": "b (options only: b or c)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 2,
+      "stage": "re-check",
+      "item": "2121R-a",
+      "version": 2,
+      "verdict": "pass",
+      "reason": "Round-1 issue fixed: 'Aus Müll wird etwas Neues' needs s2 (what is made) with s3/s4 (from what is thrown away); no single sentence holds both. a refuted by 'für Jung und Alt', b by the workshop set-up; neither is another paragraph's key. Owner note: wrong headings with 'nur' (here and in 3082R) are a mild test-wise cue that narrows to two options.",
+      "fixed_in_version": null,
+      "blind_answer": "c (options only: b or c)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 2,
+      "stage": "re-check",
+      "item": "3082R-a",
+      "version": 2,
+      "verdict": "fixed by checker",
+      "reason": "Round-1 issue fixed: 'den ganzen Weg' needs origin (s3) and transport (s4); s3 alone pulls to b (refuted by 'zum Beispiel', 200 products), s4's 'Karte' to c (refuted in the same sentence); neither wrong heading is another paragraph's key. Fixed stale notes/cheat_check that still described the v1 headings.",
+      "fixed_in_version": 3,
+      "blind_answer": "a (options only: a or b)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 2,
+      "stage": "re-check",
+      "item": "1081R-a",
+      "version": 2,
+      "verdict": "pass",
+      "reason": "Round-1 issue fixed: a (ask the sender) and b (newspaper) are sensible habits rejected in the post; options alone only lean to c as the textbook advice, b is as plausible. 'offiziellen Seite' is shared with the text, but 'Kollegen' and 'Zeitung' are too (rule 2).",
+      "fixed_in_version": null,
+      "blind_answer": "c (options only: c or b, no decision)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 2,
+      "stage": "re-check",
+      "item": "2081R-a",
+      "version": 2,
+      "verdict": "pass",
+      "reason": "Round-1 issue fixed: three monthly amounts from the post (18, 6, 8 → words); options alone leave a vs b open. 'jetzt mehr, weil ihre Schwester mitschaut' points to the 6 € extra; that Dilnoza pays it follows from 'Unser Streamingdienst … ich teile ihn mit meiner Schwester'.",
+      "fixed_in_version": null,
+      "blind_answer": "a (options only: a or b)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    }
+  ]
+}

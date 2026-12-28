@@ -1,0 +1,269 @@
+{
+  "section": 8,
+  "rounds": [
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "example-8",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "Solved example on another topic; only b answers 'Wie war dein Urlaub?'.",
+      "fixed_in_version": null,
+      "blind_answer": "b",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": null,
+        "level": true,
+        "one_answer": true,
+        "needs_material": null,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": null,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "3024X-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "'Was passiert jetzt?' asks for the consequence (c); a gives a reason, b a schedule. Screen-only guess was a, so the audio decides.",
+      "fixed_in_version": null,
+      "blind_answer": "c",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "3084X-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "b reacts to both halves of 'zwar billig, aber …'; a and c each contradict one half. All three fit some line on the screen.",
+      "fixed_in_version": null,
+      "blind_answer": "b",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "2082X-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "Reason for theatre with 'nämlich' (a); b gives a reason for cinema, c no reason. a vs b cannot be decided from the screen.",
+      "fixed_in_version": null,
+      "blind_answer": "a",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "2123X-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "Exception 'außer freitags' restated in c; a ignores it, b reverses it. b vs c mirror each other, so the screen gives nothing.",
+      "fixed_in_version": null,
+      "blind_answer": "c",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "3103X-a",
+      "version": 1,
+      "verdict": "sent back",
+      "reason": "Answerable from the screen: after an interview ends, a ('an welchem Tag genau?') is the natural reply to any vague 'we'll be in touch'; b fits no likely line, c needs a Monday nobody mentions. Make b and c plausible replies to other interview-closing lines (e.g. a named day or a request for documents).",
+      "fixed_in_version": 2,
+      "blind_answer": "a",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": false,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "2102X-a",
+      "version": 1,
+      "verdict": "fixed by checker",
+      "reason": "Situation line 'erzählt von ihren Plänen' gave b away from the screen (a and c assume a fact or a failed plan). Neutralised to 'Eine Kollegin spricht in der Pause mit Ihnen.'; now all three fit some line.",
+      "fixed_in_version": 2,
+      "blind_answer": "b",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "2043X-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "a disagrees politely with 'WG nur für Studenten'; c disagrees with something not said, b agrees with something not said. a vs c open on screen.",
+      "fixed_in_version": null,
+      "blind_answer": "a",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "3124X-a",
+      "version": 1,
+      "verdict": "sent back",
+      "reason": "Second defensible answer: to 'Ohne deine Hilfe hätte ich … nicht bestanden', b 'Danke, das ist wirklich nett von dir!' is a normal reply to a compliment. Make b clearly reverse the roles, e.g. 'Danke, dass du mir so viel geholfen hast!'.",
+      "fixed_in_version": 2,
+      "blind_answer": "c",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": false,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 2,
+      "stage": "re-check",
+      "item": "3103X-a",
+      "version": 2,
+      "verdict": "pass",
+      "reason": "b now fits a named-day closing line, c a request for documents; all three are natural interview-closing replies, screen-only guess was open. Only a reacts to the vague 'irgendwann'.",
+      "fixed_in_version": null,
+      "blind_answer": "a",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 2,
+      "stage": "re-check",
+      "item": "3124X-a",
+      "version": 2,
+      "verdict": "pass",
+      "reason": "b now clearly swaps the roles; a is the 'nicht bestanden' trap. All three fit some line on screen; only c accepts thanks and shares the joy.",
+      "fixed_in_version": null,
+      "blind_answer": "c",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 2,
+      "stage": "re-check",
+      "item": "2043X-a",
+      "version": 2,
+      "verdict": "pass",
+      "reason": "With the line only a fits (polite disagreement with 'WG nur für Studenten'); c disagrees with a claim not made, b agrees with one not made. Screen alone leaves a vs c open; weak residual cue: a shares the who-lives-together theme with b and the disagreeing act with c (see red team round 2).",
+      "fixed_in_version": null,
+      "blind_answer": "screen: a or c (slight lean a); with audio: a",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    }
+  ]
+}

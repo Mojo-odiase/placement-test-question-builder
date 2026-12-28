@@ -1,342 +1,353 @@
 {
-  "section": 9,
-  "format": "One article in 3 paragraphs (Which heading fits paragraph 1 / 2 / 3?) + a forum thread with 3 posts (one detail question per post); 3 options each",
-  "format_reason": "As suggested. Section instruction is the general „Read the text. Choose a, b or c.“ because the section has two text types; each item carries its own standard instruction (Headlines / Forum).",
-  "section_instruction": "Read the text. Choose a, b or c.",
-  "rules": "You have 8 minutes. There is one article with 3 paragraphs and a forum with 3 posts. There are 6 questions: one for each paragraph and one for each post.",
-  "parts": null,
-  "materials": [
-    {
-      "id": "S09-EX",
-      "kind": "text",
-      "situation": "Aus der Stadtzeitung",
-      "content": "Ab Montag fährt die Buslinie 12 auch spät am Abend. Bisher war um 20 Uhr Schluss, jetzt kommt der letzte Bus erst um Mitternacht. Darauf haben viele Menschen lange gewartet, vor allem Leute, die abends arbeiten.",
-      "people": []
-    },
-    {
-      "id": "S09-M1",
-      "kind": "text",
-      "situation": "Aus der Stadtzeitung: Umweltwoche in Kassel",
-      "content": "In der Kasseler Innenstadt ist die Luft oft schlecht. An der Messstation am Hauptbahnhof waren die Werte im letzten Jahr an 35 Tagen zu hoch. Schuld sind vor allem die vielen Autos und Lkw. Deshalb dürfen am Sonntag der Umweltwoche keine Autos auf den Platz vor dem Bahnhof fahren. An diesem Tag misst die Stadt, wie sich die Luft verändert. Wenn das Ergebnis gut ist, soll es solche Sonntage öfter geben.\n\nAm Mittwoch lädt das Jugendzentrum zu einem Workshop für alle ein. Aus leeren Kaffeedosen entstehen dort Lampen, aus alten T-Shirts Einkaufstaschen. Der Workshop dauert von 15 bis 18 Uhr. Das Material bringen die Teilnehmer selbst mit. Die Leiterin Teresa Mendoza sagt: „Viele Sachen, die wir wegwerfen, kann man noch gut benutzen.“ Die Teilnahme ist kostenlos, man muss sich aber vorher anmelden.\n\nAm Freitag stellt der Bio-Supermarkt „Grünkorb“ in der Gartenstraße eine neue App vor. Auf vielen Produkten gibt es jetzt einen QR-Code. Wer ihn mit dem Handy scannt, sieht zum Beispiel, auf welchem Bauernhof die Milch produziert wurde oder woher die Bananen kommen. Auch den Transport kann man auf einer Karte sehen. Zurzeit geht das bei etwa 200 Produkten, bis Ende des Jahres sollen es alle sein. Der Markt hat die App entwickelt, weil viele Kunden das wissen wollten.",
-      "people": [
-        "Teresa Mendoza: leads the upcycling workshop"
-      ]
-    },
-    {
-      "id": "S09-M2",
-      "kind": "text",
-      "situation": "Forum „Online im Alltag“: Beitrag von Andrés",
-      "content": "Letzte Woche hat mir ein Kollege eine Meldung geschickt: Unser Hallenbad soll für immer schließen. Fast hätte ich sie sofort in unsere Familiengruppe geschickt. Dann habe ich aber auf der Internetseite der Stadt gelesen, dass das Bad nur sechs Wochen renoviert wird. Jetzt teile ich nichts mehr, bevor ich es auf einer offiziellen Seite gefunden habe. Nachrichten lese ich aber weiter auf dem Handy.",
-      "people": [
-        "Andrés: writes the forum post"
-      ]
-    },
-    {
-      "id": "S09-M3",
-      "kind": "text",
-      "situation": "Forum „Online im Alltag“: Beitrag von Dilnoza",
-      "content": "Wir haben nur einen Streamingdienst, und den teile ich mit meiner Schwester. Sie wohnt in Hamburg, ich in Köln. Früher war das kostenlos. Seit diesem Jahr kostet jede Person, die nicht im selben Haushalt wohnt, 5 Euro extra im Monat. Das bezahle ich gern. So sehen wir dieselben Serien und können am Telefon darüber sprechen. Werbung gibt es in unserem Abo übrigens keine.",
-      "people": [
-        "Dilnoza: writes the forum post"
-      ]
-    },
-    {
-      "id": "S09-M4",
-      "kind": "text",
-      "situation": "Forum „Online im Alltag“: Beitrag von Jakob",
-      "content": "Meine Freundin und ich haben uns vor zwei Jahren über eine Dating-App kennengelernt. Ein Profil erstellen und die Fotos der anderen ansehen war dort kostenlos. Nachrichten schreiben konnte man aber nur mit einem Abo für 15 Euro im Monat. Wir haben dann drei Wochen lang jeden Abend geschrieben. Beim ersten Treffen waren wir in einem Café. Heute wohnen wir zusammen.",
-      "people": [
-        "Jakob: writes the forum post"
-      ]
-    }
-  ],
-  "examples": [
-    {
-      "id": "example-9",
-      "example_label": "Example answer: choose your answers like this.",
-      "version": 1,
-      "lesson": null,
-      "part": null,
-      "fs": null,
-      "fs_note": "",
-      "response": "mc",
-      "material": "S09-EX",
-      "paragraph": 1,
-      "question": "Welche Überschrift passt zu Absatz 1?",
-      "options": {
-        "a": "Der Bus fährt bald nicht mehr",
-        "b": "Neuer Fahrplan: Abends länger mit dem Bus unterwegs",
-        "c": "Der Bus fährt jetzt auch am Sonntag"
-      },
-      "tokens": null,
-      "instruction": "Read the article. Which heading fits the paragraph? Choose a, b or c.",
-      "answer": "b",
-      "wrong_options": {
-        "a": "The line runs longer, not less.",
-        "c": "Sunday is not mentioned."
-      },
-      "wrong_option_sources": {
-        "a": "text",
-        "c": "none"
-      },
-      "global_evidence": "",
-      "lesson_words": [
-        "Absatz"
-      ],
-      "time": 40,
-      "clarity_check": "Shows the unfamiliar headline format (brief point 9): one paragraph, three headings, the one that sums up the paragraph is chosen.",
-      "cheat_check": "",
-      "notes": "Other topic (bus timetable). The example covers the headline format, which is new to many learners; the forum questions use the ordinary a/b/c pattern already shown in Lesen 1 (only one example is planned for this section).",
-      "change_log": [],
-      "open_questions": [],
-      "course_team_questions": []
-    }
-  ],
-  "items": [
-    {
-      "id": "1034R-a",
-      "version": 1,
-      "lesson": "1034R",
-      "part": null,
-      "fs": "le_glob",
-      "fs_note": "",
-      "response": "mc",
-      "material": "S09-M1",
-      "paragraph": 1,
-      "question": "Welche Überschrift passt zu Absatz 1?",
-      "options": {
-        "a": "Ab jetzt keine Autos mehr in der Innenstadt",
-        "b": "Weniger Verkehr, bessere Luft? Kassel macht einen Test",
-        "c": "Neue Messstation am Hauptbahnhof"
-      },
-      "tokens": null,
-      "instruction": "Read the article. Which heading fits the paragraph? Choose a, b or c.",
-      "answer": "b",
-      "wrong_options": {
-        "a": "Only one square is closed, only on one Sunday; more such Sundays only if the result is good.",
-        "c": "The station already measured last year; it is a detail, not the topic, and it is not new."
-      },
-      "wrong_option_sources": {
-        "a": "text",
-        "c": "text"
-      },
-      "global_evidence": "The heading combines the problem (s. 1–3: bad air, mainly cars and lorries), the measure (s. 4: no cars on the square on Sunday) and the test character (s. 5–6: the city measures, more Sundays only if the result is good). No sentence contains „Test“, „weniger Verkehr“ or „bessere Luft“.",
-      "lesson_words": [
-        "Absatz",
-        "Kassel",
-        "Messstation"
-      ],
-      "time": 60,
-      "clarity_check": "Same pattern as the solved example; the paragraph number is in the question.",
-      "cheat_check": "A translator gives the paragraph, but choosing between a test and a permanent ban needs the last two sentences together with the rest; the key shares almost no words with the text.",
-      "notes": "Air pollution (1034R): causes and consequences (the city acts). Headline distractors share the topic and change the angle (permanent ban; a detail), never another paragraph's key. lesson_words: „Absatz“ (fixed headline question wording, shown in the solved example) and the paragraph's names and internationalisms; the level column of the autocheck lists the whole article for each headline item, the other paragraphs' words are in their own items.",
-      "change_log": [],
-      "open_questions": [],
-      "course_team_questions": [
-        "Are „Messstation“ and „Werte“ known from B1.1 Kap. 3 (1034R)? They are not in the Goethe B1 list and not needed for the answer."
-      ]
-    },
-    {
-      "id": "2121R-a",
-      "version": 1,
-      "lesson": "2121R",
-      "part": null,
-      "fs": "le_glob",
-      "fs_note": "",
-      "response": "mc",
-      "material": "S09-M1",
-      "paragraph": 2,
-      "question": "Welche Überschrift passt zu Absatz 2?",
-      "options": {
-        "a": "Jugendzentrum verkauft Lampen und Taschen",
-        "b": "Workshop: Neue Kleidung aus alten T-Shirts",
-        "c": "Aus Müll wird etwas Neues"
-      },
-      "tokens": null,
-      "instruction": "Read the article. Which heading fits the paragraph? Choose a, b or c.",
-      "answer": "c",
-      "wrong_options": {
-        "a": "Lamps and bags are made in the workshop, not sold.",
-        "b": "The T-shirts become shopping bags, not clothes; and it is one example, not the topic."
-      },
-      "wrong_option_sources": {
-        "a": "text",
-        "b": "text"
-      },
-      "global_evidence": "„Müll → etwas Neues“ comes from the examples in s. 2 (empty coffee tins → lamps, old T-shirts → bags) together with the quote in s. 4 (things we throw away are still useful). The paragraph never says „Müll“ or „etwas Neues“; no sentence holds the idea alone.",
-      "lesson_words": [
-        "Absatz",
-        "Workshop"
-      ],
-      "time": 55,
-      "clarity_check": "Same pattern as the solved example; the paragraph number is in the question.",
-      "cheat_check": "Key has no word in common with the paragraph; a and b reuse paragraph words, so scanning picks a wrong option.",
-      "notes": "Upcycling (2121R). Quote introduced with a clear lead-in („Die Leiterin … sagt:“), not nested (rule 9). lesson_words: „Absatz“ (fixed headline question wording, shown in the solved example) and the paragraph's names and internationalisms; the level column of the autocheck lists the whole article for each headline item, the other paragraphs' words are in their own items.",
-      "change_log": [],
-      "open_questions": [],
-      "course_team_questions": []
-    },
-    {
-      "id": "3082R-a",
-      "version": 1,
-      "lesson": "3082R",
-      "part": null,
-      "fs": "le_glob",
-      "fs_note": "",
-      "response": "mc",
-      "material": "S09-M1",
-      "paragraph": 3,
-      "question": "Welche Überschrift passt zu Absatz 3?",
-      "options": {
-        "a": "Mit dem Handy den Weg der Lebensmittel verfolgen",
-        "b": "Neue App zeigt günstige Bio-Angebote",
-        "c": "Bio-Supermarkt eröffnet in der Gartenstraße"
-      },
-      "tokens": null,
-      "instruction": "Read the article. Which heading fits the paragraph? Choose a, b or c.",
-      "answer": "a",
-      "wrong_options": {
-        "b": "The app shows origin and transport, nothing about prices or offers.",
-        "c": "The shop already exists (it presents an app to its customers); nothing opens."
-      },
-      "wrong_option_sources": {
-        "b": "text",
-        "c": "text"
-      },
-      "global_evidence": "„Weg der Lebensmittel“ joins farm of origin (s. 3: Bauernhof, woher die Bananen kommen) and transport (s. 4: Transport auf einer Karte); „mit dem Handy“ comes from the QR code (s. 2–3). No sentence covers the whole way; „Weg“, „Lebensmittel“ and „verfolgen“ are not in the paragraph.",
-      "lesson_words": [
-        "Absatz",
-        "App",
-        "QR-Code",
-        "scannt",
-        "Grünkorb"
-      ],
-      "time": 60,
-      "clarity_check": "Same pattern as the solved example; the paragraph number is in the question.",
-      "cheat_check": "Distractors reuse paragraph words (neue App, Bio, Gartenstraße); the key is a paraphrase of two sentences together.",
-      "notes": "Traceability of products (3082R). Wrong headlines share the topic (app, organic shop) and change the angle (prices; opening). lesson_words: „Absatz“ (fixed headline question wording, shown in the solved example) and the paragraph's names and internationalisms; the level column of the autocheck lists the whole article for each headline item, the other paragraphs' words are in their own items.",
-      "change_log": [],
-      "open_questions": [],
-      "course_team_questions": [
-        "Is „Rückverfolgbarkeit“ taught with a QR-code / app example in B1.3 Kap. 8? („scannen“ is not in the Goethe B1 list.)"
-      ]
-    },
-    {
-      "id": "1081R-a",
-      "version": 1,
-      "lesson": "1081R",
-      "part": null,
-      "fs": "le_det",
-      "fs_note": "",
-      "response": "mc",
-      "material": "S09-M2",
-      "paragraph": null,
-      "question": "Was macht Andrés seit der Meldung über das Hallenbad anders?",
-      "options": {
-        "a": "Er teilt gar nichts mehr in seiner Familiengruppe.",
-        "b": "Er liest Nachrichten nicht mehr auf dem Handy.",
-        "c": "Er prüft Nachrichten, bevor er sie teilt."
-      },
-      "tokens": null,
-      "instruction": "Read the posts. Choose a, b or c.",
-      "answer": "c",
-      "wrong_options": {
-        "a": "He shares nothing before he has found it on an official site; he does not stop sharing altogether.",
-        "b": "He says he still reads news on his phone."
-      },
-      "wrong_option_sources": {
-        "a": "text",
-        "b": "text"
-      },
-      "global_evidence": "",
-      "lesson_words": [],
-      "time": 50,
-      "clarity_check": "One plain question with its condition (since the swimming-pool message); three possible changes of habit.",
-      "cheat_check": "a shares „teile … nichts mehr“ with the key sentence, so word matching misleads; „prüft“ paraphrases „auf einer offiziellen Seite gefunden“, „Nachrichten“ is also in b.",
-      "notes": "Fake news (1081R): checking a message before sharing it. One fact: his new rule (last but one sentence). Test-wise learners may favour the „sensible“ option; a and b are also cautious habits, which keeps that advantage small.",
-      "change_log": [],
-      "open_questions": [],
-      "course_team_questions": []
-    },
-    {
-      "id": "2081R-a",
-      "version": 1,
-      "lesson": "2081R",
-      "part": null,
-      "fs": "le_det",
-      "fs_note": "",
-      "response": "mc",
-      "material": "S09-M3",
-      "paragraph": null,
-      "question": "Wie viel kostet es Dilnoza jetzt, das Abo mit ihrer Schwester zu teilen?",
-      "options": {
-        "a": "fünf Euro im Monat zusätzlich",
-        "b": "nichts, wie früher",
-        "c": "fünf Euro für jede Serie"
-      },
-      "tokens": null,
-      "instruction": "Read the posts. Choose a, b or c.",
-      "answer": "a",
-      "wrong_options": {
-        "b": "Sharing was free before; since this year it costs extra.",
-        "c": "The 5 euros are per month (per person outside the household), not per series."
-      },
-      "wrong_option_sources": {
-        "b": "text",
-        "c": "text"
-      },
-      "global_evidence": "",
-      "lesson_words": [
-        "Streamingdienst"
-      ],
-      "time": 50,
-      "clarity_check": "One number question; „jetzt“ in the question separates today from „früher“.",
-      "cheat_check": "Number format switched (5 in the text, „fünf“ in the options); two options contain the amount, so the learner must read what it is charged for. Inference stated: the sister lives in another city, so not in the same household.",
-      "notes": "Video on demand (2081R): account sharing and its cost. Realistic: streaming services charge about 5 euros per extra member outside the household.",
-      "change_log": [],
-      "open_questions": [],
-      "course_team_questions": []
-    },
-    {
-      "id": "1073R-a",
-      "version": 1,
-      "lesson": "1073R",
-      "part": null,
-      "fs": "le_det",
-      "fs_note": "",
-      "response": "mc",
-      "material": "S09-M4",
-      "paragraph": null,
-      "question": "Was kostete in der App Geld?",
-      "options": {
-        "a": "ein eigenes Profil erstellen",
-        "b": "anderen Leuten schreiben",
-        "c": "Fotos von anderen Leuten ansehen"
-      },
-      "tokens": null,
-      "instruction": "Read the posts. Choose a, b or c.",
-      "answer": "b",
-      "wrong_options": {
-        "a": "Making a profile was free.",
-        "c": "Looking at the others' photos was free."
-      },
-      "wrong_option_sources": {
-        "a": "text",
-        "c": "text"
-      },
-      "global_evidence": "",
-      "lesson_words": [
-        "Dating-App"
-      ],
-      "time": 50,
-      "clarity_check": "One plain question; three app functions, all named in the post.",
-      "cheat_check": "„Geld kosten“ paraphrases „nur mit einem Abo für 15 Euro“ and „kostenlos“; all three options come from the text, so a word scan cannot choose.",
-      "notes": "Online dating (1073R), kept neutral and factual: a couple met through an app; the question is about how the app works, not about the people.",
-      "change_log": [],
-      "open_questions": [],
-      "course_team_questions": [
-        "Are „Profil“ and „Dating-App“ taught in B1.1 Kap. 7 (1073R)?"
-      ]
-    }
-  ]
+ "section": 9,
+ "format": "One article in 3 paragraphs (Which heading fits paragraph 1 / 2 / 3?) + a forum thread with 3 posts (one detail question per post); 3 options each",
+ "format_reason": "As suggested. Section instruction is the general „Read the text. Choose a, b or c.“ because the section has two text types; each item carries its own standard instruction (Headlines / Forum).",
+ "section_instruction": "Read the text. Choose a, b or c.",
+ "rules": "You have 8 minutes. There is one article with 3 paragraphs and a forum with 3 posts. There are 6 questions: one for each paragraph and one for each post.",
+ "parts": null,
+ "materials": [
+  {
+   "id": "S09-EX",
+   "kind": "text",
+   "situation": "Aus der Stadtzeitung",
+   "content": "Ab Montag fährt die Buslinie 12 auch spät am Abend. Bisher war um 20 Uhr Schluss, jetzt kommt der letzte Bus erst um Mitternacht. Darauf haben viele Menschen lange gewartet, vor allem Leute, die abends arbeiten.",
+   "people": []
+  },
+  {
+   "id": "S09-M1",
+   "kind": "text",
+   "situation": "Aus der Stadtzeitung: Umweltwoche in Kassel",
+   "content": "In der Kasseler Innenstadt ist die Luft oft schlecht. An der Messstation am Hauptbahnhof waren die Werte im letzten Jahr an 35 Tagen zu hoch. Schuld sind vor allem die vielen Autos und Lkw. Deshalb dürfen am Sonntag der Umweltwoche keine Autos auf den Platz vor dem Bahnhof fahren. An diesem Tag misst die Stadt, wie sich die Luft verändert. Wenn das Ergebnis gut ist, soll es solche Sonntage öfter geben.\n\nAm Mittwoch lädt das Jugendzentrum zu einem Workshop für Jung und Alt ein. Dort entstehen Lampen und Einkaufstaschen. Das Material bringen die Teilnehmer selbst mit: leere Kaffeedosen und alte T-Shirts, die sie nicht mehr anziehen. Die Leiterin Teresa Mendoza sagt: „Viele Sachen, die wir wegwerfen, kann man noch gut benutzen.“ Der Workshop dauert von 15 bis 18 Uhr und ist kostenlos.\n\nAm Freitag stellt der Bio-Supermarkt „Grünkorb“ in der Gartenstraße eine neue App vor. Mit ihr kann man den QR-Code auf vielen Produkten scannen. Bei der Milch sieht man dann zum Beispiel den Bauernhof, bei den Bananen das Land. Eine Karte zeigt außerdem, wie die Waren in den Laden gekommen sind: mit dem Schiff, dem Zug oder dem Lkw. Zurzeit geht das bei etwa 200 Produkten, bis Ende des Jahres sollen es alle sein. Viele Kunden hatten sich das gewünscht.",
+   "people": [
+    "Teresa Mendoza: leads the upcycling workshop"
+   ]
+  },
+  {
+   "id": "S09-M2",
+   "kind": "text",
+   "situation": "Forum „Online im Alltag“: Beitrag von Andrés",
+   "content": "Ein Kollege hat mir geschrieben, dass unser Hallenbad für immer schließt. Fast hätte ich das sofort meiner Familie geschickt. Auf der Internetseite der Stadt stand aber: Das Bad wird nur sechs Wochen renoviert. Den Kollegen frage ich jetzt nicht mehr, er glaubt alles. Eine Zeitung kaufe ich auch nicht. Aber ich teile nichts mehr, bevor ich es auf einer offiziellen Seite gefunden habe.",
+   "people": [
+    "Andrés: writes the forum post"
+   ]
+  },
+  {
+   "id": "S09-M3",
+   "kind": "text",
+   "situation": "Forum „Online im Alltag“: Beitrag von Dilnoza",
+   "content": "Unser Streamingdienst kostet 18 Euro im Monat. Ich teile ihn mit meiner Schwester. Sie wohnt in Hamburg, ich in Köln. Früher war das kostenlos. Seit diesem Jahr kostet jede Person, die nicht im selben Haushalt wohnt, 6 Euro extra im Monat. Ein eigenes Abo mit Werbung hätte für sie 8 Euro gekostet. Das wollte sie aber nicht. So sehen wir dieselben Serien.",
+   "people": [
+    "Dilnoza: writes the forum post"
+   ]
+  },
+  {
+   "id": "S09-M4",
+   "kind": "text",
+   "situation": "Forum „Online im Alltag“: Beitrag von Jakob",
+   "content": "Meine Freundin und ich haben uns vor zwei Jahren über eine Dating-App kennengelernt. Ein Profil erstellen und die Fotos der anderen ansehen war dort kostenlos. Nachrichten schreiben konnte man aber nur mit einem Abo für 15 Euro im Monat. Wir haben dann drei Wochen lang jeden Abend geschrieben. Beim ersten Treffen waren wir in einem Café. Heute wohnen wir zusammen.",
+   "people": [
+    "Jakob: writes the forum post"
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "id": "example-9",
+   "example_label": "Example answer: choose your answers like this.",
+   "version": 1,
+   "lesson": null,
+   "part": null,
+   "fs": null,
+   "fs_note": "",
+   "response": "mc",
+   "material": "S09-EX",
+   "paragraph": 1,
+   "question": "Welche Überschrift passt zu Absatz 1?",
+   "options": {
+    "a": "Der Bus fährt bald nicht mehr",
+    "b": "Neuer Fahrplan: Abends länger mit dem Bus unterwegs",
+    "c": "Der Bus fährt jetzt auch am Sonntag"
+   },
+   "tokens": null,
+   "instruction": "Read the article. Which heading fits the paragraph? Choose a, b or c.",
+   "answer": "b",
+   "wrong_options": {
+    "a": "The line runs longer, not less.",
+    "c": "Sunday is not mentioned."
+   },
+   "wrong_option_sources": {
+    "a": "text",
+    "c": "none"
+   },
+   "global_evidence": "",
+   "lesson_words": [
+    "Absatz"
+   ],
+   "time": 40,
+   "clarity_check": "Shows the unfamiliar headline format (brief point 9): one paragraph, three headings, the one that sums up the paragraph is chosen.",
+   "cheat_check": "",
+   "notes": "Other topic (bus timetable). The example covers the headline format, which is new to many learners; the forum questions use the ordinary a/b/c pattern already shown in Lesen 1 (only one example is planned for this section).",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": []
+  }
+ ],
+ "items": [
+  {
+   "id": "1034R-a",
+   "version": 1,
+   "lesson": "1034R",
+   "part": null,
+   "fs": "le_glob",
+   "fs_note": "",
+   "response": "mc",
+   "material": "S09-M1",
+   "paragraph": 1,
+   "question": "Welche Überschrift passt zu Absatz 1?",
+   "options": {
+    "a": "Ab jetzt keine Autos mehr in der Innenstadt",
+    "b": "Weniger Verkehr, bessere Luft? Kassel macht einen Test",
+    "c": "Neue Messstation am Hauptbahnhof"
+   },
+   "tokens": null,
+   "instruction": "Read the article. Which heading fits the paragraph? Choose a, b or c.",
+   "answer": "b",
+   "wrong_options": {
+    "a": "Only one square is closed, only on one Sunday; more such Sundays only if the result is good.",
+    "c": "The station already measured last year; it is a detail, not the topic, and it is not new."
+   },
+   "wrong_option_sources": {
+    "a": "text",
+    "c": "text"
+   },
+   "global_evidence": "The heading combines the problem (s. 1–3: bad air, mainly cars and lorries), the measure (s. 4: no cars on the square on Sunday) and the test character (s. 5–6: the city measures, more Sundays only if the result is good). No sentence contains „Test“, „weniger Verkehr“ or „bessere Luft“.",
+   "lesson_words": [
+    "Absatz",
+    "Kassel",
+    "Messstation"
+   ],
+   "time": 60,
+   "clarity_check": "Same pattern as the solved example; the paragraph number is in the question.",
+   "cheat_check": "A translator gives the paragraph, but choosing between a test and a permanent ban needs the last two sentences together with the rest; the key shares almost no words with the text.",
+   "notes": "Air pollution (1034R): causes and consequences (the city acts). Headline distractors share the topic and change the angle (permanent ban; a detail), never another paragraph's key. lesson_words: „Absatz“ (fixed headline question wording, shown in the solved example) and the paragraph's names and internationalisms; the level column of the autocheck lists the whole article for each headline item, the other paragraphs' words are in their own items.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Are „Messstation“ and „Werte“ known from B1.1 Kap. 3 (1034R)? They are not in the Goethe B1 list and not needed for the answer."
+   ]
+  },
+  {
+   "id": "2121R-a",
+   "version": 2,
+   "lesson": "2121R",
+   "part": null,
+   "fs": "le_glob",
+   "fs_note": "",
+   "response": "mc",
+   "material": "S09-M1",
+   "paragraph": 2,
+   "question": "Welche Überschrift passt zu Absatz 2?",
+   "options": {
+    "a": "Basteln nur für Jugendliche",
+    "b": "Jugendzentrum verkauft Lampen und Taschen",
+    "c": "Aus Müll wird etwas Neues"
+   },
+   "tokens": null,
+   "instruction": "Read the article. Which heading fits the paragraph? Choose a, b or c.",
+   "answer": "c",
+   "wrong_options": {
+    "a": "The workshop is „für Jung und Alt“ (s. 1); it only takes place in the youth centre.",
+    "b": "Lamps and bags are made by the participants, and the workshop is free (s. 2, 5); nothing is sold."
+   },
+   "wrong_option_sources": {
+    "a": "text",
+    "b": "text"
+   },
+   "global_evidence": "The idea is spread over three sentences: s. 2 says what is made (lamps, bags) but not from what; s. 3 names the material (empty coffee tins, T-shirts nobody wears); s. 4 (quote) says these are things we throw away. No sentence holds „Müll → etwas Neues“; s. 2 alone fits a and b as well, which s. 1 and s. 5 refute.",
+   "lesson_words": [
+    "Absatz",
+    "Workshop"
+   ],
+   "time": 55,
+   "clarity_check": "Same pattern as the solved example; the paragraph number is in the question.",
+   "cheat_check": "Key has no word in common with the paragraph; a and b reuse paragraph words, so scanning picks a wrong option.",
+   "notes": "Upcycling (2121R). Quote introduced with a clear lead-in („Die Leiterin … sagt:“), not nested (rule 9). lesson_words: „Absatz“ (fixed headline question wording, shown in the solved example) and the paragraph's names and internationalisms; the level column of the autocheck lists the whole article for each headline item, the other paragraphs' words are in their own items.",
+   "change_log": [
+    "v2: paragraph rewritten so the upcycling idea needs s. 2–4 together; wrong headings a (only for young people, refuted by „für Jung und Alt“) and b (selling, refuted by s. 3 and „kostenlos“) both fit s. 2 alone (after check round 1)"
+   ],
+   "open_questions": [],
+   "course_team_questions": []
+  },
+  {
+   "id": "3082R-a",
+   "version": 3,
+   "lesson": "3082R",
+   "part": null,
+   "fs": "le_glob",
+   "fs_note": "",
+   "response": "mc",
+   "material": "S09-M1",
+   "paragraph": 3,
+   "question": "Welche Überschrift passt zu Absatz 3?",
+   "options": {
+    "a": "Den ganzen Weg der Lebensmittel sehen",
+    "b": "Neue App nur für Milch und Bananen",
+    "c": "Neue Karte zeigt alle Bio-Läden der Stadt"
+   },
+   "tokens": null,
+   "instruction": "Read the article. Which heading fits the paragraph? Choose a, b or c.",
+   "answer": "a",
+   "wrong_options": {
+    "b": "Milk and bananas are only examples (s. 3); the code is on many products, about 200 now and all by the end of the year (s. 2, 5).",
+    "c": "The map shows how the goods came to the shop (s. 4), not where organic shops are."
+   },
+   "wrong_option_sources": {
+    "b": "text",
+    "c": "text"
+   },
+   "global_evidence": "„Der ganze Weg“ needs origin (s. 3: farm, country) and transport (s. 4: ship, train, lorry), for many products (s. 2, s. 5). s. 3 alone fits b (refuted by s. 2 and s. 5), s. 4 alone fits c (refuted by what the map shows). The key words „ganzen“, „Weg“, „Lebensmittel“, „sehen“ are not in the paragraph.",
+   "lesson_words": [
+    "Absatz",
+    "App",
+    "QR-Code",
+    "scannen",
+    "Grünkorb"
+   ],
+   "time": 60,
+   "clarity_check": "Same pattern as the solved example; the paragraph number is in the question.",
+   "cheat_check": "Distractors reuse paragraph words (App, Milch, Bananen, Karte, Bio); the key is a paraphrase of two sentences together.",
+   "notes": "Traceability of products (3082R). Wrong headlines share the topic (the app, the map) and change the angle (only two products; a map of shops). lesson_words: „Absatz“ (fixed headline question wording, shown in the solved example) and the paragraph's names and internationalisms; the level column of the autocheck lists the whole article for each headline item, the other paragraphs' words are in their own items.",
+   "change_log": [
+    "v2: paragraph rewritten so origin (s. 3) and transport (s. 4) are separate sentences; new key „Den ganzen Weg der Lebensmittel sehen“; wrong headings b (only milk and bananas) and c (a map of shops) each fit one sentence and are refuted elsewhere (after check round 1)",
+    "v3: notes and cheat_check updated to the v2 wrong headings (no longer prices, opening, Gartenstraße) (checker round 2)"
+   ],
+   "open_questions": [],
+   "course_team_questions": [
+    "Is „Rückverfolgbarkeit“ taught with a QR-code / app example in B1.3 Kap. 8? („scannen“ is not in the Goethe B1 list.)"
+   ]
+  },
+  {
+   "id": "1081R-a",
+   "version": 2,
+   "lesson": "1081R",
+   "part": null,
+   "fs": "le_det",
+   "fs_note": "",
+   "response": "mc",
+   "material": "S09-M2",
+   "paragraph": null,
+   "question": "Was macht Andrés nach der Geschichte mit dem Hallenbad anders?",
+   "options": {
+    "a": "Er fragt zuerst den Kollegen, ob es stimmt.",
+    "b": "Er liest Nachrichten lieber in der Zeitung.",
+    "c": "Er prüft Meldungen zuerst auf einer offiziellen Seite."
+   },
+   "tokens": null,
+   "instruction": "Read the posts. Choose a, b or c.",
+   "answer": "c",
+   "wrong_options": {
+    "a": "He says he no longer asks the colleague, because the colleague believes everything.",
+    "b": "He says he does not buy a newspaper either."
+   },
+   "wrong_option_sources": {
+    "a": "text",
+    "b": "text"
+   },
+   "global_evidence": "",
+   "lesson_words": [],
+   "time": 50,
+   "clarity_check": "One plain question with its condition (since the swimming-pool message); three possible changes of habit.",
+   "cheat_check": "All three options are sensible fake-news habits, each named in the post; only the post decides. „prüft“ paraphrases „auf einer offiziellen Seite gefunden“.",
+   "notes": "Fake news (1081R): checking a message before sharing it. One fact: his new rule (last sentence); the two other habits are rejected in the post.",
+   "change_log": [
+    "v2: post rewritten: two other sensible habits (ask the sender, read a newspaper) are named and rejected in the post; wrong options are now these moderate habits (after check round 1)"
+   ],
+   "open_questions": [
+    "Lesen 2 has two task types (headings, forum) but the requirements allow one example (example-9, headings). Add a second example for the forum questions (16 examples), or is the forum format familiar enough?"
+   ],
+   "course_team_questions": []
+  },
+  {
+   "id": "2081R-a",
+   "version": 2,
+   "lesson": "2081R",
+   "part": null,
+   "fs": "le_det",
+   "fs_note": "",
+   "response": "mc",
+   "material": "S09-M3",
+   "paragraph": null,
+   "question": "Wie viel bezahlt Dilnoza jetzt mehr, weil ihre Schwester mitschaut?",
+   "options": {
+    "a": "sechs Euro im Monat",
+    "b": "acht Euro im Monat",
+    "c": "achtzehn Euro im Monat"
+   },
+   "tokens": null,
+   "instruction": "Read the posts. Choose a, b or c.",
+   "answer": "a",
+   "wrong_options": {
+    "b": "8 euros is what an own subscription with ads would have cost the sister; she did not take it.",
+    "c": "18 euros is the price of the whole subscription, not the extra amount."
+   },
+   "wrong_option_sources": {
+    "b": "text",
+    "c": "text"
+   },
+   "global_evidence": "",
+   "lesson_words": [
+    "Streamingdienst"
+   ],
+   "time": 50,
+   "clarity_check": "One number question; „jetzt mehr“ asks for the extra amount, not the total.",
+   "cheat_check": "Three monthly amounts, all in the post (digits there, words in the options); the learner must read what each is for. The amount is not the well-known real fee, so world knowledge does not give it.",
+   "notes": "Video on demand (2081R): account sharing, subscription prices, plan with ads. Inference stated: the sister lives in another city, so not in the same household.",
+   "change_log": [
+    "v2: post rewritten with three monthly amounts (subscription, extra person, own plan with ads); all options are plausible amounts from the post (after check round 1)"
+   ],
+   "open_questions": [],
+   "course_team_questions": []
+  },
+  {
+   "id": "1073R-a",
+   "version": 1,
+   "lesson": "1073R",
+   "part": null,
+   "fs": "le_det",
+   "fs_note": "",
+   "response": "mc",
+   "material": "S09-M4",
+   "paragraph": null,
+   "question": "Was kostete in der App Geld?",
+   "options": {
+    "a": "ein eigenes Profil erstellen",
+    "b": "anderen Leuten schreiben",
+    "c": "Fotos von anderen Leuten ansehen"
+   },
+   "tokens": null,
+   "instruction": "Read the posts. Choose a, b or c.",
+   "answer": "b",
+   "wrong_options": {
+    "a": "Making a profile was free.",
+    "c": "Looking at the others' photos was free."
+   },
+   "wrong_option_sources": {
+    "a": "text",
+    "c": "text"
+   },
+   "global_evidence": "",
+   "lesson_words": [
+    "Dating-App"
+   ],
+   "time": 50,
+   "clarity_check": "One plain question; three app functions, all named in the post.",
+   "cheat_check": "„Geld kosten“ paraphrases „nur mit einem Abo für 15 Euro“ and „kostenlos“; all three options come from the text, so a word scan cannot choose.",
+   "notes": "Online dating (1073R), kept neutral and factual: a couple met through an app; the question is about how the app works, not about the people.",
+   "change_log": [],
+   "open_questions": [],
+   "course_team_questions": [
+    "Are „Profil“ and „Dating-App“ taught in B1.1 Kap. 7 (1073R)?"
+   ]
+  }
+ ]
 }

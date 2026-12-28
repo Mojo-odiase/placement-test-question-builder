@@ -168,7 +168,7 @@
   "items": [
     {
       "id": "1114X-a",
-      "version": 1,
+      "version": 2,
       "lesson": "1114X",
       "part": "A",
       "fs": "ho_glob",
@@ -178,16 +178,16 @@
       "paragraph": null,
       "question": "Was erzählt Herr Usmonov?",
       "options": {
-        "a": "wie er seinen Kiosk aufgemacht hat",
+        "a": "warum er seinen Ort verlassen hat",
         "b": "wie sich sein Ort verändert hat",
-        "c": "wie die Universität gebaut wurde"
+        "c": "wie die Arbeit in der Fabrik war"
       },
       "tokens": null,
       "instruction": "Read the question. Then listen. Choose a, b or c.",
       "answer": "b",
       "wrong_options": {
-        "a": "The kiosk is one short step in his story; he says nothing about how he opened it.",
-        "c": "The university is one step in the story; he does not describe the building."
+        "a": "He says he stayed ('Ich bin geblieben'); others left.",
+        "c": "The factory is mentioned, but he says nothing about the work there."
       },
       "wrong_option_sources": {
         "a": "text",
@@ -199,7 +199,9 @@
       "clarity_check": "Same layout as example 11A: one question, three short options, then the play button (2 plays).",
       "cheat_check": "The opinion is only in the audio and options give no clue. A transcription app plus chatbot is possible within 5 minutes, but the gain over listening twice is small; risk accepted (brief: Hören is 'hard' to cheat).",
       "notes": "Statement 1 of 3 (one statement per lesson, brief-check §2). Chronological narration with nachdem + Plusquamperfekt, als, damals/später/heute. Autochecks: 'neunzehnhundertachtzig' is a year in words (false alarm).",
-      "change_log": [],
+      "change_log": [
+        "v2: wrong options now as general and as long as the key (leaving the place, work in the factory), both touched on in the recording (after check round 1)"
+      ],
       "open_questions": [],
       "course_team_questions": [
         "Is 'Kiosk' known at B1.1 Kap. 11, or should it be 'einen kleinen Laden'?"
@@ -207,7 +209,7 @@
     },
     {
       "id": "3041R-a",
-      "version": 1,
+      "version": 2,
       "lesson": "3041R",
       "part": "A",
       "fs": "ho_glob",
@@ -217,7 +219,7 @@
       "paragraph": null,
       "question": "Was meint Frau Nair?",
       "options": {
-        "a": "Stars verdienen zu viel Geld.",
+        "a": "Stars haben wirklich ein perfektes Leben.",
         "b": "Sie wäre gern selbst berühmt.",
         "c": "Berühmt sein hat auch große Nachteile."
       },
@@ -225,7 +227,7 @@
       "instruction": "Read the question. Then listen. Choose a, b or c.",
       "answer": "c",
       "wrong_options": {
-        "a": "She says stars earn a lot, and that this is true; she does not say it is too much.",
+        "a": "That is what 'viele Leute denken'; she disagrees (little free time, photographers everywhere).",
         "b": "She is glad that nobody knows her."
       },
       "wrong_option_sources": {
@@ -238,7 +240,9 @@
       "clarity_check": "Same layout as example 11A: one question, three short options, then the play button (2 plays).",
       "cheat_check": "The opinion is only in the audio and options give no clue. A transcription app plus chatbot is possible within 5 minutes, but the gain over listening twice is small; risk accepted (brief: Hören is 'hard' to cheat).",
       "notes": "Neutral on celebrities: no judgement of any lifestyle, only the speaker's own view.",
-      "change_log": [],
+      "change_log": [
+        "v2: a replaced by an equally general opinion from the recording ('perfektes Leben'), so the key is not the only general option (after check round 1)"
+      ],
       "open_questions": [],
       "course_team_questions": [
         "Is 'Fotograf' / 'Star' vocabulary of B1.3 Kap. 4 (3041R)?"

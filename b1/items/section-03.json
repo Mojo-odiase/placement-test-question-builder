@@ -227,11 +227,9 @@
    "time": 22,
    "clarity_check": "One short sentence, one gap; all options are masculine nouns that fit the article.",
    "cheat_check": "A translator or chatbot answers a one-sentence gap from a photo; the ~25 s per item clock keeps the gain small. Risk accepted by the brief (text section).",
-   "notes": "The objective names \"Liebe auf den ersten Blick\" explicitly. Neutral, no judgement of relationships. Names used: Rosa, Diego (W2 pool). Autocheck level flag on the name is a false alarm: the item has no material, so the name is not in a people list; it comes from the W2 pool and is used only here.",
+   "notes": "The objective names \"Liebe auf den ersten Blick\" explicitly. Neutral, no judgement of relationships. Names used: Rosa, Diego (W2 pool). Autocheck level flag on the name is a false alarm: the item has no material, so the name is not in a people list; it comes from the W2 pool and is used only here. Checker round 1: only \"Blick\" is defensible (\"auf den ersten Eindruck/Moment\" is not German usage), so rule 13 holds.",
    "change_log": [],
-   "open_questions": [
-    "The key rests on a fixed phrase named in the lesson objective; the wrong options are not ungrammatical but not German usage. OK for Wortschatz?"
-   ],
+   "open_questions": [],
    "course_team_questions": [
     "Is 'Liebe auf den ersten Blick' taught as a phrase in B1.2 Kap. 6 (2064X Was ist Liebe?)?"
    ],

@@ -83,8 +83,8 @@
 | 1013X-a | chraibi |  |  | key c best sentence 0.25 «Im Vertrag steht aber, dass ich jeden Tag im Büro arbeite.»; wrong a 0.67, b 1.00 |
 | 1102X-a | kavya, rao |  |  | key a best sentence 0.25 «In dieser Zeit kann jemand in meiner Wohnung in der Altstadt»; wrong b 0.50, c 0.25 |
 | 2023R-a |  |  |  |  |
-| 3091R-a | gehört, lebenslauf |  |  |  |
-| 3051R-a | grundschule, schule |  |  |  |
+| 3091R-a | zeugnisse |  |  |  |
+| 3051R-a | kind, neuen, schule |  |  |  |
 | 2092R-a | geld, hoffmann, leonie |  |  |  |
 
 ## Section 7
@@ -120,11 +120,11 @@
 | Item | 1 Question words also in the text | Flags | 2 Words outside Goethe B1 and lesson_words | 3 Global: best single sentence |
 |---|---|---|---|---|
 | example-9 |  |  |  |  |
-| 1034R-a |  |  | App, Code, Grünkorb, Workshop, scannt | key b best sentence 0.29 «In der Kasseler Innenstadt ist die Luft oft schlecht.»; wrong a 0.50, c 0.67 |
-| 2121R-a |  |  | App, Code, Grünkorb, scannt | key c best sentence 0.00; wrong a 0.25, b 0.40 |
-| 3082R-a |  |  | Workshop | key a best sentence 0.25 «Wer ihn mit dem Handy scannt, sieht zum Beispiel, auf welche»; wrong b 0.50, c 0.75 |
-| 1081R-a | hallenbad, meldung, seit |  |  |  |
-| 2081R-a | abo, kostet, schwester, teilen |  |  |  |
+| 1034R-a |  |  | App, Code, Grünkorb, Workshop, scannen | key b best sentence 0.29 «In der Kasseler Innenstadt ist die Luft oft schlecht.»; wrong a 0.50, c 0.67 |
+| 2121R-a |  |  | App, Code, Grünkorb, scannen | key c best sentence 0.00; wrong a 0.00, b 0.25 |
+| 3082R-a |  |  | Workshop | key a best sentence 0.00; wrong b 0.50, c 0.33 |
+| 1081R-a | hallenbad |  |  |  |
+| 2081R-a | schwester |  |  |  |
 | 1073R-a | app |  |  |  |
 
 ## Section 10
@@ -132,9 +132,9 @@
 | Item | 1 Question words also in the text | Flags | 2 Words outside Goethe B1 and lesson_words | 3 Global: best single sentence |
 |---|---|---|---|---|
 | example-10 |  |  | fünfundvierzig |  |
-| 1023X-a |  |  |  | key c best sentence 0.00; wrong a 0.50, b 0.00 |
-| 3094X-a | fatima |  |  |  |
-| 2051X-a |  |  | Gulnoras, Samirs | key b best sentence 0.25 «Hallo Mama, ich bin's, Gulnora.»; wrong a 0.50, c 0.25 |
+| 1023X-a |  |  |  | key c best sentence 0.00; wrong a 0.67, b 0.50 |
+| 3094X-a | fatima |  | unzufriedenen |  |
+| 2051X-a |  |  | Gulnoras, Samirs | key b best sentence 0.25 «Hallo Mama, ich bin's, Gulnora.»; wrong a 0.25, c 0.25 |
 | 2113X-a | gulnora |  | Samirs |  |
 | 3021X-a | sonntag, vikram |  |  |  |
 | 3061X-a | arbeitet, vikram |  |  |  |
@@ -147,8 +147,8 @@
 |---|---|---|---|---|
 | example-11A | frau, trabelsi |  |  |  |
 | example-11B |  |  |  |  |
-| 1114X-a | herr, usmonov |  | neunzehnhundertachtzig | key b best sentence 0.00; wrong a 1.00, c 1.00 |
-| 3041R-a | frau, nair |  |  | key c best sentence 0.33 «Sie wohnen in großen Häusern und verdienen viel Geld, das st»; wrong a 0.67, b 0.00 |
+| 1114X-a | herr, usmonov |  | neunzehnhundertachtzig | key b best sentence 0.00; wrong a 0.00, c 0.50 |
+| 3041R-a | frau, nair |  |  | key c best sentence 0.33 «Sie wohnen in großen Häusern und verdienen viel Geld, das st»; wrong a 0.75, b 0.00 |
 | 2031R-a | ramon |  |  | key a best sentence 0.25 «In meinem Büro reden alle über dieselbe Serie.»; wrong b 0.67, c 0.50 |
 | 1091X-a |  |  |  |  |
 | 3111X-a |  |  |  |  |

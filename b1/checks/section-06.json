@@ -1,0 +1,203 @@
+{
+  "section": 6,
+  "rounds": [
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "example-6",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "Solved example in the same layout; shows the paraphrase pattern (in den Kasten werfen -> zurückgeben); other topic.",
+      "fixed_in_version": null,
+      "blind_answer": "b",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": null,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": null,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "1013X-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "Options alone don't decide (a is a plausible wish). Global holds: s5 'das in den Vertrag schreiben' cannot exclude a without s2 and s4; key paraphrases, a and b reuse text words. Note: c is the longest option.",
+      "fixed_in_version": null,
+      "blind_answer": "c (options only: no decision)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "1102X-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "Options alone don't decide. Global holds: s1 alone fits b, s4 alone fits a and c; key needs period (s1, März-Ende August = halbes Jahr, format switched) + whole flat (s2) + furniture (s4).",
+      "fixed_in_version": null,
+      "blind_answer": "a (options only: no decision)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "2023R-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "One fact (condition for the free coffee); options alone don't decide; both wrong options from the text (Studentenausweis -> cake, Zeitungsanzeigen -> old strategy); paraphrase on both sides.",
+      "fixed_in_version": null,
+      "blind_answer": "b (options only: no decision)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "3091R-a",
+      "version": 1,
+      "verdict": "sent back",
+      "reason": "needs_material: answerable without the text, since 'hobbies only if relevant' is standard CV advice and the current job obviously always belongs (options only gave c). Ask about a CV fact the learner cannot predict, wrong options still from the text.",
+      "fixed_in_version": 2,
+      "blind_answer": "c (options only: c, from CV knowledge)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": false,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": false,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "3051R-a",
+      "version": 1,
+      "verdict": "sent back",
+      "reason": "needs_material: learners living in Germany, many of them parents, know the parents choose after the Grundschule; the item checks national knowledge, not the text. Base the detail on a local fact of the city page (e.g. a registration date or what to bring), number format switched.",
+      "fixed_in_version": 2,
+      "blind_answer": "a (options only: a, from knowledge of the German system)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": false,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": false,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "2092R-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "Options alone don't decide; one fact (who paid the rent); hotel (no wage, only lunch) and parents (not needed) sit next to the key; Uni -> Hochschule, Miete -> Zimmer paraphrased (Zimmer is a small assumption, no option depends on it).",
+      "fixed_in_version": null,
+      "blind_answer": "b (options only: no decision)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 2,
+      "stage": "re-check",
+      "item": "3091R-a",
+      "version": 2,
+      "verdict": "pass",
+      "reason": "Round-1 issue fixed: company-specific step; options alone don't decide (German practice suggests a, 'erst' hints c). Key needs 'nicht mit dem Lebenslauf, sondern erst, wenn …'; a shares 'Lebenslauf' with the key sentence (rule 2), b is the reply time, 14 → vierzehn.",
+      "fixed_in_version": null,
+      "blind_answer": "c (options only: no decision)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 2,
+      "stage": "re-check",
+      "item": "3051R-a",
+      "version": 2,
+      "verdict": "pass",
+      "reason": "Round-1 issue fixed: a local registration week only the text gives (dates vary by Bundesland, so knowledge doesn't decide); 3.–7. Februar → erste Woche im Februar is a fair paraphrase; b (Empfehlung im Januar) and c (August) are in the text.",
+      "fixed_in_version": null,
+      "blind_answer": "a (options only: no decision)",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    }
+  ]
+}

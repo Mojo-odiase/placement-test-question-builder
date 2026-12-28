@@ -52,7 +52,7 @@
    "version": 1,
    "verdict": "pass",
    "reason": "Nullartikel: 'er ist Grafiker von Beruf'. 'ein/der Grafiker von Beruf' are not standard and not normal native speech. Phrase options are justified (no-article option needs the noun). Owner note: under 'Choose the word that fits' the key is the only one-word option, a mild cue; consider 'Choose what fits: a, b or c.' for the section.",
-   "fixed_in_version": null,
+   "fixed_in_version": 2,
    "blind_answer": "a",
    "q": {
     "self_explanatory": true,
@@ -162,7 +162,7 @@
    "version": 1,
    "verdict": "sent back",
    "reason": "Rule 13: 'Nachdem wir den Film gesehen haben, gingen wir …' is a Zeitenfolge slip but common in native speech and even writing (Perfekt replacing Plusquamperfekt), so 'haben' is defensible. Replace 'haben' with a clearly wrong form, e.g. 'hätten'.",
-   "fixed_in_version": null,
+   "fixed_in_version": 2,
    "blind_answer": "a",
    "q": {
     "self_explanatory": true,
@@ -274,6 +274,72 @@
    "reason": "Indirect yes/no question needs 'ob'; 'wenn' for 'ob' is not standard, 'was' leaves no gap in the clause.",
    "fixed_in_version": null,
    "blind_answer": "b",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 2,
+   "stage": "re-check",
+   "item": "2072G-a",
+   "version": 2,
+   "verdict": "pass",
+   "reason": "Round-1 issue fixed: 'hätten' (Konjunktiv II, senseless in a factual report with 'gingen') and 'waren' (sehen takes haben) are both clearly wrong; only 'hatten' fits. Wrong options stay on tense/auxiliary forms.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": true,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": true,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 2,
+   "stage": "re-check",
+   "item": "2022G-a",
+   "version": 2,
+   "verdict": "sent back",
+   "reason": "'fließend' turns the key into a cue: it is the only option with a content word, 'fließend Spanisch sprechen' is a memorised chunk that also suits the casting, and 'ein/das' form the odd pair, so it can be solved without the Nullartikel rule. 'ein/das Spanisch' are correctly wrong (no modifier). Fix: put 'fließend' in the stem ('der fließend ___ spricht': Spanisch / ein Spanisch / das Spanisch) and accept the mild length cue, or decide the instruction question in open_questions.",
+   "fixed_in_version": 3,
+   "blind_answer": "a",
+   "q": {
+    "self_explanatory": true,
+    "fair_load": true,
+    "tests_lesson_and_subskill": false,
+    "level": true,
+    "one_answer": true,
+    "needs_material": null,
+    "a1_rules": true,
+    "benchmark_difficulty": false,
+    "cheat_ok": true,
+    "accepted_complete": null
+   }
+  },
+  {
+   "round": 3,
+   "stage": "re-check",
+   "item": "2022G-a",
+   "version": 3,
+   "verdict": "pass",
+   "reason": "v3 fixes round 2: 'fließend' is in the stem for all options. Only 'Spanisch' fits ('der fließend ein/das Spanisch spricht' are wrong, no modifier). Residual one-word-key cue and the 'Choose the word' wording stay as open_questions for the owner.",
+   "fixed_in_version": null,
+   "blind_answer": "a",
    "q": {
     "self_explanatory": true,
     "fair_load": true,

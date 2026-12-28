@@ -1,0 +1,247 @@
+{
+  "section": 11,
+  "rounds": [
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "example-11A",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "Solved global example; a sums up the statement.",
+      "fixed_in_version": null,
+      "blind_answer": "a",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": null,
+        "level": true,
+        "one_answer": true,
+        "needs_material": null,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": null,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "example-11B",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "Solved listen-and-type example, 11 words.",
+      "fixed_in_version": null,
+      "blind_answer": "Am Wochenende fahre ich mit meinen Freunden an den See.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": null,
+        "level": true,
+        "one_answer": true,
+        "needs_material": null,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": null,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "1114X-a",
+      "version": 1,
+      "verdict": "sent back",
+      "reason": "Global needs the whole chronology (good), but b is the only umbrella option next to two single episodes, so a test-wise guesser picks it; with 2051X, 1023X and 3041R the 'most general option' wins 4 of 5 global listening items. Make one wrong option equally general but wrong (e.g. 'warum viele Familien weggezogen sind').",
+      "fixed_in_version": 2,
+      "blind_answer": "b",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": false,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "3041R-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "Opinion from the contrast across the statement; a (zu viel Geld) and b (wäre gern berühmt) come from the recording. c is somewhat the balanced option, but all three are opinions of the same kind; acceptable.",
+      "fixed_in_version": null,
+      "blind_answer": "c",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "2031R-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "Needs the turn: series not good, but he likes joining the talk. b (annoyed at first) and c (not good) from the recording; screen gives nothing.",
+      "fixed_in_version": null,
+      "blind_answer": "a",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "1091X-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "9 words, natural B1, lesson topic; one accepted answer per FORMAT §5.",
+      "fixed_in_version": null,
+      "blind_answer": "Immer mehr junge Leute ziehen vom Land in die Stadt.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": null,
+        "needs_material": null,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "3111X-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "10 words, natural B1, lesson topic; one accepted answer per FORMAT §5.",
+      "fixed_in_version": null,
+      "blind_answer": "Für mich ist ein Mensch schön, wenn er ehrlich ist.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": null,
+        "needs_material": null,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      }
+    },
+    {
+      "round": 1,
+      "stage": "blind check",
+      "item": "1051X-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "8 words, natural; 'Identität' is the lesson word (listed). One accepted answer per FORMAT §5.",
+      "fixed_in_version": null,
+      "blind_answer": "Meine Muttersprache ist ein wichtiger Teil meiner Identität.",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": null,
+        "needs_material": null,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": true
+      }
+    },
+    {
+      "round": 2,
+      "stage": "re-check",
+      "item": "1114X-a",
+      "version": 2,
+      "verdict": "pass",
+      "reason": "a ('warum er seinen Ort verlassen hat') is now a whole-story option from the recording (families left, he stayed); longest option is a, so neither strategy is safe. Needs the chronology.",
+      "fixed_in_version": null,
+      "blind_answer": "b",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 2,
+      "stage": "re-check",
+      "item": "3041R-a",
+      "version": 2,
+      "verdict": "pass",
+      "reason": "a and c are equally general opinions; longest (a) is wrong. c is still the balanced option, acceptable as in round 1.",
+      "fixed_in_version": null,
+      "blind_answer": "c",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    },
+    {
+      "round": 2,
+      "stage": "re-check",
+      "item": "2031R-a",
+      "version": 1,
+      "verdict": "pass",
+      "reason": "Confirmed: b is an overall opinion as general as a, from the recording (annoyed at first). a is the longest option, an accepted risk; most-general guessing ties a/b.",
+      "fixed_in_version": null,
+      "blind_answer": "a",
+      "q": {
+        "self_explanatory": true,
+        "fair_load": true,
+        "tests_lesson_and_subskill": true,
+        "level": true,
+        "one_answer": true,
+        "needs_material": true,
+        "a1_rules": true,
+        "benchmark_difficulty": true,
+        "cheat_ok": true,
+        "accepted_complete": null
+      }
+    }
+  ]
+}

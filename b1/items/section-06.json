@@ -42,15 +42,15 @@
     {
       "id": "S06-M4",
       "kind": "text",
-      "situation": "Tipps auf einem Jobportal",
-      "content": "Ihr Lebenslauf sollte höchstens zwei Seiten lang sein. Beginnen Sie mit Ihrer aktuellen Stelle und gehen Sie dann zurück. Ihre Sprachkenntnisse gehören immer dazu, auch wenn Sie eine Sprache nur ein bisschen sprechen. Hobbys schreiben Sie nur dazu, wenn sie zur Stelle passen, zum Beispiel Fußball im Verein für eine Stelle in einem Sportgeschäft. Am Ende stehen Ort, Datum und Unterschrift.",
+      "situation": "Auf der Internetseite einer Firma",
+      "content": "So bewerben Sie sich bei uns: Laden Sie Ihren Lebenslauf als PDF auf unserer Internetseite hoch. Er sollte höchstens zwei Seiten lang sein, ein Foto brauchen wir nicht. Schreiben Sie zu jeder Stelle, was Sie dort genau gemacht haben. Ihre Zeugnisse schicken Sie bitte nicht mit dem Lebenslauf, sondern erst, wenn wir Sie zu einem Gespräch einladen. Wir antworten Ihnen innerhalb von 14 Tagen.",
       "people": []
     },
     {
       "id": "S06-M5",
       "kind": "text",
       "situation": "Informationen für Eltern auf der Internetseite einer Stadt",
-      "content": "Mit etwa sechs Jahren kommen Kinder in Deutschland in die Grundschule. In fast allen Bundesländern dauert sie vier Jahre. Danach gehen die Kinder auf eine andere Schule, zum Beispiel auf das Gymnasium oder die Realschule. Am Ende der Grundschule sagen die Lehrerinnen und Lehrer, welche Schule am besten passt. Meistens entscheiden aber die Eltern.",
+      "content": "Nach der 4. Klasse wechseln die Kinder auf eine neue Schule, zum Beispiel auf das Gymnasium oder die Realschule. Im Januar bekommen Sie von der Grundschule eine Empfehlung. Welche Schule Ihr Kind besucht, entscheiden Sie aber selbst. Vom 3. bis 7. Februar melden Sie Ihr Kind direkt an dieser Schule an, für das neue Schuljahr ab August.",
       "people": []
     },
     {
@@ -224,7 +224,7 @@
     },
     {
       "id": "3091R-a",
-      "version": 1,
+      "version": 2,
       "lesson": "3091R",
       "part": null,
       "fs": "le_det",
@@ -232,36 +232,42 @@
       "response": "mc",
       "material": "S06-M4",
       "paragraph": null,
-      "question": "Was gehört nur manchmal in einen Lebenslauf?",
+      "question": "Wann bekommt die Firma die Zeugnisse?",
       "options": {
-        "a": "die Sprachen, die man spricht",
-        "b": "die Arbeit, die man im Moment hat",
-        "c": "was man in der Freizeit gern macht"
+        "a": "zusammen mit dem Lebenslauf",
+        "b": "vierzehn Tage nach der Bewerbung",
+        "c": "erst nach einer Einladung zum Gespräch"
       },
       "tokens": null,
       "instruction": "Read the text. Choose a, b or c.",
       "answer": "c",
       "wrong_options": {
-        "a": "Language skills always belong in it („gehören immer dazu“), even basic ones.",
-        "b": "The CV starts with the current job, so it is always there."
+        "a": "The text says explicitly: not with the CV (this is also what many learners expect from the usual German application folder).",
+        "b": "Fourteen days is the time the company needs to answer, not a deadline for the certificates."
       },
       "wrong_option_sources": {
         "a": "text",
         "b": "text"
       },
       "global_evidence": "",
-      "lesson_words": [],
-      "time": 50,
-      "clarity_check": "Plain question with its condition („nur manchmal“); the three options are three parts of a CV, all named in the text.",
-      "cheat_check": "Needs the contrast „immer“ vs. „nur …, wenn sie zur Stelle passen“; „nur ein bisschen“ in the language sentence is a trap for word matching. Hobbys → „Freizeit“ is a paraphrase.",
-      "notes": "CV writing (3091R): what goes into a CV and when. One fact: the condition for hobbies.",
-      "change_log": [],
+      "lesson_words": [
+        "PDF"
+      ],
+      "time": 52,
+      "clarity_check": "One plain when-question; three possible moments, all mentioned in the text.",
+      "cheat_check": "The key is a company-specific step that world knowledge gets wrong (the usual German practice is a, with the CV). Number format switched (14 → vierzehn); a shares „Lebenslauf“ with the key sentence, so word matching does not help.",
+      "notes": "CV and application (3091R): what the CV should contain (two pages, no photo, tasks per job) and when the rest is sent. One fact: the step at which certificates are sent.",
+      "change_log": [
+        "v2: new text (a company's application page) and question on a company-specific step (Zeugnisse only after the invitation), so world knowledge of CVs no longer gives the key; key stays c (after check round 1)"
+      ],
       "open_questions": [],
-      "course_team_questions": []
+      "course_team_questions": [
+        "Does 3091R cover Zeugnisse and the order of application documents, or only the CV itself?"
+      ]
     },
     {
       "id": "3051R-a",
-      "version": 1,
+      "version": 2,
       "lesson": "3051R",
       "part": null,
       "fs": "le_det",
@@ -269,18 +275,18 @@
       "response": "mc",
       "material": "S06-M5",
       "paragraph": null,
-      "question": "Wer wählt normalerweise die Schule nach der Grundschule aus?",
+      "question": "Wann müssen Eltern ihr Kind an der neuen Schule anmelden?",
       "options": {
-        "a": "die Eltern",
-        "b": "die Lehrerinnen und Lehrer",
-        "c": "die Kinder selbst"
+        "a": "in der ersten Woche im Februar",
+        "b": "im Januar, wenn sie die Empfehlung bekommen",
+        "c": "kurz bevor das Schuljahr im August beginnt"
       },
       "tokens": null,
       "instruction": "Read the text. Choose a, b or c.",
       "answer": "a",
       "wrong_options": {
-        "b": "The teachers only say which school fits (a recommendation); „aber“ in the last sentence says the parents decide.",
-        "c": "The children change school, but the text never says they decide."
+        "b": "In January the parents only get the recommendation from the Grundschule.",
+        "c": "August is when the new school year starts; registration is in February for that year."
       },
       "wrong_option_sources": {
         "b": "text",
@@ -288,16 +294,16 @@
       },
       "global_evidence": "",
       "lesson_words": [],
-      "time": 48,
-      "clarity_check": "One plain who-question; „normalerweise“ carries the text's „meistens“.",
-      "cheat_check": "Answer words are short and in the text, but so are b and c; the item turns on recommend vs. decide („sagen, welche Schule passt“ vs. „entscheiden … aber“), which a quick scan misses.",
-      "notes": "German school system (3051R): transition after Grundschule. Fact check: in most Länder the teachers' recommendation is not binding and parents decide (✅ general knowledge of the system; binding in a minority of Länder, hence „meistens“/„normalerweise“). Options are short on purpose; all three are plausible without the text, because school-choice rules differ widely between the learners' countries.",
-      "change_log": [],
-      "open_questions": [
-        "Learners who know the German system could answer from world knowledge. Accepted: knowing this is the lesson's content, and b is equally plausible to outsiders."
+      "time": 50,
+      "clarity_check": "One plain when-question with its condition (at the new school); three times, all named in the text.",
+      "cheat_check": "A local date that only the text gives; number format switched (3. bis 7. Februar → erste Woche im Februar). All three options are plausible without the text.",
+      "notes": "German school system (3051R): the move after the Grundschule (recommendation, parents decide, registration at the new school). One fact: the registration week. Inference stated: 3 to 7 February is the first week of February.",
+      "change_log": [
+        "v2: new detail on a local fact only the text gives (registration week), number format switched; parents-decide is now context, not the key; key stays a (after check round 1)"
       ],
+      "open_questions": [],
       "course_team_questions": [
-        "Does 3051R cover the Übergang nach der Grundschule (Empfehlung der Lehrer, Entscheidung der Eltern)?"
+        "Does 3051R cover the move after the Grundschule (Empfehlung, Anmeldung an der weiterführenden Schule)?"
       ]
     },
     {
